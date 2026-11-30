@@ -1,9 +1,9 @@
 <rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>에이블뉴스 - 정치/정책</title>
-    <link>https://www.ablenews.co.kr/rss/S1N11.xml</link>
-    <description>에이블뉴스 - 정치/정책</description>
-    <lastBuildDate>2026-11-29T04:49:09.713Z</lastBuildDate>
+    <title>에이블뉴스 - 전체기사</title>
+    <link>https://www.ablenews.co.kr/rss/allArticle.xml</link>
+    <description>에이블뉴스 - 전체기사</description>
+    <lastBuildDate>2026-11-30T05:18:33.854Z</lastBuildDate>
     <item>
       <title>장애인공단·직업재활시설협회, 장애인 일자리 정책·제도 연구 맞손</title>
       <link>https://www.ablenews.co.kr/news/articleView.html?idxno=234188</link>
@@ -24,13 +24,6 @@
       <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=234227</guid>
       <pubDate>2026-10-28T09:09:00.000Z</pubDate>
       <content:encoded>【에이블뉴스 이슬기 기자】장애인기업종합지원센터가 2026년 9월 장애인기업 동향 조사 결과, 장애인기업의 9월 경기 체감 지수(BSI)는 97.2, 9월 경기 전망 지수는 102.2로 전월 대비 각각 1.0p, 0.9p 상승했다고 28일 밝혔다. 특히 3분기 평균 경기 체감지수는 95.6으로 전년 동기 대비 23.7p 상승했다.경기실사지수(BSI, Business Survey Index)는 사업체의 실적과 계획 등 주관적 의견을 수치화한 경기 예측 지표로, 지수가 100 초과이면 경기 호전을, 100 미만이면 경기 악화를 의미한다.</content:encoded>
-    </item>
-    <item>
-      <title>김정재 의원, ‘임산부도 장애인주차구역 이용’ 개정안 발의</title>
-      <link>https://www.ablenews.co.kr/news/articleView.html?idxno=234230</link>
-      <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=234230</guid>
-      <pubDate>2026-10-28T10:21:34.000Z</pubDate>
-      <content:encoded>【에이블뉴스 백민 기자】 국민의힘 김정재 의원(국회 성평등가족위원장)은 28일 임산부도 장애인전용주차구역을 이용할 수 있도록 하는 ‘장애인·노인·임산부 등의 편의증진 보장에 관한 법률 일부개정법률안’을 대표 발의했다.현행법은 보행에 장애가 있는 사람의 이동편의를 보장하기 위해 장애인전용주차구역을 설치하고 관련 주차표지를 발급받은 차량에 한해 해당 구역을 이용할 수 있도록 규정하고 있다.하지만 임산부는 임신과 출산에 따른 신체적 부담으로 차량 승하차와 보행에 어려움을 겪는 경우가 많음에도 장애인전용주차구역 이용 대상에서는 제외돼 있다</content:encoded>
     </item>
     <item>
       <title>김예지 의원, 장애 조기발견부터 교육·재활까지 ‘적기 이용’ 입법화 추진</title>
@@ -108,13 +101,6 @@
       <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=234557</guid>
       <pubDate>2026-11-11T11:42:21.000Z</pubDate>
       <content:encoded>【에이블뉴스 이슬기 기자】한국장애인고용공단이 장애인 표준사업장의 온라인 판로 확대와 제품 경쟁력 강화를 위해 추진한 ‘네이버 쇼핑 라이브’를 성공적으로 마무리했다고 11일 밝혔다.이번 라이브커머스는 고용노동부와 한국장애인고용공단의 표준사업장 홍보·마케팅 지원사업의 일환으로, 상대적으로 홍보·마케팅 기반이 부족한 영세 표준사업장의 우수 제품을 소비자에게 알리고 새로운 판로를 확대하기 위해 마련됐다.이번 행사는 지난 10월 26일부터 11월 11일까지 네이버 쇼핑 라이브를 통해 진행됐다. 10월 26일 첫 방송에서는 특허와 안전·환경</content:encoded>
-    </item>
-    <item>
-      <title>“2026 한국동그라미파트너스 장애인배드민턴 리그전” 성료··제주도, 선수부 단식 우승</title>
-      <link>https://www.ablenews.co.kr/news/articleView.html?idxno=234563</link>
-      <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=234563</guid>
-      <pubDate>2026-11-11T13:53:19.000Z</pubDate>
-      <content:encoded>【에이블뉴스 권중훈 기자】 대한장애인배드민턴협회가 주최·주관한 “2026 한국동그라미파트너스 장애인배드민턴 리그전”이 지난 5일부터 8일까지 전라남도 영암실내체육관에서의 ‘3라운드’를 끝으로 대단원의 막을 내렸다.이번 대회는 전국 각지에서 약 300명의 선수·관계자가 참가해 선수부 단식 리그, 대회 동호인부 리그, 통합 단체전(ST·WH·DB) 등 다양한 종목에서 열띤 경쟁을 펼쳤다. 특히 이번 3라운드는 올해 총 3차례에 걸쳐 진행된 리그전의 마지막 일정으로, 참가 선수들은 그동안 갈고닦은 기량을 발휘하며 시즌의 마지막 경기를 장</content:encoded>
     </item>
     <item>
       <title>낙동강 생태공원에서 파크골프와 철새 후투티</title>
@@ -257,25 +243,11 @@
       <content:encoded>【에이블뉴스 백민 기자】 국회 행정안전위원회 소속 김예지 의원(국민의힘)이 18일 장애인활동지원기관에 부당하게 부과된 주민세 종업원분과 가산세를 면제하고, 이미 납부한 세액을 환급하도록 하는 ‘지방세특례제한법 일부개정법률안’을 대표발의했다.2020년 1월 ‘지방세특례제한법’ 개정 당시 등록면허세와 주민세 사업소분 및 종업원분의 면제 대상을 구체적으로 열거하는 과정에서 장애인활동지원기관을 운영하는 비영리법인·단체가 누락됐다.장애계의 지속적인 문제 제기 끝에 2023년 3월 법이 다시금 개정돼 현행법은 주민세 종업원분 면제 대상인 사회</content:encoded>
     </item>
     <item>
-      <title>장애인공단·SK㈜, 2027년 기업채용연계형 ‘씨앗’ 청년 장애인 훈련생 모집</title>
-      <link>https://www.ablenews.co.kr/news/articleView.html?idxno=234704</link>
-      <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=234704</guid>
-      <pubDate>2026-11-18T10:27:22.000Z</pubDate>
-      <content:encoded>【에이블뉴스 이슬기 기자】한국장애인고용공단 판교디지털훈련센터와 서울디지털훈련센터가 2027년 기업채용연계형 ‘씨앗’ 훈련생을 모집한다고 18일 밝혔다.‘씨앗(SIAT, Smart IT Advanced Training)’은 한국장애인고용공단과 SK㈜가 함께 운영하는 ‘청년장애인 IT 전문가 육성 취업 지원 프로그램’이다. 올해 10기까지 346명이 과정을 마쳤으며, 이 가운데 91.6%가 취업에 성공해 다양한 산업 분야에서 활약하고 있다.이번에 모집하는 과정은 ‘AI·SW 엔지니어 과정’과 ‘AX 경영지원 과정’이다. 훈련생은 수료</content:encoded>
-    </item>
-    <item>
       <title>밀알복지재단, 브릿지온 아르떼 최석원 작가 개인전 ‘서로의 곁’ 개최</title>
       <link>https://www.ablenews.co.kr/news/articleView.html?idxno=234730</link>
       <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=234730</guid>
       <pubDate>2026-11-19T09:00:00.000Z</pubDate>
       <content:encoded>【에이블뉴스 이슬기 기자】밀알복지재단이 오는 24일까지 서울 서초구 S.ONE Project 갤러리에서 브릿지온 아르떼 소속 최석원 작가의 첫 개인전 ‘서로의 곁’을 개최한다.이번 전시는 최석원 작가가 약 6년간 이어온 창작 활동을 돌아보는 자리다. 최 작가는 동물을 주요 소재로 자신만의 독창적인 작품 세계를 구축해 왔다. 초기 스케치북 작업에서 시작해 캔버스 회화와 클레이 작업으로 표현 영역을 확장했으며, 작품 속 동물을 통해 공존과 관계에 대한 따뜻한 마음과 위로를 전한다.전시 제목인 ‘서로의 곁’에는 각기 다른 모습과 특성을</content:encoded>
-    </item>
-    <item>
-      <title>2026년 EBS 초·중·고 강좌 화면해설방송 이용 안내(11월 3주)</title>
-      <link>https://www.ablenews.co.kr/news/articleView.html?idxno=234733</link>
-      <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=234733</guid>
-      <pubDate>2026-11-19T09:15:00.000Z</pubDate>
-      <content:encoded>한국시각장애인연합회 부설 한국시각장애인미디어진흥원은 시각장애 학생의 학습권 보장을 위하여 EBS 초·중·고 강좌에 화면해설을 추가한 콘텐츠를 제작·보급하고 있습니다.2026년에는 총 1,255편의 화면해설방송을 제작할 예정이며, 화면해설자료는 방송미디어통신위원회 시청자미디어재단의 방송통신발전기금으로 제작됩니다.EBS 강의에 삽입된 그림, 도표, 사진 이미지 등에 별도의 화면해설을 추가하였으며 완성된 화면해설 제작물은 EBS 장애인 서비스 홈페이지(https://www.ebs.co.kr/free)를 통해 제공되고 있습니다.아래는 강좌</content:encoded>
     </item>
     <item>
       <title>서울시장애인체육회, 민간기업 소속 장애인선수단 2차 역량강화교육 성료</title>
@@ -304,13 +276,6 @@
       <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=234743</guid>
       <pubDate>2026-11-19T10:41:44.000Z</pubDate>
       <content:encoded>【에이블뉴스 이슬기 기자】한국장애인인권포럼 부설 장애인정책모니터링센터(이하 모니터링센터)가 발달장애인의 의사소통권 침해 사건을 다룬 언론보도의 문제점을 분석하고 개선 방향을 제시하기 위해 ‘발달장애인의 의사소통권 침해 사건에 대한 언론보도 실태와 개선 방안’ 모니터링 보고서와 관련 카드뉴스를 제작했다고 19일 밝혔다.이번 보고서와 카드뉴스는 발달장애인이 형사사법 절차에서 피의자 또는 피해자로 참여하는 과정에서 발생하는 의사소통의 어려움이 언론을 통해 어떻게 재현되고 있는지 살펴보고, 장애인의 권리를 중심으로 한 보도 방향을 제시하기</content:encoded>
-    </item>
-    <item>
-      <title>서울시 어울림플라자, 12월 성장캠프·부모교육 참여자 모집</title>
-      <link>https://www.ablenews.co.kr/news/articleView.html?idxno=234746</link>
-      <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=234746</guid>
-      <pubDate>2026-11-19T13:18:49.000Z</pubDate>
-      <content:encoded>【에이블뉴스 이슬기 기자】서울시 어울림플라자가 오는 12월 청소년·청년의 자립과 사회 진출을 지원하는 성장캠프 2종과 아이의 성장·발달에 대한 이해를 돕는 부모교육 특강을 진행한다고 19일 밝혔다.이번 프로그램은 참여 대상별 성장 단계와 교육 수요를 반영해 자립 역량 강화부터 직업 준비, 자녀 발달 이해까지 다양한 교육 기회를 제공하기 위해 마련했다.먼저 12월 4일부터 6일까지 2박 3일간 발달장애인 청년의 직업역량 강화를 위한 &apos;어울림 성장캠프: 일도 JOB GO! 미래도 JOB GO!&apos;를 진행한다. 지난 9월 운영 당시 참여자</content:encoded>
     </item>
     <item>
       <title>장애인고용공단, 박람회 참여 지원으로 표준사업장 판로 확대</title>
@@ -348,13 +313,6 @@
       <content:encoded>【에이블뉴스 권중훈 기자】 대한장애인체육회(회장 정진완)는 19일 이천선수촌 교육동 중회의실에서 ‘2026년 하반기 반다비체육센터 간담회’를 개최했다.이번 간담회는 반다비체육센터의 운영 현황을 살펴보고, 현장 중심의 실효성 있는 지원 방안을 모색하기 위해 마련됐다.간담회는 ▲이천선수촌 시설 견학 ▲반다비체육센터 운영 관계자 의견 수렴 ▲대한장애인체육회 지원사업 안내 등으로 진행됐다. 특히 센터별 운영 과정에서 겪는 어려움과 개선 과제를 공유하고, 장애인 이용률을 높이기 위한 다양한 의견을 나눴다.대한장애인체육회는 올해 상반기 간담회</content:encoded>
     </item>
     <item>
-      <title>국정과제 &apos;발달장애인 돌봄 국가책임제&apos;, 실효성 높일 정책과제 모색</title>
-      <link>https://www.ablenews.co.kr/news/articleView.html?idxno=234767</link>
-      <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=234767</guid>
-      <pubDate>2026-11-20T09:04:00.000Z</pubDate>
-      <content:encoded>【에이블뉴스 이슬기 기자】한국장애인단체총연맹(이하 한국장총)이 서미화·최보윤 의원과 함께 오는 27일 오전 10시 이룸센터 누리홀에서 &apos;발달장애인 돌봄 국가책임제 실효성 확보를 위한 정책과제 토론회&apos;를 개최한다. 정부는 지난 9월 10일 관계부처 합동으로 ‘발달장애인 돌봄 국가책임제 추진방안’을 발표했다. 주간활동서비스와 최중증 발달장애인 통합돌봄 확대, 부모 부재 이후 주거·돌봄 지원 강화 등을 통해 가족에게 집중돼 온 돌봄을 국가와 지역사회가 함께 분담하겠다는 계획이다.이어 보건복지부는 10월 23일 장애인 부모단체 간담회를 열</content:encoded>
-    </item>
-    <item>
       <title>서울시, 사회복지종사자 대상 &apos;금융복지 가이드북&apos; 발간</title>
       <link>https://www.ablenews.co.kr/news/articleView.html?idxno=234766</link>
       <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=234766</guid>
@@ -367,13 +325,6 @@
       <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=234765</guid>
       <pubDate>2026-11-20T09:06:00.000Z</pubDate>
       <content:encoded>【에이블뉴스 이슬기 기자】서울시설공단이 장애인콜택시 이용자의 이동 편의를 높이기 위한 아파트 단지 자동 입출차를 추진한다고 20일 밝혔다.그동안 장애인콜택시는 영업용 택시와 달리 일반 번호판을 사용해 아파트 주차관리시스템에서 외부 차량으로 인식되는 경우가 있었다. 이 때문에 단지 출입 시 경비실 확인 등 별도 절차를 거쳐야 해 이용자가 대기하는 불편이 발생했다.공단은 장애인콜택시 698대의 차량정보를 공공데이터로 개방해 아파트 주차관리시스템과 연계할 수 있도록 추진하고 있다. 이를 통해 별도의 확인 절차 없이 자동 출입이 가능해지면</content:encoded>
-    </item>
-    <item>
-      <title>국가의 자격심사, 국민의 생존심사 Part 1. 숟가락 쥐었으니 식사는 가능한 것으로</title>
-      <link>https://www.ablenews.co.kr/news/articleView.html?idxno=234643</link>
-      <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=234643</guid>
-      <pubDate>2026-11-20T14:00:00.000Z</pubDate>
-      <content:encoded>【에이블뉴스 원선애 칼럼니스트】사이렌을 울리기 전에 받아야 할 허락 추석을 코앞에 두고 아이가 다시 발작을 했다. 다급히 119를 불렀고, 어느새 훌쩍 커서 묵직해진 아이를 구급대원 두 분이 힘겹게 들어 구급차로 옮겼다. 한분은 운전석으로, 또 한분은 아이에게 산소마스크를 씌우고 심장박수와 산소포화도 측정기를 연결했다. 보호자석에 앉으니 구급대원은 정확한 발작 시간과 이름, 생년월일, 평소 다니는 병원 등 양손으로는 응급조치를 하며 인적사항을 물었고, 그제서야 사이렌을 울리며 병원으로 냅다 달릴 줄 알았건만 차는 집 앞 길목에 덩그</content:encoded>
     </item>
     <item>
       <title>‘2026년 탈시설 증언대회’ 지역사회 자립 국가책임·탈시설 입법 필요성 한목소리</title>
@@ -404,13 +355,6 @@
       <content:encoded>【에이블뉴스 김시내 칼럼니스트】커피 한 잔을 주문하는 일은 단순하다. 메뉴를 고르고 값을 치르면 된다. 하지만 주문을 받는 사람이 화면으로 바뀌는 순간, 거래에는 까다로운 자격 요건이 붙는다.작은 글씨를 읽어낼 시력, 높게 설치된 화면에 닿는 팔, 좁은 버튼을 오차 없이 누르는 손가락, 그리고 제한 시간 안에 다음 단계로 넘어가는 민첩함까지. 커피를 마실 의사와 지불할 돈이 있어도, 이 신체적 조건을 충족하지 못하면 주문은 그 자리에서 멈춘다.그 화면 앞에는 서로 다른 몸과 속도가 선다. 글씨를 보려 허리를 숙이는 노인, 까치발을</content:encoded>
     </item>
     <item>
-      <title>장애인 기업가 역량강화센터 179명 수료·우수 장학생 10명 연계 지원</title>
-      <link>https://www.ablenews.co.kr/news/articleView.html?idxno=234795</link>
-      <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=234795</guid>
-      <pubDate>2026-11-23T09:00:00.000Z</pubDate>
-      <content:encoded>【에이블뉴스 이슬기 기자】장애인기업종합지원센터가 지난 20일 한경국립대 평택캠퍼스에서 ‘장애인 기업가 역량강화센터 성과공유회’를 개최하고, 우수 장학생 사례 발표 등을 진행했다.장애인 기업가 역량강화센터는 대학교와 협력해 캠퍼스 안에 구축·운영하는 국내 최초의 장애인 창업·경영 전문 교육시설이다. 올해 장애 특성화 대학인 한경국립대학교에 제1호를 구축했으며, 5년간 전국 5개소로 확대를 추진한다.바리스타 로봇, 지능형 농장, 컴퓨터실 등의 실습 공간과 장애 유형별 접근성을 갖추고, 인공지능 창업 아이템 등 시장 현황에 발맞춘 교육과</content:encoded>
-    </item>
-    <item>
       <title>장애인 건강권 더 이상 미룰 수 없다, 의료기사법 개정안 조속히 통과 촉구</title>
       <link>https://www.ablenews.co.kr/news/articleView.html?idxno=234799</link>
       <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=234799</guid>
@@ -430,6 +374,13 @@
       <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=234792</guid>
       <pubDate>2026-11-23T09:00:00.000Z</pubDate>
       <content:encoded>【에이블뉴스 이슬기 기자】서울시복지재단이 오는 27일 오후 4시 하이서울유스호스텔에서 장애인 주거지원사업의 디지털 서비스 적용 사례와 향후 과제를 논의하기 위해 &apos;2026년 제8차 서울시복지재단 장애인 자립지원 포럼&apos;을 개최한다.이번 포럼은 ‘스마트한 연결, 자립의 시작: 서울시 장애인 주거지원사업 디지털 서비스 적용 사례와 과제’를 주제로, 디지털 기술을 활용한 장애인의 안전한 주거생활 지원과 자기주도적 자립 역량 강화 방안을 모색하고자 마련됐다.재단은 올해 장애인 주거지원사업의 디지털 서비스 적용을 위해 전문업체와 협력체계를 구</content:encoded>
+    </item>
+    <item>
+      <title>장애인 기업가 역량강화센터 179명 수료·우수 장학생 10명 연계 지원</title>
+      <link>https://www.ablenews.co.kr/news/articleView.html?idxno=234795</link>
+      <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=234795</guid>
+      <pubDate>2026-11-23T09:00:00.000Z</pubDate>
+      <content:encoded>【에이블뉴스 이슬기 기자】장애인기업종합지원센터가 지난 20일 한경국립대 평택캠퍼스에서 ‘장애인 기업가 역량강화센터 성과공유회’를 개최하고, 우수 장학생 사례 발표 등을 진행했다.장애인 기업가 역량강화센터는 대학교와 협력해 캠퍼스 안에 구축·운영하는 국내 최초의 장애인 창업·경영 전문 교육시설이다. 올해 장애 특성화 대학인 한경국립대학교에 제1호를 구축했으며, 5년간 전국 5개소로 확대를 추진한다.바리스타 로봇, 지능형 농장, 컴퓨터실 등의 실습 공간과 장애 유형별 접근성을 갖추고, 인공지능 창업 아이템 등 시장 현황에 발맞춘 교육과</content:encoded>
     </item>
     <item>
       <title>장애인공단, AI를 통해 장애인 근로자의 안전한 일터 조성 추진</title>
@@ -509,32 +460,11 @@
       <content:encoded>【에이블뉴스 이슬기 기자】한국장애인개발원이 오는 25일부터 27일까지 경기도 고양시 킨텍스에서 열리는 ‘2026 대한민국 정부혁신 박람회’에 참가해 국민 참여형 장애인식개선 전시관 &apos;내가 만드는 장애공감 모두의 동화마을&apos;을 운영한다고 24일 밝혔다.이번 전시관은 국민이 AI 기술을 활용해 직접 창작한 장애인식개선 동화를 소개하고, 다양한 체험 프로그램을 통해 장애에 대한 이해와 공감을 넓히기 위해 마련됐다. 특히 국민의 창작과 선택으로 완성된 콘텐츠를 전시·체험으로 연결해 국민 참여의 성과를 공유한다는 점에서 의미가 있다.올해 개최</content:encoded>
     </item>
     <item>
-      <title>동료지원인협회, ‘제1회 한국동료지원인대회’ 12월 28~29일 개최</title>
-      <link>https://www.ablenews.co.kr/news/articleView.html?idxno=234854</link>
-      <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=234854</guid>
-      <pubDate>2026-11-24T15:48:13.000Z</pubDate>
-      <content:encoded>【에이블뉴스 이슬기 기자】한국동료지원인협회가 오는 12월 28일부터 29일까지 서울 용산구 스페이스 쉐어 서울역센터 9층 다이아몬드홀에서 ‘제1회 한국동료지원인대회’를 개최한다.‘한국 동료지원인의 현재와 미래를 묻다’를 주제로 열리는 이번 대회에서는 전국의 동료지원인들이 교육을 마친 뒤 지역에서 활동을 이어가려면 무엇이 필요한지, 동료지원의 방향을 정하는 데 당사자가 어떤 권한을 가져야 하는지 논의한다.협회는 지금까지 전국에서 양성된 동료지원인을 약 2000명으로 추산한다. 협회에 따르면 교육을 수료해도 지역에서 일자리를 찾기 어렵</content:encoded>
-    </item>
-    <item>
-      <title>한국장애인개발원 등 6개 기관, ‘공동 청렴실천 선언식’ 개최</title>
-      <link>https://www.ablenews.co.kr/news/articleView.html?idxno=234850</link>
-      <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=234850</guid>
-      <pubDate>2026-11-24T15:49:14.000Z</pubDate>
-      <content:encoded>【에이블뉴스 백민 기자】 한국장애인개발원(원장 김정열, 이하 개발원)은 24일 한국사회복지회관에서 청렴·반부패협의체 참여기관과 공동으로 청렴문화 확산을 위한 ‘6개 기관 공동 청렴실천 선언식’을 개최했다.이날 선언식에는 개발원 김정열 원장, 국가아동권리보장원 김유임 원장, 중앙사회서비스원 김미정 부원장, 한국사회복지협의회 김현훈 회장, 한국영유아보육·교육진흥원 조용남 원장, 한국자활복지개발원 김경환 원장이 참석했다.참여기관들은 임직원이 제안한 청렴의 가치를 공동의 실천 약속으로 이어가기 위해 슬로건 공모전과 선언식을 마련했다.공동</content:encoded>
-    </item>
-    <item>
       <title>북한의 장애 관련 우표이야기</title>
       <link>https://www.ablenews.co.kr/news/articleView.html?idxno=234790</link>
       <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=234790</guid>
       <pubDate>2026-11-24T17:00:00.000Z</pubDate>
       <content:encoded>【에이블뉴스 서인환 칼럼니스트】 세계에서 장애인 관련 우표가 가장 적게 발행한 국가가 북한이 아닐까 한다. 국제 우표 온라인 판매의 큰 시장인 eBay에서는 북한 장애인 우표는 흔적도 없다. Stamps of Disability(stamps.digital-disability.com)에서는 운영자 폴 다크 박사가 2012년 런던 패러림픽 기념 우표 업로드를 끝으로 더 이상 자료를 업로드하지 않아 그 이후의 자료는 알 수 없다(PDF 단행본 정리로 마무리함). 탈북자 안재영이 쓴 ‘우표로 보는 북한 현대사’에도 장애 관련 우표는 소개되</content:encoded>
-    </item>
-    <item>
-      <title>한국장애인고용공단, &apos;대한민국 커뮤니케이션대상&apos; 3년 연속 수상</title>
-      <link>https://www.ablenews.co.kr/news/articleView.html?idxno=234857</link>
-      <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=234857</guid>
-      <pubDate>2026-11-24T17:00:00.000Z</pubDate>
-      <content:encoded>【에이블뉴스 백민 기자】 한국장애인고용공단(이사장 이종성, 이하 공단) 월간 웹진 ‘장애인과 일터’가 24일 &apos;2026 대한민국 커뮤니케이션대상&apos; 전자사보 부문에서 국회 행정안전위원장상을 수상했다. 이로써 공단은 2024년부터 3년 연속 수상의 성과를 거뒀다.‘대한민국 커뮤니케이션 대상’은 사단법인 한국사보협회가 주관하는 시상식으로 기업과 공공기관 등이 제작한 사보, 웹진, 홍보 콘텐츠 등 다양한 분야의 우수 제작물을 심사를 거쳐 선정해 시상한다.‘장애인과 일터’는 1995년 5월 창간된 한국장애인고용공단의 사보로 2023년부터 웹</content:encoded>
     </item>
     <item>
       <title>발달장애인 일자리, &apos;경기를 타지 않는 것&apos;이 중요하다</title>
@@ -677,20 +607,6 @@
       <content:encoded>【에이블뉴스 이슬기 기자】서울 성동구가 장애인 보조견에 대한 올바른 인식을 확산하고 장애인이 보조견과 함께 편안하게 일상생활을 누릴 수 있도록 ‘장애인 보조견 환영’ 스티커를 제작해 배부하는 등 인식개선 사업을 추진한다고 26일 밝혔다.이번 사업은 장애인 보조견 동반 출입을 거부했던 한 음식점이 장애인 보조견을 반갑게 맞이하는 공간으로 변화한 사례에서 출발했다. 구는 이러한 긍정적인 변화를 지역사회 전반으로 확산하고자 이번 사업을 추진한다.지난해 연말 성동구청에서 근무하는 시각장애인 이승진 주무관은 장애인 보조견과 함께 관내 음식점</content:encoded>
     </item>
     <item>
-      <title>성동구, “장애인 보조견을 환영합니다” 인식 개선 확산 추진</title>
-      <link>https://www.ablenews.co.kr/news/articleView.html?idxno=234899</link>
-      <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=234899</guid>
-      <pubDate>2026-11-26T11:31:16.000Z</pubDate>
-      <content:encoded>【에이블뉴스 이슬기 기자】서울 성동구가 장애인 보조견에 대한 올바른 인식을 확산하고 장애인이 보조견과 함께 편안하게 일상생활을 누릴 수 있도록 ‘장애인 보조견 환영’ 스티커를 제작해 배부하는 등 인식개선 사업을 추진한다고 26일 밝혔다.이번 사업은 장애인 보조견 동반 출입을 거부했던 한 음식점이 장애인 보조견을 반갑게 맞이하는 공간으로 변화한 사례에서 출발했다. 구는 이러한 긍정적인 변화를 지역사회 전반으로 확산하고자 이번 사업을 추진한다.지난해 연말 성동구청에서 근무하는 시각장애인 이승진 주무관은 장애인 보조견과 함께 관내 음식점</content:encoded>
-    </item>
-    <item>
-      <title>‘2026 장애인먼저실천상’ 시상식 성료‥NS홈쇼핑 대상</title>
-      <link>https://www.ablenews.co.kr/news/articleView.html?idxno=234903</link>
-      <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=234903</guid>
-      <pubDate>2026-11-26T11:31:47.000Z</pubDate>
-      <content:encoded>【에이블뉴스 이슬기 기자】장애인먼저실천운동본부와 국민일보가 장애인식 개선과 사회통합에 기여한 개인과 단체를 발굴·시상하는 ‘2026 장애인먼저실천상’ 시상식을 지난 20일 서울가족플라자 다목적홀에서 개최했다.‘2026 장애인먼저실천상’ 대상은 NS홈쇼핑이 차지했다. 이어 부문별 수상자로는 △보건복지부장관 단체표창 수원시장애인종합복지관 등 2곳 △보건복지부장관 개인표창 김용현 국민일보 기자 등 4명 △국민일보 사장상 소리를보여주는사람들 △WBC복지TV 회장상 한길학교, 홍천기부천사운동본부 △우수실천상 바이주나, 국립대전숲체원, 표선고</content:encoded>
-    </item>
-    <item>
       <title>‘2026 장애인먼저실천상’ 시상식 성료‥NS홈쇼핑 대상</title>
       <link>https://www.ablenews.co.kr/news/articleView.html?idxno=234903</link>
       <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=234903</guid>
@@ -703,48 +619,6 @@
       <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=234900</guid>
       <pubDate>2026-11-26T11:31:51.000Z</pubDate>
       <content:encoded>【에이블뉴스 이슬기 기자】장애인 소상공인·영세기업 대표자 2명 중 1명은 고용보험에 가입하지 않은 것으로 나타났다. 사회보험에 가입한 대표자들도 보험 가입을 유지하는 데 어려움을 겪는 등 영세 장애인기업의 사회안전망이 취약한 것으로 조사됐다.장애인기업종합지원센터는 이 같은 내용을 담은 &apos;2026년 10월 장애인기업 동향 조사&apos; 결과를 26일 발표했다.이번 조사에서는 장애인기업 대표자의 사회보험 가입 현황도 함께 조사했다. 사회보험은 사업주가 경영 과정에서 겪을 수 있는 업무상 질병·재해, 폐업 등으로 인한 경제적 위험에 대비하기 위</content:encoded>
-    </item>
-    <item>
-      <title>장애인기업 대표자 2명 중 1명 고용보험 미가입, &quot;가입 유지 어려워&quot;</title>
-      <link>https://www.ablenews.co.kr/news/articleView.html?idxno=234900</link>
-      <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=234900</guid>
-      <pubDate>2026-11-26T11:31:51.000Z</pubDate>
-      <content:encoded>【에이블뉴스 이슬기 기자】장애인 소상공인·영세기업 대표자 2명 중 1명은 고용보험에 가입하지 않은 것으로 나타났다. 사회보험에 가입한 대표자들도 보험 가입을 유지하는 데 어려움을 겪는 등 영세 장애인기업의 사회안전망이 취약한 것으로 조사됐다.장애인기업종합지원센터는 이 같은 내용을 담은 &apos;2026년 10월 장애인기업 동향 조사&apos; 결과를 26일 발표했다.이번 조사에서는 장애인기업 대표자의 사회보험 가입 현황도 함께 조사했다. 사회보험은 사업주가 경영 과정에서 겪을 수 있는 업무상 질병·재해, 폐업 등으로 인한 경제적 위험에 대비하기 위</content:encoded>
-    </item>
-    <item>
-      <title>시각장애인 김예지·서미화 의원, &quot;안마사 제도는 생존권&quot; 합헌 촉구 한목소리</title>
-      <link>https://www.ablenews.co.kr/news/articleView.html?idxno=234904</link>
-      <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=234904</guid>
-      <pubDate>2026-11-26T12:04:09.000Z</pubDate>
-      <content:encoded>【에이블뉴스 이슬기 기자】시각장애인 당사자인 국민의힘 김예지 의원과 더불어민주당 서미화 의원이 26일 각각 헌법재판소 앞에서 열린 대한안마사협회 기자회견과 국회 소통관에서 시각장애인 안마사 생존권 보장을 위한 헌법재판소의 합헌 결정을 한목소리로 촉구했다.헌법재판소는 이날 오후 2시 시각장애인에게만 안마사 자격과 안마시술소 개설을 허용한 의료법 제82조 등에 대한 헌법소원 사건을 선고할 예정이다.현행 의료법은 시각장애인만 안마사 자격을 인정받을 수 있도록 규정한다. 또 안마사 자격이 없는 사람의 안마시술소 또는 안마원을 개설을 금지하</content:encoded>
-    </item>
-    <item>
-      <title>누림센터, 기본사회위원회 정책 아이디어 공모전 ‘은상’ 수상</title>
-      <link>https://www.ablenews.co.kr/news/articleView.html?idxno=234905</link>
-      <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=234905</guid>
-      <pubDate>2026-11-26T13:44:52.000Z</pubDate>
-      <content:encoded>【에이블뉴스 이슬기 기자】경기도장애인복지종합지원센터(이하 누림센터)는 대통령 직속 기본사회위원회가 주최한 ‘모두의 기본사회! 정책 아이디어 공모전’에서 누림센터 최나리 과장이 제안한 ‘경기북부 고령장애인 &amp; 쉬었음 청년 ‘돌봄+참여’ 연계 모델’이 은상을 수상했다고 26일 밝혔다.이번 공모전에는 전국에서 881건의 정책 아이디어가 접수됐다. 최나리 과장은 본선에 오른 15팀 가운데 하나로 정책전문가와 함께 제안을 다듬는 ‘정책고도화’ 과정을 거쳤고, 온라인 국민투표와 전문가 최종심사를 통해 은상 수상자로 선정됐다.수상작 ‘경기북부</content:encoded>
-    </item>
-    <item>
-      <title>광주지역 신경·근육장애인들 “일자리 개수보다 계속 일할 수 있는 환경이 중요”</title>
-      <link>https://www.ablenews.co.kr/news/articleView.html?idxno=234907</link>
-      <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=234907</guid>
-      <pubDate>2026-11-26T15:27:52.000Z</pubDate>
-      <content:encoded>【에이블뉴스 이슬기 기자】한국근육장애인협회가 지난 25일 전남광주통합특별시의회 광주청사 4층 대회의실에서 ‘신경·근육장애인의 일할 권리 보장과 일자리 다양성 확보를 위한 정책간담회’를 개최했다.이번 간담회는 전남광주통합특별시근육장애인협회와 한국근육장애인협회, 국회의원 서미화가 공동주최하고 보건복지부가 후원했으며, 지역 신경근육계 질환 환우와 가족, 지역 행정기관 담당자, 학계 전문가, 장애인복지 현장 실무자 등이 함께했다.특히 보건복지부 후원으로 추진한 ‘2026년 신경근육장애인 지역별 정책간담회’의 세 번째 자리다. 1차 서울,</content:encoded>
-    </item>
-    <item>
-      <title>경북발달장애인훈련센터, ‘중복발달장애인 특별과정 수료식’</title>
-      <link>https://www.ablenews.co.kr/news/articleView.html?idxno=234894</link>
-      <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=234894</guid>
-      <pubDate>2026-11-26T16:00:00.000Z</pubDate>
-      <content:encoded>【에이블뉴스 백민 기자】 한국장애인고용공단 경북발달장애인훈련센터는 26일 포항명도학교와 협력해 2026년 중복발달장애인 특별과정에 참여한 포항명도학교 재학생 6명에 대한 수료식을 개최했다.이번 특별과정은 포항명도학교 재학생 6명을 대상으로 진로 직업과정과 직업 체험 과정으로 구성해 총 10회기에 걸쳐 진행됐으며 학생들은 개인별 특성과 직업적 흥미를 고려한 맞춤형 진로, 직업교육과 다양한 직업 체험을 통해 직업에 대한 이해를 높이고 자신의 적성과 가능성을 탐색하는 시간을 가졌다.특히 과정은 경북지역 최초로 중복발달장애인을 대상으로 운</content:encoded>
-    </item>
-    <item>
-      <title>‘2026 KPC 국제청소년스포츠캠프’ 성료··패럴림픽 무브먼트 확산 기여</title>
-      <link>https://www.ablenews.co.kr/news/articleView.html?idxno=234911</link>
-      <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=234911</guid>
-      <pubDate>2026-11-26T16:09:28.000Z</pubDate>
-      <content:encoded>【에이블뉴스 권중훈 기자】 대한장애인체육회(회장 정진완)가 주최한 ‘2026 KPC 국제청소년스포츠캠프’가 지난 16일부터 24일까지 이천선수촌에서 아시아 18개국에서 79명의 선수단이 참가한 가운데 진행됐다.국제청소년스포츠캠프는 패럴림픽 무브먼트 확산을 목적으로 2015년 대한장애인체육회 창립 10주년을 계기로 시작됐으며, 올해 12회째를 맞았다.특히 올해는 국제패럴림픽위원회(IPC)가 추진하는 ‘2026 멘토링 허브(Mentoring Hubs)’ 사업과 연계해 선수 중심의 종목별 아카데미를 운영했다. 여기에 ▲등급분류 교육 ▲기</content:encoded>
     </item>
     <item>
       <title>‘2026 KPC 국제청소년스포츠캠프’ 성료··패럴림픽 무브먼트 확산 기여</title>
@@ -761,34 +635,6 @@
       <content:encoded>【에이블뉴스 이슬기 기자】한국장애인고용공단이 한국지방자치학회가 주최한 ‘2026 지방정부·공공기관 혁신 우수사례 공모전’에서 ‘발달장애인을 위한 알기 쉬운 자료 제작지원 AI 서비스’로 AI혁신 부문 대상(최고상)을 받았다고 26일 밝혔다.이번 공모전은 혁신리더십, ESG·지속가능성, AI혁신, 지역소멸 대응·지역활성화, 공공서비스·정책혁신 등 5개 분야에서 전국 지방정부와 공공기관의 혁신 사례를 모집했다.공단은 장애인 고용을 위한 기관 고유의 독창적 AI 모델을 자체 개발한 혁신성과 그 노력을 높이 평가받아 AI혁신 부문 대상 사</content:encoded>
     </item>
     <item>
-      <title>장애인공단, 지방정부·공공기관 혁신 우수사례 공모전 ‘대상’ 수상</title>
-      <link>https://www.ablenews.co.kr/news/articleView.html?idxno=234909</link>
-      <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=234909</guid>
-      <pubDate>2026-11-26T16:10:25.000Z</pubDate>
-      <content:encoded>【에이블뉴스 이슬기 기자】한국장애인고용공단이 한국지방자치학회가 주최한 ‘2026 지방정부·공공기관 혁신 우수사례 공모전’에서 ‘발달장애인을 위한 알기 쉬운 자료 제작지원 AI 서비스’로 AI혁신 부문 대상(최고상)을 받았다고 26일 밝혔다.이번 공모전은 혁신리더십, ESG·지속가능성, AI혁신, 지역소멸 대응·지역활성화, 공공서비스·정책혁신 등 5개 분야에서 전국 지방정부와 공공기관의 혁신 사례를 모집했다.공단은 장애인 고용을 위한 기관 고유의 독창적 AI 모델을 자체 개발한 혁신성과 그 노력을 높이 평가받아 AI혁신 부문 대상 사</content:encoded>
-    </item>
-    <item>
-      <title>헌재 &quot;시각장애인만 안마사 자격 허용은 합헌&quot;‥6번째 결정</title>
-      <link>https://www.ablenews.co.kr/news/articleView.html?idxno=234908</link>
-      <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=234908</guid>
-      <pubDate>2026-11-26T16:10:45.000Z</pubDate>
-      <content:encoded>【에이블뉴스 이슬기 기자】시각장애인에게만 안마사 자격을 인정한 의료법 조항이 헌법에 어긋나지 않는다고 헌법재판소가 재확인했다.헌재는 26일 재판관 8대 1 의견으로 의료법 제82조 제1항의 안마사 자격 제한 조항에 대해 합헌 결정을 유지했다. 안마사 자격을 인정받지 않은 사람의 안마시술소 개설을 금지한 조항에 대해서는 재판관 전원일치 의견으로 합헌 결정했다.현행 의료법은 시각장애인만 안마사 자격을 인정받을 수 있도록 규정한다. 또 안마사 자격이 없는 사람의 안마시술소 또는 안마원을 개설을 금지하고, 안마사 자격 없는 사람이 영리 목</content:encoded>
-    </item>
-    <item>
-      <title>장애인을 소중히 대하고 지키기 위한 모임이 열려요</title>
-      <link>https://www.ablenews.co.kr/news/articleView.html?idxno=234910</link>
-      <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=234910</guid>
-      <pubDate>2026-11-26T16:14:52.000Z</pubDate>
-      <content:encoded>어떤 내용일까요? 1. 정신장애인*이 직접 준비한 모임이 11월 30일에 열려요.2. 가족과 병원만 고생하지 않고 동네가 함께 돕는 법을 찾아요.3. 영화를 함께 보고 궁금한 점을 자유롭게 질문하며 대화해요.* 정신장애인: 마음이 아프거나 병이 생겨서 생각이나 행동을 조절하고 일상생활을 하는 데 어려움을 겪는 사람이에요. 정신장애인이 직접 준비한 모임이 11월 30일에 열려요11월 30일 오후 1시부터 5시 30분까지 서울 종로구 &apos;NUGUNA(누구나)&apos; 건물 12층에서 행사가 열려요.정신장애인이 스스로의 권리*를 지키기 위해 직접</content:encoded>
-    </item>
-    <item>
-      <title>접근성의 확장과 접근권의 심화</title>
-      <link>https://www.ablenews.co.kr/news/articleView.html?idxno=234864</link>
-      <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=234864</guid>
-      <pubDate>2026-11-26T17:30:00.000Z</pubDate>
-      <content:encoded>【에이블뉴스 김경식 칼럼니스트】처음 접근성에 관심을 가졌을 때 나의 질문은 장애인이 시설과 재화, 서비스를 실제로 이용할 기회와 가능성을 갖고 있는가에 가까웠다. 건물에 들어갈 수 있는지, 교통수단을 이용할 수 있는지, 인터넷과 모바일 기기를 사용할 수 있는지가 중요한 관심사였다. 시간이 흐르면서 이러한 문제를 바라보는 관점도 깊어졌다. 이용할 수 있는 조건을 마련하는 일과 함께, 장애인이 동등한 시민으로서 그 조건의 보장을 당당하게 요구할 수 있다는 점에 주목하게 된 것이다. 현재 내가 지속적으로 연구하는 접근권의 매개적 성격은</content:encoded>
-    </item>
-    <item>
       <title>접근성의 확장과 접근권의 심화</title>
       <link>https://www.ablenews.co.kr/news/articleView.html?idxno=234864</link>
       <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=234864</guid>
@@ -801,41 +647,6 @@
       <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=234789</guid>
       <pubDate>2026-11-26T17:31:00.000Z</pubDate>
       <content:encoded>【에이블뉴스 오윤희 칼럼니스트】 예비 초등 엄마의 걱정은 끝이 없다아이의 초등학교 입학을 앞두고 한동안 마음이 복잡했다. 어느 학교에 보내야 할지, 새로운 환경에 잘 적응할지, 친구들과는 잘 지낼지. 걱정이 끝이 없었다.오랜 고민 끝에 집에서 300m 떨어진 초등학교에 보내기로 했다. 평소 산책하다 자주 마주치던 학교다. 아이는 그곳의 넓은 운동장을 무척 좋아한다. 익숙한 동네에서 좋아하는 운동장이 있는 학교로 첫 등교를 한다는 사실이 마음에 들었다.그런데 학교가 정해지니 이번에는 입학 준비가 걱정이다. 아이는 한글을 곧잘 읽지만</content:encoded>
-    </item>
-    <item>
-      <title>잘하지 못하는 것보다 잘하는 것을 바라보기로 했다</title>
-      <link>https://www.ablenews.co.kr/news/articleView.html?idxno=234789</link>
-      <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=234789</guid>
-      <pubDate>2026-11-26T17:31:00.000Z</pubDate>
-      <content:encoded>【에이블뉴스 오윤희 칼럼니스트】 예비 초등 엄마의 걱정은 끝이 없다아이의 초등학교 입학을 앞두고 한동안 마음이 복잡했다. 어느 학교에 보내야 할지, 새로운 환경에 잘 적응할지, 친구들과는 잘 지낼지. 걱정이 끝이 없었다.오랜 고민 끝에 집에서 300m 떨어진 초등학교에 보내기로 했다. 평소 산책하다 자주 마주치던 학교다. 아이는 그곳의 넓은 운동장을 무척 좋아한다. 익숙한 동네에서 좋아하는 운동장이 있는 학교로 첫 등교를 한다는 사실이 마음에 들었다.그런데 학교가 정해지니 이번에는 입학 준비가 걱정이다. 아이는 한글을 곧잘 읽지만</content:encoded>
-    </item>
-    <item>
-      <title>삶의 마지막까지 선택할 권리, 장애인도 ‘내 뜻대로 장례’</title>
-      <link>https://www.ablenews.co.kr/news/articleView.html?idxno=234913</link>
-      <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=234913</guid>
-      <pubDate>2026-11-27T07:37:54.000Z</pubDate>
-      <content:encoded>【에이블뉴스 백민 기자】 장애인이 생전에 자신의 장례 방식과 장례를 주관할 사람을 결정하고 사망 이후에도 그 뜻이 존중받을 수 있도록 혈연 중심의 장례 제도를 자기결정권 중심으로 전환해야 한다는 목소리가 나왔다.장애인거주시설에서 벗어나 지역사회에서 친구와 동료를 만나며 살아온 장애인도 생의 마지막 순간에는 혈연 중심의 장례 제도라는 벽에 부딪히고 있기 때문이다.장애와 인권 발바닥 행동은 26일 오후 2시 서울 여의도 이룸센터에서 ‘장애인 장례 현황과 개선 과제 토론회 : 삶의 마지막까지 선택할 권리’를 개최했다.“나의 장례, 내가</content:encoded>
-    </item>
-    <item>
-      <title>울산장애인재활협회, 2026년 재활컨퍼런스 재능대회 ‘꿈끼★폭발’ 성료</title>
-      <link>https://www.ablenews.co.kr/news/articleView.html?idxno=234929</link>
-      <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=234929</guid>
-      <pubDate>2026-11-27T08:58:00.000Z</pubDate>
-      <content:encoded>【에이블뉴스 백민 기자】 울산광역시장애인재활협회(회장 김병철)는 지난 25일 호텔현대 바이 라한 울산에서 울산시민 130명이 참석한 가운데 2026년 재활컨퍼런스 재능대회 ‘꿈끼★폭발－사랑 ON, 재능 ON’을 성황리에 개최했다.이번 대회는 장애인의 자기표현과 문화예술 참여 기회를 넓히고자 마련됐다. 전문적인 공연부터 일상에서 즐기는 활동과 경험까지 자유롭게 발표하며 지역사회와 교류할 수 있도록 구성했다.대회에는 장애인과 장애가정 비장애인, 특수교육대상자 등 총 15개 팀이 참가해 노래, 악기연주, 밴드, 댄스, 판소리, 스토리텔링</content:encoded>
-    </item>
-    <item>
-      <title>서울재활병원 홍보대사 차인표, 환자·가족 위한 북콘서트 성료</title>
-      <link>https://www.ablenews.co.kr/news/articleView.html?idxno=234927</link>
-      <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=234927</guid>
-      <pubDate>2026-11-27T08:58:00.000Z</pubDate>
-      <content:encoded>【에이블뉴스 백민 기자】 서울재활병원(병원장 이지선)은 지난 24일 신관 7층 윤한기념관에서 병원 홍보대사인 배우 겸 소설가 차인표 작가를 초청해 환자·보호자·임직원을 위한 북콘서트를 개최했다.이번 북콘서트는 서울재활병원 홍보대사로 활동하고 있는 차인표 작가가 환자와 가족, 임직원들을 직접 만나 책과 이야기를 나누기 위해 마련됐다. 치료와 재활에 집중해 온 환자와 가족들이 병원 안에서 문화예술을 접하고 일상의 여유를 누릴 수 있도록 준비한 자리다.차인표 작가는 자신의 신작 장편소설 ‘우리동네 도서관’을 중심으로 작품에 담긴 이야기와</content:encoded>
-    </item>
-    <item>
-      <title>장총련, ‘2026 대한민국 장애인대회’ 성황리 마무리</title>
-      <link>https://www.ablenews.co.kr/news/articleView.html?idxno=234926</link>
-      <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=234926</guid>
-      <pubDate>2026-11-27T08:58:00.000Z</pubDate>
-      <content:encoded>【에이블뉴스 백민 기자】 한국장애인단체총연합회(이하 장총련, 상임대표 이영석)는 지난 26일 UN에서 지정한 ‘세계 장애인의 날’을 기념해 ‘2026 대한민국 장애인대회’를 개최했다.대한민국 장애인대회는 장애인당사자주의 확산과 장애인복지 발전에 기여한 공이 크고 장애인의 인권 향상과 권익 옹호, 자립생활, 고용, 사회참여 등 각 분야에서 헌신해 온 활동가들을 발굴·격려하고 장애계의 화합과 발전을 도모하기 위해 마련되는 자리다.장총련은 1996년부터 장애인복지 현장에서 묵묵히 소임을 다해 온 활동가들을 발굴하고 격려해 왔으며 올해로</content:encoded>
     </item>
     <item>
       <title>서울재활병원 홍보대사 차인표, 환자·가족 위한 북콘서트 성료</title>
@@ -1193,6 +1004,195 @@
       <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=234952</guid>
       <pubDate>2026-11-27T18:19:05.000Z</pubDate>
       <content:encoded>【에이블뉴스 백민 기자】 정신장애인의 일할 권리를 보장하기 위해 장애등록 여부가 아닌 개인의 고용지원 필요도를 기준으로 서비스를 제공하고 미등록 정신장애인도 고용지원체계 안으로 포용해야 한다는 제언이 제기됐다.특히 정신질환 발병 시기와 장애등록 시기의 간극으로 청년기 일할 기회를 놓치는 문제를 해결하기 위한 일 경험 시범사업과 고용지원 대상 확대를 위한 관련 법률 개정 등이 방안으로 제시됐다.한국장애인단체총연맹과 대한정신장애인가족협회 서울지부, 더불어민주당 서미화 의원은 27일 오후 2시 ‘정신장애인 일할 권리 보장을 위한 정책토론</content:encoded>
+    </item>
+    <item>
+      <title>충북장복, ‘발달장애인 권익증진의 날’ 행사 성료</title>
+      <link>https://www.ablenews.co.kr/news/articleView.html?idxno=234971</link>
+      <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=234971</guid>
+      <pubDate>2026-11-30T09:00:00.000Z</pubDate>
+      <content:encoded>【에이블뉴스 백민 기자】 충청북도장애인종합복지관(김기용 관장, 이하 충북장복)은 지난 27일 유네스코국제무예센터에서 ‘발달장애인 권익증진의 날’ 행사를 개최했다.올해로 7회를 맞이한 ‘발달장애인 권익증진의 날’은 충청북도장애인종합복지관에서 발달장애인의 권익증진과 사회통합을 위해 지정한 날로 발달장애인(1)과 비장애인(1), 둘(2)이 만나 친구(7)가 된다는 의미를 담고 있다.이날 행사에는 다양한 문화공연 관람과 발달장애인 권익발표회가 진행됐다. 특히 권익발표회에서는 발달장애인이 단순한 행사 참여를 넘어 권리와 경험을 표현하는 주체</content:encoded>
+    </item>
+    <item>
+      <title>개발원 충남센터, 최중증 발달장애인 돌봄 현장 경험·운영 과제 공유</title>
+      <link>https://www.ablenews.co.kr/news/articleView.html?idxno=234965</link>
+      <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=234965</guid>
+      <pubDate>2026-11-30T09:00:00.000Z</pubDate>
+      <content:encoded>【에이블뉴스 이슬기 기자】한국장애인개발원 충청남도장애아동·발달장애인지원센터(이하 충남센터)가 지난 27일 아산 올드밀에서 ‘2026년 최중증 발달장애인 통합돌봄서비스 종사자 2차 네트워크 활동’을 개최했다.이번 행사는 제공기관 종사자들이 운영 경험과 현장 정보를 나누고 협력 관계를 형성하기 위해 마련됐다. 충남지역 제공기관 10곳에서 선임 종사자 등 16명이 참석해 기관별 사업 운영 현황과 현장의 어려움을 공유했다.참석자들은 이용자와 제공인력 간 일대일 지원을 기반으로 서비스가 운영되는 만큼, 담당 인력이 교육이나 교류 활동에 참여</content:encoded>
+    </item>
+    <item>
+      <title>사회보장정보원 아이마중, ‘모바일 앱 접근성 품질인증’ 4년 연속 획득</title>
+      <link>https://www.ablenews.co.kr/news/articleView.html?idxno=234964</link>
+      <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=234964</guid>
+      <pubDate>2026-11-30T09:00:00.000Z</pubDate>
+      <content:encoded>【에이블뉴스 이슬기 기자】한국사회보장정보원은 임신·출산 모바일 앱 ‘아이마중’이 과학기술정보통신부 지정 웹 접근성 품질인증기관으로부터 ‘모바일 앱(iOS, Android) 접근성 품질인증’을 4년 연속으로 획득했다고 30일 밝혔다.‘아이마중’은 2023년 2월에 출시되어 임산부 신고 및 모자보건서비스 7종 신청, 표준 모자보건수첩 관리, 임신·출산 맞춤형 정보 등을 제공하는 임산·출산 모바일 앱이다.모바일 앱 접근성 품질인증은 장애인 등 누구나 편리하게 모바일 앱을 이용할 수 있는지에 대한 접근성 표준지침 심사 항목을 모두 충족한</content:encoded>
+    </item>
+    <item>
+      <title>부산시, 지자체 최초 장애인 특화 공유오피스 ‘이음워크’ 운영</title>
+      <link>https://www.ablenews.co.kr/news/articleView.html?idxno=234962</link>
+      <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=234962</guid>
+      <pubDate>2026-11-30T09:00:00.000Z</pubDate>
+      <content:encoded>【에이블뉴스 이슬기 기자】부산시가 장애인 근로자, 구직자, 창업자 등에게 안정적인 업무환경과 다양한 직업 활동 기회를 제공하기 위해 전국 지자체 최초로 장애인 특화 공유오피스 &apos;이음워크&apos;를 조성하고, 내년 3월까지 시범 운영한다고 30일 밝혔다.‘이음워크’는 사람과 공간, 일과 새로운 기회를 연결한다는 의미를 담은 장애인 특화 공유 업무공간으로, 지난 4월 ‘B-일사천리 프로젝트’ 비전 선포 당시 구상한 첫 번째 사업이다.부산장애인종합회관(중앙대로196번길 12-3, 5층)에 조성된 &apos;이음워크&apos;는 장애인의 업무 특성과 편의를 고려한</content:encoded>
+    </item>
+    <item>
+      <title>사회보장정보원 아이마중, ‘모바일 앱 접근성 품질인증’ 4년 연속 획득</title>
+      <link>https://www.ablenews.co.kr/news/articleView.html?idxno=234964</link>
+      <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=234964</guid>
+      <pubDate>2026-11-30T09:00:00.000Z</pubDate>
+      <content:encoded>【에이블뉴스 이슬기 기자】한국사회보장정보원은 임신·출산 모바일 앱 ‘아이마중’이 과학기술정보통신부 지정 웹 접근성 품질인증기관으로부터 ‘모바일 앱(iOS, Android) 접근성 품질인증’을 4년 연속으로 획득했다고 30일 밝혔다.‘아이마중’은 2023년 2월에 출시되어 임산부 신고 및 모자보건서비스 7종 신청, 표준 모자보건수첩 관리, 임신·출산 맞춤형 정보 등을 제공하는 임산·출산 모바일 앱이다.모바일 앱 접근성 품질인증은 장애인 등 누구나 편리하게 모바일 앱을 이용할 수 있는지에 대한 접근성 표준지침 심사 항목을 모두 충족한</content:encoded>
+    </item>
+    <item>
+      <title>한시련 제작 화면해설방송 주간 편성안내(11월 30일~12월 6일)</title>
+      <link>https://www.ablenews.co.kr/news/articleView.html?idxno=234975</link>
+      <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=234975</guid>
+      <pubDate>2026-11-30T09:11:00.000Z</pubDate>
+      <content:encoded>11월 30일 월요일KTV 11월 30일 월요일 00시55분~01시25분 인간극장 (농튜버 주안 씨의 해 뜰 날 1부)KTV 11월 30일 월요일 01시25분~01시55분 인간극장 (농튜버 주안 씨의 해 뜰 날 2부)KTV 11월 30일 월요일 01시55분~02시25분 인간극장 (농튜버 주안 씨의 해 뜰 날 3부)KTV 11월 30일 월요일 02시25분~02시50분 인간극장 (농튜버 주안 씨의 해 뜰 날 4부)tvN DRAMA 11월 30일 월요일 02시25분~03시30분 불가살 13화KTV 11월 30일 월요일 02시50분~03시</content:encoded>
+    </item>
+    <item>
+      <title>한시련 제작 화면해설방송 주간 편성안내(11월 30일~12월 6일)</title>
+      <link>https://www.ablenews.co.kr/news/articleView.html?idxno=234975</link>
+      <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=234975</guid>
+      <pubDate>2026-11-30T09:11:00.000Z</pubDate>
+      <content:encoded>11월 30일 월요일KTV 11월 30일 월요일 00시55분~01시25분 인간극장 (농튜버 주안 씨의 해 뜰 날 1부)KTV 11월 30일 월요일 01시25분~01시55분 인간극장 (농튜버 주안 씨의 해 뜰 날 2부)KTV 11월 30일 월요일 01시55분~02시25분 인간극장 (농튜버 주안 씨의 해 뜰 날 3부)KTV 11월 30일 월요일 02시25분~02시50분 인간극장 (농튜버 주안 씨의 해 뜰 날 4부)tvN DRAMA 11월 30일 월요일 02시25분~03시30분 불가살 13화KTV 11월 30일 월요일 02시50분~03시</content:encoded>
+    </item>
+    <item>
+      <title>익산시장애인평생교육센터, 재가·미혼 장애인 자립 ‘사랑의 김장 체험’ 진행</title>
+      <link>https://www.ablenews.co.kr/news/articleView.html?idxno=234969</link>
+      <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=234969</guid>
+      <pubDate>2026-11-30T09:12:00.000Z</pubDate>
+      <content:encoded>【에이블뉴스 권중훈 기자】 익산시장애인평생교육센터(센터장 임은미)가 지난 27일 센터 내에서 재가 및 미혼 장애인 40여 명이 참여한 가운데 자립 역량 강화를 위한 ‘사랑의 김장 체험’을 진행했다.이번 행사는 홀로 생활하거나 외부 활동이 적은 장애인이 김장을 직접 경험하며 식생활 자립 능력을 키우고, 이웃과 소통하며 사회적 고립감을 해소할 수 있도록 마련됐다.참여 교육생들은 강사와 자원봉사자의 안내에 따라 절임 배추에 양념을 버무리고 포장하는 전 과정에 직접 참여했으며, 완성된 김치는 각 가정으로 전달됐다.한 교육생은 “혼자서는 엄</content:encoded>
+    </item>
+    <item>
+      <title>대한장애인체육회, 복권기금으로 장애인 체육활동 지원</title>
+      <link>https://www.ablenews.co.kr/news/articleView.html?idxno=234968</link>
+      <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=234968</guid>
+      <pubDate>2026-11-30T09:12:49.000Z</pubDate>
+      <content:encoded>【에이블뉴스 백민 기자】 대한장애인체육회는 지난 2015년부터 복권위원회의 ‘장애인 체육활성화 지원사업’을 통해 장애인의 체육 참여기회를 확대하고 전문체육 경쟁력을 강화하고 있다고 30일 밝혔다.국민의 복권 구매로 조성된 복권기금은 장애인이 일상에서 스포츠를 즐기고 전문선수로 성장해 국제무대에 도전할 수 있는 기반을 마련하는 데 활용되고 있다.생활체육 분야에서는 ▲장애인 생활체육교실 및 동호회 운영 ▲찾아가는 생활체육서비스 등을 지원해 장애인이 일상에서 쉽게 체육활동에 참여할 수 있는 환경을 조성하고 있다. 특히 장애인과 비장애인이</content:encoded>
+    </item>
+    <item>
+      <title>대한장애인체육회, 복권기금으로 장애인 체육활동 지원</title>
+      <link>https://www.ablenews.co.kr/news/articleView.html?idxno=234968</link>
+      <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=234968</guid>
+      <pubDate>2026-11-30T09:12:49.000Z</pubDate>
+      <content:encoded>【에이블뉴스 백민 기자】 대한장애인체육회는 지난 2015년부터 복권위원회의 ‘장애인 체육활성화 지원사업’을 통해 장애인의 체육 참여기회를 확대하고 전문체육 경쟁력을 강화하고 있다고 30일 밝혔다.국민의 복권 구매로 조성된 복권기금은 장애인이 일상에서 스포츠를 즐기고 전문선수로 성장해 국제무대에 도전할 수 있는 기반을 마련하는 데 활용되고 있다.생활체육 분야에서는 ▲장애인 생활체육교실 및 동호회 운영 ▲찾아가는 생활체육서비스 등을 지원해 장애인이 일상에서 쉽게 체육활동에 참여할 수 있는 환경을 조성하고 있다. 특히 장애인과 비장애인이</content:encoded>
+    </item>
+    <item>
+      <title>장애인개발원, 직원 주도 갈등예방 활동으로 조직혁신대상 ‘장려상’ 수상</title>
+      <link>https://www.ablenews.co.kr/news/articleView.html?idxno=234967</link>
+      <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=234967</guid>
+      <pubDate>2026-11-30T09:12:57.000Z</pubDate>
+      <content:encoded>【에이블뉴스 이슬기 기자】한국장애인개발원(이하 개발원)이 지난 27일 한성대학교 상상관에서 열린 ‘2026년도 한국조직학회 조직혁신대상’ 시상식에서 장려상을 수상했다.조직혁신대상은 사단법인 한국조직학회가 공공·민간 부문의 조직혁신 우수사례를 발굴하고 확산하기 위해 올해 제정한 상이다. 개발원은 직원들이 직접 갈등 요인을 찾고 개선방안을 논의하는 갈등예방 활동을 혁신사례로 제출했다.활동을 이끈 ‘코넥트 코디(Connect KODDI)’ 갈등예방협의회에는 성별·연령·직급·소속이 다양한 직원 15명이 자발적으로 참여했다. 협의회는 직원들</content:encoded>
+    </item>
+    <item>
+      <title>장애인개발원, 직원 주도 갈등예방 활동으로 조직혁신대상 ‘장려상’ 수상</title>
+      <link>https://www.ablenews.co.kr/news/articleView.html?idxno=234967</link>
+      <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=234967</guid>
+      <pubDate>2026-11-30T09:12:57.000Z</pubDate>
+      <content:encoded>【에이블뉴스 이슬기 기자】한국장애인개발원(이하 개발원)이 지난 27일 한성대학교 상상관에서 열린 ‘2026년도 한국조직학회 조직혁신대상’ 시상식에서 장려상을 수상했다.조직혁신대상은 사단법인 한국조직학회가 공공·민간 부문의 조직혁신 우수사례를 발굴하고 확산하기 위해 올해 제정한 상이다. 개발원은 직원들이 직접 갈등 요인을 찾고 개선방안을 논의하는 갈등예방 활동을 혁신사례로 제출했다.활동을 이끈 ‘코넥트 코디(Connect KODDI)’ 갈등예방협의회에는 성별·연령·직급·소속이 다양한 직원 15명이 자발적으로 참여했다. 협의회는 직원들</content:encoded>
+    </item>
+    <item>
+      <title>영유아 발달정보부터 장애아동 지원서비스까지, &apos;장애아동지원센터 누리집&apos; 개통</title>
+      <link>https://www.ablenews.co.kr/news/articleView.html?idxno=234963</link>
+      <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=234963</guid>
+      <pubDate>2026-11-30T09:13:00.000Z</pubDate>
+      <content:encoded>【에이블뉴스 이슬기 기자】한국장애인개발원(이하 개발원)이 30일 영유아 발달정보와 장애아동 지원서비스를 안내하는 ‘장애아동지원센터 누리집(http://www.broso.or.kr/child)’을 개통했다.이번 누리집은 발달지연이 의심되는 영유아와 장애아동 및 그 가족이 여러 기관에 분산된 정보를 한곳에서 찾아볼 수 있도록 마련됐다.이용자는 ‘영유아 발달정보’에서 자녀의 연령별 발달 특성을, ‘센터사업’에서 영유아 조기개입서비스와 개인별지원계획 등 주요 지원사업의 대상, 신청방법, 이용절차를 확인할 수 있다.‘서비스 제공기관 찾기’는</content:encoded>
+    </item>
+    <item>
+      <title>클래식 음악 영화 ‘왼손 피아니스트’ 30일 개봉‥9개 극장 상영</title>
+      <link>https://www.ablenews.co.kr/news/articleView.html?idxno=234961</link>
+      <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=234961</guid>
+      <pubDate>2026-11-30T09:13:00.000Z</pubDate>
+      <content:encoded>【에이블뉴스 이슬기 기자】이훈 피아니스트의 실화를 바탕으로 제작된 클래식 음악 영화 &lt;왼손 피아니스트&gt;가 30일 개봉했다.&lt;왼손 피아니스트&gt;는 서울 라이카시네마, 필름포럼, KT&amp;G 상상마당 홍대 시네마, 낭만극장, 인천 미림극장, 부평대한극장, 창원 씨네아트리좀, 목포 시네마엠엠, 울진작은영화관 등 전국 9개 극장에서 순차적으로 관객들과 만날 예정이다.이에 앞서 지난 25일 서울 마포구 극동방송아트홀에서 VIP 특별 시사회를 성황리에 마쳤다.공동제작자인 사회적기업 툴뮤직 정은현 대표의 사회로 진행된 이날 시사회에는 제작자 홍재일·</content:encoded>
+    </item>
+    <item>
+      <title>음성해설 앱 비전보이스 개발한 한동호 대표</title>
+      <link>https://www.ablenews.co.kr/news/articleView.html?idxno=234953</link>
+      <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=234953</guid>
+      <pubDate>2026-11-30T09:13:00.000Z</pubDate>
+      <content:encoded>【에이블뉴스 서인환 칼럼니스트】오는 12월 3일 오후 4시 서울 더샵갤러리(4층 전시장)에서 연말 패션쇼가 열린다. 패션쇼 이름은 영문으로 ‘STYLE CODE D.H.K’이다. D.H.K는 디자이너 김다희의 영문 이름이다.이 패션쇼에 시각장애인들을 초청했는데, 김다희 디자이너는 “예술은 마음을 물들이고, 패션은 아름다움을 표현하며, 나눔은 세상을 더욱 빛나게 합니다. 눈으로 보는 아름다움을 마음으로 느끼고 소리로 만나는 패션의 감동, 시각장애인 관객분들을 특별 초청하여 패션이 지닌 예술적 아름다움과 설렘을 온전히 전하고, 서로의</content:encoded>
+    </item>
+    <item>
+      <title>[알기 쉬운 안전이야기14] 화상 사고를 예방해요-2</title>
+      <link>https://www.ablenews.co.kr/news/articleView.html?idxno=234893</link>
+      <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=234893</guid>
+      <pubDate>2026-11-30T09:13:00.000Z</pubDate>
+      <content:encoded>한국장애인고용공단 고용개발원에서는 발달장애인이 스스로 정보를 보고 이해할 수 있도록 고용확대 및 고용안정 관련 &apos;알기 쉬운 자료&apos;를 매년 개발, 보급하고 있다. 이에 개발한 ‘발달장애인을 위한 직장생활에 꼭 필요한 안전이야기’를 연재한다.‘발달장애인을 위한 직장생활에 꼭 필요한 안전이야기’는 출·퇴근 사고 및 감염병 예방, 산업재해 유형별 안전수칙 등의 내용으로 구성되어 있으며, 발달장애인이 작업현장에서 경험하는 사례를 조사, 반영하여 만든 책이다.화상 사고는 불이나 뜨거운 물에 데이는 것을 말합니다. 뜨거운 음식물이 담긴 그릇을</content:encoded>
+    </item>
+    <item>
+      <title>클래식 음악 영화 ‘왼손 피아니스트’ 30일 개봉‥9개 극장 상영</title>
+      <link>https://www.ablenews.co.kr/news/articleView.html?idxno=234961</link>
+      <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=234961</guid>
+      <pubDate>2026-11-30T09:13:00.000Z</pubDate>
+      <content:encoded>【에이블뉴스 이슬기 기자】이훈 피아니스트의 실화를 바탕으로 제작된 클래식 음악 영화 &lt;왼손 피아니스트&gt;가 30일 개봉했다.&lt;왼손 피아니스트&gt;는 서울 라이카시네마, 필름포럼, KT&amp;G 상상마당 홍대 시네마, 낭만극장, 인천 미림극장, 부평대한극장, 창원 씨네아트리좀, 목포 시네마엠엠, 울진작은영화관 등 전국 9개 극장에서 순차적으로 관객들과 만날 예정이다.이에 앞서 지난 25일 서울 마포구 극동방송아트홀에서 VIP 특별 시사회를 성황리에 마쳤다.공동제작자인 사회적기업 툴뮤직 정은현 대표의 사회로 진행된 이날 시사회에는 제작자 홍재일·</content:encoded>
+    </item>
+    <item>
+      <title>음성해설 앱 비전보이스 개발한 한동호 대표</title>
+      <link>https://www.ablenews.co.kr/news/articleView.html?idxno=234953</link>
+      <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=234953</guid>
+      <pubDate>2026-11-30T09:13:00.000Z</pubDate>
+      <content:encoded>【에이블뉴스 서인환 칼럼니스트】오는 12월 3일 오후 4시 서울 더샵갤러리(4층 전시장)에서 연말 패션쇼가 열린다. 패션쇼 이름은 영문으로 ‘STYLE CODE D.H.K’이다. D.H.K는 디자이너 김다희의 영문 이름이다.이 패션쇼에 시각장애인들을 초청했는데, 김다희 디자이너는 “예술은 마음을 물들이고, 패션은 아름다움을 표현하며, 나눔은 세상을 더욱 빛나게 합니다. 눈으로 보는 아름다움을 마음으로 느끼고 소리로 만나는 패션의 감동, 시각장애인 관객분들을 특별 초청하여 패션이 지닌 예술적 아름다움과 설렘을 온전히 전하고, 서로의</content:encoded>
+    </item>
+    <item>
+      <title>영유아 발달정보부터 장애아동 지원서비스까지, &apos;장애아동지원센터 누리집&apos; 개통</title>
+      <link>https://www.ablenews.co.kr/news/articleView.html?idxno=234963</link>
+      <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=234963</guid>
+      <pubDate>2026-11-30T09:13:00.000Z</pubDate>
+      <content:encoded>【에이블뉴스 이슬기 기자】한국장애인개발원(이하 개발원)이 30일 영유아 발달정보와 장애아동 지원서비스를 안내하는 ‘장애아동지원센터 누리집(http://www.broso.or.kr/child)’을 개통했다.이번 누리집은 발달지연이 의심되는 영유아와 장애아동 및 그 가족이 여러 기관에 분산된 정보를 한곳에서 찾아볼 수 있도록 마련됐다.이용자는 ‘영유아 발달정보’에서 자녀의 연령별 발달 특성을, ‘센터사업’에서 영유아 조기개입서비스와 개인별지원계획 등 주요 지원사업의 대상, 신청방법, 이용절차를 확인할 수 있다.‘서비스 제공기관 찾기’는</content:encoded>
+    </item>
+    <item>
+      <title>장애인이 다니기 편한 동네를 만들려고 사람들이 모였어요</title>
+      <link>https://www.ablenews.co.kr/news/articleView.html?idxno=234970</link>
+      <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=234970</guid>
+      <pubDate>2026-11-30T10:21:53.000Z</pubDate>
+      <content:encoded>어떤 내용일까요? 1. 장애인이 다니기 편한 길을 만들려고 회의가 열렸어요.2. 휠체어를 막는 2cm 높이의 턱과 길 위의 장애물을 조사했어요.3. 모든 사람이 편하게 다니도록 새로운 법을 만들기로 했어요. 장애인이 다니기 편한 길을 만들려고 회의가 열렸어요지난 11월 26일에 누리장애인자립생활센터*에서 중요한 회의가 열렸어요. 장애인이 휠체어를 타고 다니기 편한 강서구를 만들기 위해서예요. 강서구는 서울에서 등록장애인*이 가장 많이 사는 곳이에요.* 누리장애인자립생활센터: 장애인이 스스로 결정하고 지역에서 함께 살 수 있도록 일하</content:encoded>
+    </item>
+    <item>
+      <title>‘고령장애인 한국형 통합돌봄 모형구축 정책토론회’ 12월 7일 개최</title>
+      <link>https://www.ablenews.co.kr/news/articleView.html?idxno=234972</link>
+      <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=234972</guid>
+      <pubDate>2026-11-30T10:44:06.000Z</pubDate>
+      <content:encoded>【에이블뉴스 백민 기자】 한국장애인복지관협회(회장 조석영)는 오는 12월 7일 오후 1시 30분 서울가족플라자 지하1층 다목적홀에서 ‘고령장애인의 유형 및 지역에 맞는 한국형 통합돌봄 모형구축 ADRC 사업 2차년도 성과보고회 및 정책토론회’를 개최한다. 이등록장애인의 절반 이상이 65세 이상인 시대가 됐지만, 고령장애인은 여전히 노인 돌봄과 장애인 서비스 사이의 사각지대에 놓여 있다. 올해 3월 돌봄통합지원 제도가 본격 시행됐으나 고령장애인의 특성을 반영한 지원은 아직 충분하지 않다는 지적이 현장에서 나온다.ADRC 사업은 이 공</content:encoded>
+    </item>
+    <item>
+      <title>‘고령장애인 한국형 통합돌봄 모형구축 정책토론회’ 12월 7일 개최</title>
+      <link>https://www.ablenews.co.kr/news/articleView.html?idxno=234972</link>
+      <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=234972</guid>
+      <pubDate>2026-11-30T10:44:06.000Z</pubDate>
+      <content:encoded>【에이블뉴스 백민 기자】 한국장애인복지관협회(회장 조석영)는 오는 12월 7일 오후 1시 30분 서울가족플라자 지하1층 다목적홀에서 ‘고령장애인의 유형 및 지역에 맞는 한국형 통합돌봄 모형구축 ADRC 사업 2차년도 성과보고회 및 정책토론회’를 개최한다. 이등록장애인의 절반 이상이 65세 이상인 시대가 됐지만, 고령장애인은 여전히 노인 돌봄과 장애인 서비스 사이의 사각지대에 놓여 있다. 올해 3월 돌봄통합지원 제도가 본격 시행됐으나 고령장애인의 특성을 반영한 지원은 아직 충분하지 않다는 지적이 현장에서 나온다.ADRC 사업은 이 공</content:encoded>
+    </item>
+    <item>
+      <title>개발원 전북센터, 발달장애인 가족휴식지원 성과 공유‥올해 837명 이용</title>
+      <link>https://www.ablenews.co.kr/news/articleView.html?idxno=234974</link>
+      <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=234974</guid>
+      <pubDate>2026-11-30T11:04:00.000Z</pubDate>
+      <content:encoded>【에이블뉴스 이슬기 기자】한국장애인개발원 전북특별자치도장애아동·발달장애인지원센터(이하 전북센터)가 지난 24일 전북센터 교육실에서 ‘2026년 전북특별자치도 발달장애인 가족휴식지원사업 수행기관 평가간담회’를 개최했다.이번 간담회에는 전북센터와 김제시장애인종합복지관, 동산사회복지관, 익산시장애인가족지원센터 관계자 9명이 참석했다. 간담회는 올해 사업 운영 결과를 공유하고, 운영 과정의 어려움과 개선 방안을 논의하기 위해 마련됐다.발달장애인 가족휴식지원사업은 가족의 양육 부담을 덜고 정서적 안정을 돕기 위해 휴식·여가·상담 서비스와 서</content:encoded>
+    </item>
+    <item>
+      <title>장애인 표준사업장 세액감면 한도 산정 시 상시근로자 기준 완화 추진</title>
+      <link>https://www.ablenews.co.kr/news/articleView.html?idxno=234973</link>
+      <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=234973</guid>
+      <pubDate>2026-11-30T11:06:05.000Z</pubDate>
+      <content:encoded>【에이블뉴스 이슬기 기자】국회 행정안전위원회 소속 김예지 의원(국민의힘)이 장애인 표준사업장의 실질적인 장애인 고용 실적이 세제혜택에 충분히 반영될 수 있도록 하는 ‘조세특례제한법 일부개정법률안’을 대표발의했다고 30일 밝혔다.현행법은 장애인의 안정적인 일자리 창출과 고용 확대를 지원하기 위해 장애인 표준사업장으로 인증받은 내국인에 대해 일정 기간 소득세 또는 법인세를 감면하고, 해당 과세연도의 세액감면 한도를 장애인 상시근로자 수에 따라 산정하도록 규정하고 있다.그러나 현행 상시근로자 산정 기준에 따르면 근로계약기간이 1년 미만인</content:encoded>
+    </item>
+    <item>
+      <title>장애인 표준사업장 세액감면 한도 산정 시 상시근로자 기준 완화 추진</title>
+      <link>https://www.ablenews.co.kr/news/articleView.html?idxno=234973</link>
+      <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=234973</guid>
+      <pubDate>2026-11-30T11:06:05.000Z</pubDate>
+      <content:encoded>【에이블뉴스 이슬기 기자】국회 행정안전위원회 소속 김예지 의원(국민의힘)이 장애인 표준사업장의 실질적인 장애인 고용 실적이 세제혜택에 충분히 반영될 수 있도록 하는 ‘조세특례제한법 일부개정법률안’을 대표발의했다고 30일 밝혔다.현행법은 장애인의 안정적인 일자리 창출과 고용 확대를 지원하기 위해 장애인 표준사업장으로 인증받은 내국인에 대해 일정 기간 소득세 또는 법인세를 감면하고, 해당 과세연도의 세액감면 한도를 장애인 상시근로자 수에 따라 산정하도록 규정하고 있다.그러나 현행 상시근로자 산정 기준에 따르면 근로계약기간이 1년 미만인</content:encoded>
+    </item>
+    <item>
+      <title>농아인협회, 중앙회장 보궐선거 준비 착수‥조직 정상화 11대 과제 추진</title>
+      <link>https://www.ablenews.co.kr/news/articleView.html?idxno=234976</link>
+      <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=234976</guid>
+      <pubDate>2026-11-30T11:32:59.000Z</pubDate>
+      <content:encoded>【에이블뉴스 이슬기 기자】한국농아인협회가 지난 26일 정기이사회에서 중앙회장 보궐선거와 감사 선거를 관리할 중앙선거관리위원회 구성안을 의결했다. 이사회는 조직 정상화를 위한 11대 후속조치 추진계획도 의결하고, 차기 집행부에 지속적인 이행을 권고하기로 했다. 이날 이사회에는 채태기 전 회장이 제기한 임원 해임 및 회원 제명 결의 효력정지 가처분 신청에 대한 법원의 각하 결정도 보고됐다. 협회 &apos;선거관리규정&apos; 제6조에 따라 중앙선거관리위원회는 위원장을 포함해 5명 이내로 구성된다. 이사회는 위원장과 위원 추천에 관한 사항도 의결했다.</content:encoded>
+    </item>
+    <item>
+      <title>농아인협회, 중앙회장 보궐선거 준비 착수‥조직 정상화 11대 과제 추진</title>
+      <link>https://www.ablenews.co.kr/news/articleView.html?idxno=234976</link>
+      <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=234976</guid>
+      <pubDate>2026-11-30T11:32:59.000Z</pubDate>
+      <content:encoded>【에이블뉴스 이슬기 기자】한국농아인협회가 지난 26일 정기이사회에서 중앙회장 보궐선거와 감사 선거를 관리할 중앙선거관리위원회 구성안을 의결했다. 이사회는 조직 정상화를 위한 11대 후속조치 추진계획도 의결하고, 차기 집행부에 지속적인 이행을 권고하기로 했다. 이날 이사회에는 채태기 전 회장이 제기한 임원 해임 및 회원 제명 결의 효력정지 가처분 신청에 대한 법원의 각하 결정도 보고됐다. 협회 &apos;선거관리규정&apos; 제6조에 따라 중앙선거관리위원회는 위원장을 포함해 5명 이내로 구성된다. 이사회는 위원장과 위원 추천에 관한 사항도 의결했다.</content:encoded>
     </item>
   </channel>
 </rss>
