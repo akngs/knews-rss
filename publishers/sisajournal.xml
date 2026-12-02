@@ -1,9 +1,9 @@
 <rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>시사저널 - 정치</title>
-    <link>http://www.sisajournal.com/rss/S1N58.xml</link>
-    <description>시사저널 - 정치</description>
-    <lastBuildDate>2026-12-01T13:14:33.567Z</lastBuildDate>
+    <title>시사저널 - 경제</title>
+    <link>http://www.sisajournal.com/rss/S1N54.xml</link>
+    <description>시사저널 - 경제</description>
+    <lastBuildDate>2026-12-02T20:05:33.788Z</lastBuildDate>
     <item>
       <title>[전영기의 과유불급] “대통령님, 이화영을 석방하십시오”</title>
       <link>https://www.sisajournal.com/news/articleView.html?idxno=387655</link>
@@ -236,20 +236,6 @@
       <content:encoded>국제통화기금(IMF)이 올해 우리나라 경제성장률을 기존의 3.3%에서 3.9%로 0.6%p 대폭 상향할 것으로 전망했다. 또한 물가도 올해 2.7%로 전망하고 있다. 성장률과 물가가 올라가는 이유는 글로벌 AI 호황에 따른 반도체 수출이 급증했기 때문이지만, 정작 지금 우리 국민이 생활하는 것은 매우 힘들다. 이렇듯 경제가 성장해도 국민이 삶에서 매우 힘들어 하는 이유는 소득의 다극화, 그중 양극화 때문이다. 보통 경제학에서 변수가 여러 개 수렴하는 점이 생기면 다극화가 되고, 그 점이 한 개면 양극화라고 부른다. 경제성장률이 높더</content:encoded>
     </item>
     <item>
-      <title>수면의 질이 중요한 이유…잠자는 동안 뇌 노폐물 배출</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395172</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395172</guid>
-      <pubDate>2026-11-25T11:10:24.000Z</pubDate>
-      <content:encoded>잠자는 동안 뇌에서는 어떤 일이 일어날까. 뇌는 잠자는 동안에도 다양한 활동을 이어간다. 그중 하나가 뇌에 쌓인 대사 노폐물을 제거하는 과정이다. 최근에는 이러한 노폐물 제거에 관여하는 ‘글림파틱 시스템’이 주목받고 있다.글림파틱 시스템은 뇌에 쌓인 대사 노폐물의 배출을 돕는 일종의 ‘뇌 청소 체계’다. 뇌척수액이 뇌혈관 주변 공간을 따라 흐르며 뇌 조직 사이에 있는 물질을 교환하는 과정에서 대사 노폐물의 배출하는 것으로 알려졌다. 동물실험에서는 노폐물 배출 활동이 깨어 있을 때보다 잠을 자는 동안 더 활발하게 이뤄지는 것으로 나타</content:encoded>
-    </item>
-    <item>
-      <title>뇌에 극소량의 방사선 쪼이면 치매 진행 늦춰질까</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395274</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395274</guid>
-      <pubDate>2026-11-26T07:46:28.000Z</pubDate>
-      <content:encoded>뇌 전체에 매우 낮은 선량의 방사선을 쪼이면 경도 알츠하이머병 환자의 인지기능 저하를 늦출 수 있다는 가능성이 제시됐다. 저선량 방사선이 뇌의 면역세포인 미세아교세포의 기능을 회복시킨다는 것이 치료 기전이다. 정원규 강동경희대병원 방사선종양학과 교수 연구팀은 국내 3개 병원의 경도 알츠하이머병 환자 41명을 대상으로 무작위 배정 임상시험을 진행했다. 그 결과 총 0.24그레이(Gy)의 방사선을 조사한 환자군에서 일부 치매 중증도와 인지기능 지표의 악화 폭이 대조군보다 작게 나타났다.알츠하이머병은 기억력과 판단력 등 인지기능이 점차</content:encoded>
-    </item>
-    <item>
       <title>65세 이상이면 임플란트 공짜?…건보공단 “전수조사 실시”</title>
       <link>https://www.sisajournal.com/news/articleView.html?idxno=395275</link>
       <guid>https://www.sisajournal.com/news/articleView.html?idxno=395275</guid>
@@ -355,6 +341,13 @@
       <content:encoded>“항생제 내성 문제가 심각하다. 환자에게 항생제를 투여해도 치료 효과가 없어 원인을 확인해 보면 항생제 내성균 때문인 경우가 적지 않다. 평소 항생제 사용에 각별한 주의가 필요하다.” 문성우 건국대병원 호흡기알레르기내과 교수가 기자와 폐렴 치료에 대한 이야기를 나눈 후 추가로 덧붙인 말이다. 항생제 내성 문제의 심각성을 알리고 올바른 항생제 사용의 중요성을 거듭 강조하기 위해서였다.세균성 폐렴은 항생제 치료가 기본이지만, 항생제 내성균에 감염되면 기존 항생제로는 충분한 치료 효과를 얻기 어려울 수 있다. 항생제 내성균 발생과 확산을</content:encoded>
     </item>
     <item>
+      <title>中이 한한령 푸는 속내는…한국을 발판으로 세계시장 공략?</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=395241</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395241</guid>
+      <pubDate>2026-11-30T07:00:00.000Z</pubDate>
+      <content:encoded>11월23일 한국 주식시장에서 주목할 만한 일이 벌어졌다. 코스피가 전장 대비 3.31%, 코스닥이 1.58% 하락하는 와중에 주요 화장품업체의 주가는 급등했다. 에이피알 9.13%, 코스메카코리아 8.02%, 뷰티스킨 6.52%, 삐아 4.61%, 한국화장품 3.41% 등 전장 대비 큰 폭으로 올랐다. 배경에는 18일 중국 선전에서 열린 한중 정상회담이 있다. 한중 자유무역협정(FTA) 서비스·투자 후속협상이 실질적으로 타결되면서 한한령 해제에 대한 시장의 기대감이 커졌기 때문이다. 19일엔 하락장임에도 화장품 외에 여행·콘텐츠·</content:encoded>
+    </item>
+    <item>
       <title>세계로 뻗는 K팝…‘잃어버린 10년’ 넘어 중국서 다시 함성 울릴까</title>
       <link>https://www.sisajournal.com/news/articleView.html?idxno=395271</link>
       <guid>https://www.sisajournal.com/news/articleView.html?idxno=395271</guid>
@@ -367,13 +360,6 @@
       <guid>https://www.sisajournal.com/news/articleView.html?idxno=395244</guid>
       <pubDate>2026-11-30T07:00:00.000Z</pubDate>
       <content:encoded>드디어 한한령(限韓令)이라는 긴 터널의 끝이 보이는 걸까. 아시아태평양경제협력체(APEC) 한중 정상회담에서 나온 성과가 최근 불황의 늪에 빠진 K드라마에도 새로운 봄을 불러일으킬 수 있을 것인가에 세간의 시선이 집중되고 있다. 과연 이 기대감은 현실이 될 수 있을까.10년 전과 현재, 무엇이 달라졌나11월18일, APEC 정상회의를 계기로 열린 한중 정상회담에서 한중 FTA 서비스·투자 후속협상이 협상 개시 8년여 만에 실질 타결됐다. 한국 콘텐츠에 대한 사전 심사 비차별 원칙 및 최혜국 대우 적용과 더불어, 기존 영화에만 한정됐</content:encoded>
-    </item>
-    <item>
-      <title>中이 한한령 푸는 속내는…한국을 발판으로 세계시장 공략?</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395241</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395241</guid>
-      <pubDate>2026-11-30T07:00:00.000Z</pubDate>
-      <content:encoded>11월23일 한국 주식시장에서 주목할 만한 일이 벌어졌다. 코스피가 전장 대비 3.31%, 코스닥이 1.58% 하락하는 와중에 주요 화장품업체의 주가는 급등했다. 에이피알 9.13%, 코스메카코리아 8.02%, 뷰티스킨 6.52%, 삐아 4.61%, 한국화장품 3.41% 등 전장 대비 큰 폭으로 올랐다. 배경에는 18일 중국 선전에서 열린 한중 정상회담이 있다. 한중 자유무역협정(FTA) 서비스·투자 후속협상이 실질적으로 타결되면서 한한령 해제에 대한 시장의 기대감이 커졌기 때문이다. 19일엔 하락장임에도 화장품 외에 여행·콘텐츠·</content:encoded>
     </item>
     <item>
       <title>[이인호 시론] 반도체 호황의 역설…멀어지는 구조 개혁</title>
@@ -397,116 +383,11 @@
       <content:encoded>사타구니나 엉덩이 부위에 통증이 반복되고 양반다리를 하거나 계단을 오르기 불편하다면 단순 근육통이나 허리 질환으로만 여겨서는 안 된다. 특히 과도한 음주나 장기간의 스테로이드 사용 등 위험요인이 있다면 고관절 질환인 ‘대퇴골두 무혈성 괴사’를 의심해 볼 필요가 있다.대퇴골두 무혈성 괴사는 고관절을 이루는 대퇴골두에 혈액 공급이 줄거나 차단돼 뼈 조직이 괴사하는 질환이다. 초기에는 별다른 증상이 없거나 통증이 경미해 발견이 늦어지기 쉽다. 그러나 질환이 진행돼 대퇴골두가 함몰되면 관절 기능이 크게 떨어져 인공관절 수술이 필요할 수 있</content:encoded>
     </item>
     <item>
-      <title>사업보다 ‘위험한’ 내 집 마련…주담대 금리의 역설</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395661</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395661</guid>
-      <pubDate>2026-11-30T11:38:30.000Z</pubDate>
-      <content:encoded>은행권 주택담보대출(주담대) 금리가 연 5%에 육박하면서 중소기업 대출금리와의 역전 폭이 역대 최대 수준으로 벌어졌다. 중소기업 대출보다 연체율이 낮은 주담대에 오히려 높은 금리가 적용되는 것으로, 금융당국의 가계대출 규제와 은행권의 생산적 금융 확대 기조 등이 영향을 미친 것으로 풀이된다.30일 한국은행 경제통계시스템(ECOS)에 따르면, 지난 10월 예금은행의 신규취급액 기준 주담대 금리는 연 4.98%로 중소기업 대출금리(연 4.65%)보다 0.33%포인트 높았다. 두 금리의 역전 폭은 관련 통계 집계가 시작된 2001년 9월</content:encoded>
-    </item>
-    <item>
-      <title>증안펀드 기대감에 코스피 4% 급등…매수 사이드카 발동</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395700</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395700</guid>
-      <pubDate>2026-11-30T12:37:55.000Z</pubDate>
-      <content:encoded>증권시장안정펀드(증안펀드) 가동 기대감에 코스피가 장중 4% 넘게 급등하면서 유가증권시장에 프로그램매매 매수호가 일시효력정지(매수 사이드카)가 발동됐다. 금융권이 증안펀드의 규모를 확대하고 자금 납입에 착수하기로 하면서 투자심리가 빠르게 회복되는 모습이다.30일 한국거래소는 이날 오후 12시16분께 코스피200 선물지수 변동으로 5분간 유가증권시장 프로그램 매수호가의 효력이 정지됐다고 공시했다. 발동 시점 당시 코스피200 선물지수는 전 거래일 대비 38.24포인트(5.05%) 상승한 795.40다.코스피 사이드카는 코스피200 선</content:encoded>
-    </item>
-    <item>
-      <title>10조원대 증안펀드, 실탄 장전…추가 출자도</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395687</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395687</guid>
-      <pubDate>2026-11-30T13:34:05.000Z</pubDate>
-      <content:encoded>국내 증시의 변동성 확대에 대응하기 위한 증권시장안정펀드(증안펀드)가 30일부터 출자금 납입 절차에 들어간다. 금융당국과 금융권은 2020년 펀드 조성 당시보다 국내 증시 규모가 커진 점을 고려해 기존 10조원대인 펀드 규모도 확대하기로 했다.30일 금융위원회에 따르면, 이날 오전 9시 이억원 금융위원장 주재로 ‘금융권 시장안정 긴급 점검회의’가 열렸다. 회의에는 이찬진 금융감독원장과 박상진 산업은행 회장을 비롯해 5대 금융지주 및 4개 금융협회 관계자들이 참석했다.앞서 증안펀드 투자관리위원회는 전날 출자기관에 약정 자금 납입을 요</content:encoded>
-    </item>
-    <item>
-      <title>장보기와 명품 분리…신세계몰 7년 만에 SSG닷컴서 독립</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395714</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395714</guid>
-      <pubDate>2026-11-30T14:17:33.000Z</pubDate>
-      <content:encoded>신세계그룹의 온라인 쇼핑 플랫폼 신세계몰이 SSG닷컴에서 분리돼 독립 법인으로 출범한다. 2019년 이마트몰과 신세계몰이 통합 법인으로 출범한 지 7년 만이다. 이번 분할로 SSG닷컴은 장보기·식품 사업에, 신세계몰은 패션·명품·뷰티 등 라이프스타일 사업에 집중하게 된다.30일 신세계몰에 따르면, SSG닷컴의 라이프스타일 사업 부문을 인적분할해 설립한 신세계몰이 오는 12월1일 공식 출범한다. 신설 법인은 온라인 쇼핑몰 ‘신세계몰’과 ‘신세계백화점몰’을 운영하고 패션 플랫폼 ‘W컨셉’의 운영사인 더블유컨셉코리아를 100% 자회사로</content:encoded>
-    </item>
-    <item>
-      <title>‘심야 소집’ 이해욱 DL 회장…노동부 조사 착수</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395717</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395717</guid>
-      <pubDate>2026-11-30T15:12:40.000Z</pubDate>
-      <content:encoded>금요일 밤 계열사 직원 수백명에게 출근을 지시해 갑질 논란에 휩싸인 이해욱 DL그룹 회장에 대해 고용노동부가 사실관계 파악에 나섰다. 노동부는 강제근로 및 직장 내 괴롭힘 해당 여부를 살피고 조사 결과에 따라 근로감독에 나설 가능성도 열어두고 있다.30일 노동부에 따르면, 서울지방고용노동청은 전날부터 이 회장의 심야 직원 소집 경위와 위법 소지 등을 확인하기 위한 상황 조사를 진행하고 있다.앞서 이 회장은 지난 27일 오후 DL이앤씨 플랜트 부문 설계실 회의를 주재했다. 이 회장은 플랜트 부문에서 발생한 사망사고와 일부 프로젝트의</content:encoded>
-    </item>
-    <item>
-      <title>‘초심야 근무’ 제한 권고에…쿠팡·CJ대한통운 촉각</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395720</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395720</guid>
-      <pubDate>2026-11-30T16:18:58.000Z</pubDate>
-      <content:encoded>정부가 야간노동자의 연속 근무 일수를 제한하고 자정부터 오전 4시까지인 ‘초심야 시간대’ 근무 관리를 강화하는 권고안을 마련하면서 물류업계가 파급 효과를 예의주시하고 있다. 개인사업자인 특수고용직 배송 기사는 적용 대상이 아니지만 이번 권고안이 향후 새벽배송 규제 논의의 출발점이 될 수 있다는 관측이 나온다.30일 유통업계에 따르면, 새벽배송 서비스를 운영하는 쿠팡로지스틱스서비스(CLS)와 CJ대한통운은 고용노동부가 마련한 ‘야간노동 자율적 관리체계 구축 권고안’에 따른 영향을 살피고 있다.정부는 야간노동자가 있는 사업장에서 노사</content:encoded>
-    </item>
-    <item>
-      <title>“경영진 아닌 금융위가 사용자”…금감원 노조, 교섭 요구</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395740</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395740</guid>
-      <pubDate>2026-11-30T16:22:28.000Z</pubDate>
-      <content:encoded>금융감독원 노동조합이 금감원 경영진 대신 금융위원회를 상대로 직접 단체교섭을 요구하고 나섰다. 금감원의 예산 승인권을 가진 금융위가 직원들의 임금과 복리후생 등 근로조건을 실질적으로 결정하는 사용자에 해당한다는 주장이다.30일 금감원 노조에 따르면, 노조는 이날 금융위에 ‘2026년 단체교섭 요구’ 공문을 발송했다. 지난 3월 시행된 개정 노동조합 및 노동관계조정법(노조법)을 근거로 금융위가 단체교섭에 응할 의무가 있다는 게 노조 측 입장이다.개정 노조법은 근로계약을 직접 체결하지 않았더라도 근로조건을 실질적이고 구체적으로 지배·결</content:encoded>
-    </item>
-    <item>
-      <title>핵심지 집값 수십억 떨어진다는 李대통령…강남 하락세, 전역 번질까</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395733</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395733</guid>
-      <pubDate>2026-11-30T16:31:45.000Z</pubDate>
-      <content:encoded>서울 강남 3구(강남·서초·송파구)를 비롯한 핵심 지역의 아파트값이 하락세에 접어든 가운데 이 같은 흐름이 서울 전역으로 확산할지 관심이 쏠리고 있다. 서울 집값 상승을 주도했던 강남권과 한강벨트가 약세로 돌아선 데다, 금리 인상에 따른 금융비용 부담까지 커지면서다. 다만 핵심 지역의 가격 하락에는 세 부담을 줄이려는 급매물 출회가 상당한 영향을 미치고 있는 만큼 세 부담이 낮은 외곽 지역까지 하락세가 번질지는 미지수라는 분석이 나온다.이재명 대통령은 29일 청와대 출입기자단과 북악산 산행을 하던 중 최근 부동산 시장에 대해 “핵심</content:encoded>
-    </item>
-    <item>
-      <title>외국인 2.8조원 폭풍 매수…삼전·하닉 급등에 5200선 탈환</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395743</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395743</guid>
-      <pubDate>2026-11-30T16:36:39.000Z</pubDate>
-      <content:encoded>외국인이 유가증권시장에서 2조8000억원 넘게 순매수하면서 삼성전자와 SK하이닉스가 각각 7%, 11% 넘게 급등했다. 미국 증시의 반도체주 강세와 정부의 증권시장안정펀드(증안펀드) 확대 기대감까지 더해지면서 코스피는 4거래일 만에 5000선을 되찾았다.30일 코스피는 전 거래일보다 305.49포인트(6.21%) 오른 5221.17에 거래를 마쳤다. 3거래일 연속 상승세를 이어가며 5200선까지 올라섰다. 코스닥지수도 전 거래일보다 27.56포인트(3.89%) 오른 736.55에 장을 마감했다.삼성전자는 전 거래일보다 7.04% 오</content:encoded>
-    </item>
-    <item>
-      <title>자본시장 핵심기관 잇단 해킹…금투협도 개인정보 유출</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395751</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395751</guid>
-      <pubDate>2026-11-30T18:03:13.000Z</pubDate>
-      <content:encoded>금융권을 겨냥한 해킹 공격이 자본시장 핵심 유관기관으로까지 확산하고 있다. 한국거래소에서 138명의 개인정보가 유출된 데 이어 금융투자협회에서도 인공지능(AI)을 활용한 것으로 파악된 해킹 공격으로 16명의 개인정보가 유출됐다.30일 금융투자업계에 따르면, 금투협은 지난 27일부터 주말 사이 외부 해킹 공격 시도가 있었던 사실을 확인하고 이날 금융감독원에 관련 사고 내용을 보고했다. 공격 범위와 피해 규모를 파악하기 위해 시스템 전반을 점검하는 과정에서 개인정보 유출 사실을 확인했다.해킹 피해가 발생한 곳은 회원사들이 통계자료 등을</content:encoded>
-    </item>
-    <item>
-      <title>[속보] 법관대표들 “재판독립 흔드는 부당한 탄핵 등 정치적 시도 반대”</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395781</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395781</guid>
-      <pubDate>2026-11-30T19:47:04.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
-      <title>이 대통령, 조작기소 특검에 이임성 임명…이해충돌 논란에 인력난까지 ‘첩첩산중’</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395780</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395780</guid>
-      <pubDate>2026-11-30T19:53:33.000Z</pubDate>
-      <content:encoded>이재명 대통령이 윤석열 정부 당시 검찰 등 국가기관의 조작수사·조작기소 의혹을 수사할 특별검사로 더불어민주당이 추천한 이임성 변호사(64·사법연수원 21기)를 임명했다. 이재명 정부 들어 일곱 번째 특검이 출범하게 된 가운데 이 특검의 과거 경기도 고문변호사 이력을 둘러싼 이해충돌 논란과 여당의 검찰개혁 기조와 배치되는 행보, 수사 인력 확보 문제 등이 향후 특검 수사의 변수로 떠오르고 있다.김성완 청와대 대변인은 30일 오후 언론 공지를 통해 이 대통령이 이 변호사에 대한 특별검사 임명안을 재가했다고 밝혔다.앞서 민주당과 조국혁신</content:encoded>
-    </item>
-    <item>
-      <title>​법관대표들, ‘조희대 탄핵’ 정면 제동…“부당한 정치적 시도 반대”</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395783</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395783</guid>
-      <pubDate>2026-11-30T21:05:25.000Z</pubDate>
-      <content:encoded>전국 각급 법원의 판사 대표들이 범여권의 조희대 대법원장 탄핵 추진과 관련해 “부당한 탄핵 등 정치적 시도를 반대한다”는 공동 입장을 냈다. 30일 법조계에 따르면, 전국법관대표회의는 이날 경기 고양시 사법연수원에서 하반기 정기회의를 열고 이 같은 입장을 의결했다. 사법권 독립에 관한 입장표명 의안은 재석 110명 가운데 찬성 91명, 반대 14명, 기권 5명으로 수정 가결됐다.법관대표회의는 각급 법원에서 선출된 대표 판사들이 사법행정과 법관 독립에 관해 의견을 내거나 건의하는 회의체로, 구성원은 130명이다. 이번 회의는 원래 1</content:encoded>
-    </item>
-    <item>
-      <title>김종혁 “한동훈 재징계? 윤리위 허수아비 자인한 꼴…張, 법정 나오길”</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395782</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395782</guid>
-      <pubDate>2026-12-01T08:30:00.000Z</pubDate>
-      <content:encoded>친한(親한동훈)계 김종혁 전 국민의힘 최고위원은 장동혁 대표가 한동훈 무소속 의원의 제명 처분이 취소되더라도 ‘재징계’ 가능성을 거론한 데 대해 “사법부의 판단 자체를 무시하겠다는 발언이자 징계 과정에서 중앙윤리위원회가 허수아비라는 것을 스스로 인정한 셈”이라고 비판했다.김 전 최고위원은 지난 30일 시사저널TV 《정품쇼》에 출연해 최근 장 대표가 ‘한동훈 의원이 법적 대응을 통해 복당해도 재징계가 가능하다’는 취지로 주장한 데 대해 “악수(惡手)를 둔 것”이라며 이같이 지적했다. 이어 “법원이 어떤 판단을 내리든 다시 징계하겠다고</content:encoded>
-    </item>
-    <item>
       <title>소아청소년 만성콩팥병 환아 4명 중 1명 저신장…영양 관리 중요</title>
       <link>https://www.sisajournal.com/news/articleView.html?idxno=395790</link>
       <guid>https://www.sisajournal.com/news/articleView.html?idxno=395790</guid>
       <pubDate>2026-12-01T09:02:46.000Z</pubDate>
       <content:encoded>△가공식품 뒷면 원재료명에서 ‘인산’ 두 글자 찾기 △어육류 조리시 끓는 물에 데치기 노하우 활용 △’인 결합체’는 반드시 식사나 간식과 함께 복용하기. 질병관리청 국립보건연구원이 만성콩팥병을 앓는 소아청소년을 위해 제시한 3대 필수 식생활 수칙이다.국립보건연구원은 소아청소년 만성콩팥병 환아와 보호자가 올바른 식생활 관리 방법을 이해하고 일상에서 실천할 수 있도록 ‘소아청소년 만성콩팥병 환아와 보호자를 위한 올바른 영양·식생활 가이드’를 발간한다.이번 가이드는 한국 소아청소년 만성콩팥병 코호트 연구(KNOW-PedCKD) 결과를 바</content:encoded>
-    </item>
-    <item>
-      <title>세종 중학교서 흉기 피습당한 40대 교직원 끝내 사망…살인 혐의 적용</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395798</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395798</guid>
-      <pubDate>2026-12-01T09:41:00.000Z</pubDate>
-      <content:encoded>세종시의 한 중학교에서 전직 교육청 공무원이 휘두른 흉기에 찔려 중태에 빠졌던 40대 여성 교직원이 끝내 숨졌다. 경찰은 피의자에게 적용한 혐의를 살인미수에서 살인 및 살인미수로 변경하고 구체적인 범행 동기 등을 수사하고 있다.1일 세종경찰청과 세종시교육청 등에 따르면, 전날 흉기 피습으로 세종충남대병원에 이송돼 치료받던 중학교 행정실 직원 A씨(43)가 이날 오전 0시3분께 사망했다.A씨는 심정지 상태로 병원에 옮겨진 뒤 한때 호흡과 맥박을 되찾았으나 응급수술과 집중치료에도 끝내 숨을 거뒀다. 함께 피해를 입은 50대 여성 보건교</content:encoded>
     </item>
     <item>
       <title>대장암 조기 발견 가능성 높이는 ‘분변 DNA 검사’</title>
@@ -516,160 +397,6 @@
       <content:encoded>대장암을 선별하는 데 널리 사용되는 분변잠혈검사는 검사 방법이 간편하지만 초기 대장암을 발견하는 데 한계가 있다. 대장내시경은 대장암을 정확하게 확인할 수 있지만 검사 전 장을 비워야 하는 번거로움과 신체적 부담이 있다. 이런 가운데 대변 속 DNA를 분석하는 분변 DNA 검사가 기존 분변잠혈검사보다 초기 대장암을 더 잘 찾아낸다는 연구 결과가 나왔다. 강동경희대병원 소화기내과 최형일·차재명 교수팀은 국내 3개 의료기관에서 636명을 대상으로 분변 DNA 검사의 정확도를 분석했다. 그 결과 대장암 환자를 암 환자로 판별하는 비율(민</content:encoded>
     </item>
     <item>
-      <title>김민석 “조희대 탄핵안 거의 정리…탄핵 사유에 확신 강해진다고 들어”</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395802</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395802</guid>
-      <pubDate>2026-12-01T10:26:39.000Z</pubDate>
-      <content:encoded>김민석 더불어민주당 대표는 1일 조희대 대법원장 탄핵 추진과 관련해 “당 자체의 탄핵소추안 내용이 거의 정리된 단계라는 보고를 받았다”며 “그간 제기된 (조 대법원장의) 헌법과 법률 위반을 검토할수록 헌법재판소가 가볍게 넘기기 확실히 어렵겠다는 확신이 깊어진다는 얘기를 들었다”고 말했다.김 대표는 이날 민주당 유튜브 프로그램 ‘민티 07’에 출연해 “그전에도 ‘이러이러한 부분은 매우 중대한 탄핵 사유’라는 판단이 있었으나 이후에 법적으로 정치하게 검토하며 그에 대한 확신이 강해지고 있다는 얘기를 들었다”며 이같이 밝혔다.이어 “탄핵</content:encoded>
-    </item>
-    <item>
-      <title>안철수 “홍익표, 천안함 역사 왜곡에 전념…친북 보내고 애북 불러와”</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395811</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395811</guid>
-      <pubDate>2026-12-01T10:27:47.000Z</pubDate>
-      <content:encoded>안철수 국민의힘 의원은 1일 정동영 통일부 장관의 후임으로 지명된 홍익표 후보자의 과거 천안함 피격 사건 관련 저술과 발언을 문제 삼으며 “친북(親北) 장관이 가고, 천안함 역사 왜곡에 전념한 애북(愛北) 장관이 자리를 메우려 한다”고 비판했다.안 의원은 이날 페이스북에 ‘친북 보내고 애북 불러온 이재명 대통령’이라는 제목의 글을 올려 이같이 밝힌 뒤 “홍 후보자는 천안함 46용사와 유가족 앞에 진심으로 사과하고 스스로 물러나기 바란다”고 촉구했다.그는 “홍 후보자는 2011년 공저 《천안함, 외교의 침몰》에서 천안함 사건이 ‘남북</content:encoded>
-    </item>
-    <item>
-      <title>“재판독립 흔드는 탄핵” “法, 조희대 안위 선택”…사법부 對 입법부 전면전</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395810</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395810</guid>
-      <pubDate>2026-12-01T10:29:05.000Z</pubDate>
-      <content:encoded>조희대 대법원장 탄핵 추진을 둘러싸고 사법부와 입법부의 정면충돌이 본격화하고 있다. 전국법관대표회의가 조 대법원장 탄핵 반대 공동 입장문을 채택하며 집권당인 더불어민주당을 향해 “재판독립을 흔드는 탄핵”이라고 공개 경고장을 날리자, 민주당은 사법부의 자성과 공정성 문제를 제기하며 “국민 대신 조희대의 안위를 선택했다”고 맞대응했다. 국민의힘은 민주당의 탄핵 추진을 사법부 장악 시도로 규정하며 사법부에 힘을 싣는 모습이다. 法 “정치적 시도 반대” vs 與 “스스로 돌아보라” 각급 법원 판사들의 회의체인 전국법관대표회의는 전날인 11</content:encoded>
-    </item>
-    <item>
-      <title>윤상현, 張·韓 향해 “서로를 이길 때 아니라 함께 위기 이겨낼 때”</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395814</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395814</guid>
-      <pubDate>2026-12-01T10:30:31.000Z</pubDate>
-      <content:encoded>한동훈 무소속 의원 제명 사태를 둘러싼 국민의힘 내홍이 이어지는 가운데, 의총 소집을 요구한 5선 윤상현 의원이 장동혁 지도부와 한 의원 측 모두에 “서로를 이길 때가 아니라 함께 위기를 이겨낼 때”라며 갈등 봉합을 촉구했다.윤 의원은 1일 페이스북에 “민주당의 사법부 독립 침해를 비판하면서 정작 우리 당 윤리위원회의 독립성에 관한 의혹을 해소하지 못한다면 어떻게 국민을 설득할 수 있겠는가”라고 적었다.그는 “정치로 풀어야 할 당내 갈등마저 법원의 판단에 맡기는 현실도 참으로 안타깝다”며 “지금 우리 당이 당면한 과제는 의혹은 공정</content:encoded>
-    </item>
-    <item>
-      <title>강릉 산불 7시간 만에 주불 진화…국가소방동원령 일부 해제</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395813</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395813</guid>
-      <pubDate>2026-12-01T10:39:24.000Z</pubDate>
-      <content:encoded>강원 강릉시 성산면 금산리에서 발생한 산불의 주불이 약 7시간 만에 잡혔다. 강풍을 타고 불길이 민가 인근까지 번지면서 소방청이 국가소방동원령을 발령하는 등 관계기관이 총력 대응에 나섰다. 주민과 대학생 등 500여 명이 긴급 대피했으나 현재까지 확인된 인명피해는 없다. 당국은 잔불 정리와 재발화 방지에 주력하고 있다.1일 산림청에 따르면 이날 오전 10시5분 주불 진화가 완료됐다. 최초 신고가 접수된 오전 3시9분으로부터 6시간56분 만이다. 산불 진화에는 헬기 33대와 진화차량 232대, 진화 인력 1707명이 투입됐다. 산불영</content:encoded>
-    </item>
-    <item>
-      <title>삼성전자 2027년 임단협 시동…DS·DX 노조 주도권 신경전</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395803</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395803</guid>
-      <pubDate>2026-12-01T10:52:26.000Z</pubDate>
-      <content:encoded>삼성전자의 주요 노동조합이 사측에 2027년 임금·단체협약(임단협) 교섭을 공식 요구하면서 내년도 협상 절차가 본격화했다. 최근 신규 노조가 잇따라 등장한 데다 기존 노조들도 교섭 방식을 놓고 이견을 보이고 있어 교섭대표노조 선정 과정부터 난항이 예상된다.1일 업계에 따르면, 삼성그룹 초기업노동조합 삼성전자지부(초기업노조)와 삼성전자 노동조합 동행(동행노조), 삼성전자 유니온샵 노동조합 등 3개 노조는 이날 사측에 2027년 임단협 교섭 요구 공문을 발송했다. 전국삼성전자노동조합(전삼노)과 최근 출범한 삼성전자 광주노동조합(광주노조</content:encoded>
-    </item>
-    <item>
-      <title>정점식, 이임성 ‘조작기소 특검’에 “수사 빙자한 깡패짓”</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395819</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395819</guid>
-      <pubDate>2026-12-01T11:10:20.000Z</pubDate>
-      <content:encoded>정점식 국민의힘 원내대표는 1일 이재명 대통령이 자신의 재판 사건 등을 수사할 ‘조작기소 특검’으로 이임성 변호사를 임명한 데 대해 “누구도 자기 사건의 재판관이 될 수 없다는 근대 법치주의 기본 원칙을 파괴한 120% 이해 충돌”이라고 비판했다.정 원내대표는 이날 국회에서 열린 원내대책회의에서 “이 대통령이 본인의 재판 사건을 수사할 검사를 본인이 도지사 시절부터 알고 지내던 사람으로 본인이 직접 임명했다”며 이같이 밝혔다.정 원내대표는 이 특검을 향해 “검사님은 지난 수십 년간 법조인으로서 쌓아온 모든 명예와 커리어를 알량한 권</content:encoded>
-    </item>
-    <item>
-      <title>DL이앤씨 ‘회장 갑질’ 논란…노동부, 본사 근로감독 착수</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395808</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395808</guid>
-      <pubDate>2026-12-01T11:14:52.000Z</pubDate>
-      <content:encoded>이해욱 DL그룹 회장의 직원 심야 소집 논란을 계기로 고용노동부가 DL이앤씨의 조직문화 전반을 들여다보기로 했다. 심야 소집 과정에서의 직장 내 괴롭힘 여부는 물론 사내 추가 피해 사례와 근로시간 등 노동관계법 위반 여부까지 집중적으로 점검한다.1일 노동부에 따르면, 서울지방고용노동청은 이날 DL이앤씨 본사에 대한 근로감독에 착수했다. 지난달 29일부터 심야 소집 논란과 관련한 상황 조사에 나선 데 이어 정식 근로감독에 돌입한 것이다.감독 범위는 심야 소집 논란이 불거진 플랜트 부문에 국한되지 않는다. 노동부는 플랜트 부문을 중심으</content:encoded>
-    </item>
-    <item>
-      <title>장동혁, ‘한동훈 조작징계’ 의총 불참…당일 강릉행 공지</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395820</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395820</guid>
-      <pubDate>2026-12-01T11:15:25.000Z</pubDate>
-      <content:encoded>장동혁 국민의힘 대표가 1일 의원총회에 참석하지 않고 강원 강릉 산불 현장을 찾는다. 한동훈 무소속 의원 제명 과정에 장 대표가 개입했다는 이른바 ‘조작징계’ 의혹을 놓고 당내 논쟁이 예상된 가운데, 장 대표가 의원들 앞에서 직접 입장을 밝힐 기회는 사라졌다.장 대표와 정희용 사무총장 등 당 지도부는 이날 오후 1시 강릉영동대학교 산불현장통합지휘본부를 방문해 피해 상황을 확인할 예정이다. 이에 따라 당초 참석하기로 했던 국민의힘 여성 국회의원·원외 당협위원장 연석회의와 오후 의원총회에는 불참한다.강릉 방문 일정은 이날 오전 당 공지</content:encoded>
-    </item>
-    <item>
-      <title>세종 40대 교직원 살해범, 아침부터 학교 침입해 숨어있었다</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395821</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395821</guid>
-      <pubDate>2026-12-01T11:17:06.000Z</pubDate>
-      <content:encoded>‘세종시 중학교 흉기난동’의 피해자 중 하나인 40대 교직원이 결국 목숨을 잃은 가운데 경찰은 피의자의 혐의를 살인미수에서 살인으로 변경하며 수사를 본격화했다.1일 경찰에 따르면, 전날 세종시 소담동 모 중학교에서 30대 남성 A씨에 의한 흉기난동으로 심정지 상태에 빠졌던 40대 행정실 직원 B씨가 이날 오전 사망했다. 이에 따라 경찰은 A씨의 혐의를 살인미수에서 살인으로 변경했다.A씨는 전날 오전 10시5분쯤 해당 중학교 복도에서 행정실 직원 B씨와 50대 보건교사 C씨에게 잇따라 흉기를 휘둘러 B씨를 살해하고 C씨에게 중상을 입</content:encoded>
-    </item>
-    <item>
-      <title>李대통령 “고금리의 부정적 파장 최소화할 과감한 대책 강구”</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395826</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395826</guid>
-      <pubDate>2026-12-01T11:37:22.000Z</pubDate>
-      <content:encoded>한국은행이 지난주 기준금리를 연 3%에서 3.25%로 인상한 가운데 이재명 대통령은 1일 “고금리가 민생과 직결되는 내수에 미칠 부정적 파장이 최소화되도록 과감하고 실효성 있는 대책을 적극 강구해야 한다”고 지시했다.이 대통령은 이날 청와대에서 주재한 국무회의에서 “올해와 내년도 성장률 전망치가 대폭 상향되는 등 여건 변화를 감안하면 물가 안정을 위해 금리 조정이 불가피한 것도 사실”이라면서도 “그 과정에서 가중될 수 있는 민생경제의 어려움을 덜어드릴 수 있도록 정부가 보다 책임 있는 역할을 해야 한다”며 이같이 밝혔다.그는 “경제</content:encoded>
-    </item>
-    <item>
-      <title>표창원 “거절 등 못 견디는 사람은 ‘잠재적 스토커’ 될 수도…조기 치료 연결해야”</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395828</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395828</guid>
-      <pubDate>2026-12-01T12:00:08.000Z</pubDate>
-      <content:encoded>‘세종 중학교 흉기난동’ 사건으로 스토킹 및 보복 범죄에 대한 우려가 또 다시 사회 전반에 퍼진 가운데 표창원 표창원범죄과학연구소 소장은 이른바 ‘잠재적 스토커’가 될 수 있는 인물의 유형을 언급하며 이를 미리 발견해 상담 또는 치료로 연계하는 등의 대책이 필요하다고 짚었다.표 소장은 전날인 11월30일 페이스북에 쓴 세종 중학교 흉기난동 사건 관련 분석글에서 “집착과 소유욕이 강하고, 자존감이 낮으며, 거절과 무시를 견디지 못하는 사람은 잠재적 스토커가 될 수 있다”며 “이런 사람을 일찍 발견해 치료와 상담으로 연결하는 정신건강복</content:encoded>
-    </item>
-    <item>
-      <title>표창원 “거절 등 못 견디는 사람은 ‘잠재적 스토커’ 될 수도…조기 치료 연결해야”</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395828</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395828</guid>
-      <pubDate>2026-12-01T12:00:08.000Z</pubDate>
-      <content:encoded>‘세종 중학교 흉기난동’ 사건으로 스토킹 및 보복 범죄에 대한 우려가 또 다시 사회 전반에 퍼진 가운데 표창원 표창원범죄과학연구소 소장은 이른바 ‘잠재적 스토커’가 될 수 있는 인물의 유형을 언급하며 이를 미리 발견해 상담 또는 치료로 연계하는 등의 대책이 필요하다고 짚었다.표 소장은 전날인 11월30일 페이스북에 쓴 세종 중학교 흉기난동 사건 관련 분석글에서 “집착과 소유욕이 강하고, 자존감이 낮으며, 거절과 무시를 견디지 못하는 사람은 잠재적 스토커가 될 수 있다”며 “이런 사람을 일찍 발견해 치료와 상담으로 연결하는 정신건강복</content:encoded>
-    </item>
-    <item>
-      <title>[대구 24시] 대구 반도체 기업 성장 엔진 가동…‘기술개발 얼라이언스’ 출범</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395806</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395806</guid>
-      <pubDate>2026-12-01T12:05:00.000Z</pubDate>
-      <content:encoded>대구시는 지난달 30일 엑스코에서 ‘대구 반도체 기술개발 얼라이언스 창립총회’를 열고 기업 기술 경쟁력 강화와 산·학·연·관 협력 체계 구축을 위한 활동에 들어갔다.대구시가 주최하고 대구테크노파크와 경북대학교가 주관한 이번 행사에는 추경호 대구시장과 박종필 대구시의회 경제환경위원장, 이종호 서울대 교수, 김경호 한국AI반도체팹리스산업협회장과 지역 기업·대학·연구기관 관계자 등 100여 명이 참석해 지역 반도체 산업 발전 방향을 모색했다.초대 회장사에는 반도체 핵심 소재인 블랭크마스크 전문 기업 ㈜에스앤에스텍(S&amp;S Tech)이 선임</content:encoded>
-    </item>
-    <item>
-      <title>‘김범수 무죄 확정’에 족쇄 풀린 카카오뱅크…종합금융 시동</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395823</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395823</guid>
-      <pubDate>2026-12-01T12:49:46.000Z</pubDate>
-      <content:encoded>김범수 카카오 미래이니셔티브센터장과 카카오 법인의 SM엔터테인먼트 시세조종 혐의에 대한 무죄가 확정되면서 카카오뱅크가 비은행 사업 확장에 속도를 내고 있다. 그동안 신사업 추진의 걸림돌로 작용했던 대주주 적격성 리스크를 덜어내고 캐피탈을 시작으로 신용카드·증권업까지 아우르는 종합금융 플랫폼으로의 전환에 시동을 걸고 있다.1일 금융권에 따르면, 카카오뱅크는 최근 ‘카뱅 캐피탈(kabang capital)’ 영문 상표를 출원했다. 한글 상표는 지난 6월 241억원에 마스턴캐피탈 지분 전량을 인수하는 계약을 체결한 직후 출원한 바 있다.</content:encoded>
-    </item>
-    <item>
-      <title>‘김범수 무죄 확정’에 족쇄 풀린 카카오뱅크…종합금융 시동</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395823</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395823</guid>
-      <pubDate>2026-12-01T12:49:46.000Z</pubDate>
-      <content:encoded>김범수 카카오 미래이니셔티브센터장과 카카오 법인의 SM엔터테인먼트 시세조종 혐의에 대한 무죄가 확정되면서 카카오뱅크가 비은행 사업 확장에 속도를 내고 있다. 그동안 신사업 추진의 걸림돌로 작용했던 대주주 적격성 리스크를 덜어내고 캐피탈을 시작으로 신용카드·증권업까지 아우르는 종합금융 플랫폼으로의 전환에 시동을 걸고 있다.1일 금융권에 따르면, 카카오뱅크는 최근 ‘카뱅 캐피탈(kabang capital)’ 영문 상표를 출원했다. 한글 상표는 지난 6월 241억원에 마스턴캐피탈 지분 전량을 인수하는 계약을 체결한 직후 출원한 바 있다.</content:encoded>
-    </item>
-    <item>
-      <title>前검사장들, ‘조작기소 특검’에 맞선다…“자기 사건 특검 임명은 폭거”</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395822</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395822</guid>
-      <pubDate>2026-12-01T13:52:56.000Z</pubDate>
-      <content:encoded>검사장 출신 변호사들이 이른바 ‘조작기소 특검’에 대응하는 법률지원단을 꾸렸다. 특검법의 위헌성을 다투는 헌법소송을 추진하고, 특검 수사 대상에 오르는 전·현직 검사 등 공직자에게 법률 지원을 제공하기로 했다. 이재명 대통령이 조작기소 특검을 임명한 지 하루 만이다.‘위헌 특검법 대응을 위한 법률지원단’(지원단)은 1일 출범 성명을 내고 “위헌 특검법에 대응하고 특검 수사에서 억울하게 수사 대상이 될 수 있는 피해자들을 법률적으로 지원하겠다”고 밝혔다.공동단장은 김창진(51) 전 부산지검장, 박현철(55) 전 광주지검장, 허정(53</content:encoded>
-    </item>
-    <item>
-      <title>前검사장들, ‘조작기소 특검’에 맞선다…“자기 사건 특검 임명은 폭거”</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395822</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395822</guid>
-      <pubDate>2026-12-01T13:52:56.000Z</pubDate>
-      <content:encoded>검사장 출신 변호사들이 이른바 ‘조작기소 특검’에 대응하는 법률지원단을 꾸렸다. 특검법의 위헌성을 다투는 헌법소송을 추진하고, 특검 수사 대상에 오르는 전·현직 검사 등 공직자에게 법률 지원을 제공하기로 했다. 이재명 대통령이 조작기소 특검을 임명한 지 하루 만이다.‘위헌 특검법 대응을 위한 법률지원단’(지원단)은 1일 출범 성명을 내고 “위헌 특검법에 대응하고 특검 수사에서 억울하게 수사 대상이 될 수 있는 피해자들을 법률적으로 지원하겠다”고 밝혔다.공동단장은 김창진(51) 전 부산지검장, 박현철(55) 전 광주지검장, 허정(53</content:encoded>
-    </item>
-    <item>
-      <title>5대 은행 첫 ‘70년대생’ 행장…KB국민은행 세대교체</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395850</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395850</guid>
-      <pubDate>2026-12-01T13:57:17.000Z</pubDate>
-      <content:encoded>KB금융지주가 1972년생 서기원 KB국민은행 경영기획그룹 대표 부행장을 차기 은행장 후보로 추천하면서 금융권의 세대교체에 시동을 걸었다. 서 후보가 최종 선임되면 5대 은행 가운데 첫 1970년대생 은행장이 탄생하게 된다. 서 후보는 인공지능(AI) 시대에 대응한 조직 혁신과 기업금융·자산관리 부문 강화 등을 향후 경영 방향으로 제시했다.1일 금융권에 따르면, KB금융지주는 전날 계열사대표이사후보추천위원회(대추위)를 열고 서 부행장을 차기 KB국민은행장 후보로 추천했다. 올해 만 54세인 서 후보는 1964년생인 이환주 현 국민은</content:encoded>
-    </item>
-    <item>
-      <title>5대 은행 첫 ‘70년대생’ 행장…KB국민은행 세대교체</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395850</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395850</guid>
-      <pubDate>2026-12-01T13:57:17.000Z</pubDate>
-      <content:encoded>KB금융지주가 1972년생 서기원 KB국민은행 경영기획그룹 대표 부행장을 차기 은행장 후보로 추천하면서 금융권의 세대교체에 시동을 걸었다. 서 후보가 최종 선임되면 5대 은행 가운데 첫 1970년대생 은행장이 탄생하게 된다. 서 후보는 인공지능(AI) 시대에 대응한 조직 혁신과 기업금융·자산관리 부문 강화 등을 향후 경영 방향으로 제시했다.1일 금융권에 따르면, KB금융지주는 전날 계열사대표이사후보추천위원회(대추위)를 열고 서 부행장을 차기 KB국민은행장 후보로 추천했다. 올해 만 54세인 서 후보는 1964년생인 이환주 현 국민은</content:encoded>
-    </item>
-    <item>
-      <title>‘세종 중학교 흉기난동’ 중상 입은 보건교사, 범인 막아섰다</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395840</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395840</guid>
-      <pubDate>2026-12-01T14:12:49.000Z</pubDate>
-      <content:encoded>세종시 소재 한 중학교에 30대 남성이 침입해 행정실 직원과 보건교사를 각각 살해하고 중상을 입힌 가운데 보건교사는 행정실 직원을 상대로 범행중인 해당 남성을 가로막았다가 화를 입은 것으로 보인다.1일 경찰에 따르면, 전 세종시교육청 소속 교육행정직 공무원인 남성 A씨(35)가 전날 오전 해당 중학교에 침입해 행정실 직원인 B씨를 상대로 흉기를 휘둘렀다. 심정지 상태에 놓인 B씨가 이날 사망 판정을 받으면서 A씨의 죄명은 살인미수에서 살인으로 변경됐다.경찰이 교내 CCTV 영상 등을 분석한 결과, A씨에게 공격당한 B씨는 피를 흘리</content:encoded>
-    </item>
-    <item>
-      <title>‘세종 중학교 흉기난동’ 중상 입은 보건교사, 범인 막아섰다</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395840</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395840</guid>
-      <pubDate>2026-12-01T14:12:49.000Z</pubDate>
-      <content:encoded>세종시 소재 한 중학교에 30대 남성이 침입해 행정실 직원과 보건교사를 각각 살해하고 중상을 입힌 가운데 보건교사는 행정실 직원을 상대로 범행중인 해당 남성을 가로막았다가 화를 입은 것으로 보인다.1일 경찰에 따르면, 전 세종시교육청 소속 교육행정직 공무원인 남성 A씨(35)가 전날 오전 해당 중학교에 침입해 행정실 직원인 B씨를 상대로 흉기를 휘둘렀다. 심정지 상태에 놓인 B씨가 이날 사망 판정을 받으면서 A씨의 죄명은 살인미수에서 살인으로 변경됐다.경찰이 교내 CCTV 영상 등을 분석한 결과, A씨에게 공격당한 B씨는 피를 흘리</content:encoded>
-    </item>
-    <item>
       <title>한센병 조기 발견 위해 전국 순회 이동검진 강화</title>
       <link>https://www.sisajournal.com/news/articleView.html?idxno=395795</link>
       <guid>https://www.sisajournal.com/news/articleView.html?idxno=395795</guid>
@@ -677,144 +404,11 @@
       <content:encoded>질병관리청과 한국한센복지협회는 한센병 환자의 조기 발견과 질환 예방·관리를 위해 12월1일 경기도 의왕시 한국한센복지협회 본부에서 ‘찾아가는 이동진료검진차량 출범식’을 개최한다. 이날 행사에서는 새로 도입한 이동진료검진차량의 주요 진료·검사 기능을 소개하고 시연한다.이번 이동진료검진차량 도입은 최근 해외에서 유입되는 외국인 한센병 환자가 지속적으로 발생함에 따라 ‘찾아가는 이동검진 사업’을 강화하기 위한 것이다. 신규 차량에는 진료와 검사를 현장에서 한 번에 진행할 수 있는 원스톱 시스템과 5G 통신 인프라를 구축했다. 이를 통해</content:encoded>
     </item>
     <item>
-      <title>한센병 조기 발견 위해 전국 순회 이동검진 강화</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395795</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395795</guid>
-      <pubDate>2026-12-01T14:13:21.000Z</pubDate>
-      <content:encoded>질병관리청과 한국한센복지협회는 한센병 환자의 조기 발견과 질환 예방·관리를 위해 12월1일 경기도 의왕시 한국한센복지협회 본부에서 ‘찾아가는 이동진료검진차량 출범식’을 개최한다. 이날 행사에서는 새로 도입한 이동진료검진차량의 주요 진료·검사 기능을 소개하고 시연한다.이번 이동진료검진차량 도입은 최근 해외에서 유입되는 외국인 한센병 환자가 지속적으로 발생함에 따라 ‘찾아가는 이동검진 사업’을 강화하기 위한 것이다. 신규 차량에는 진료와 검사를 현장에서 한 번에 진행할 수 있는 원스톱 시스템과 5G 통신 인프라를 구축했다. 이를 통해</content:encoded>
-    </item>
-    <item>
-      <title>오세훈 “실거주 집착 못 버린 정부…국민을 부동산 지옥으로 내몰아”</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395831</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395831</guid>
-      <pubDate>2026-12-01T14:16:15.000Z</pubDate>
-      <content:encoded>오세훈 서울시장은 1일 정부의 부동산 세제개편안이 더불어민주당 주도로 국회 재정경제기획위원회를 통과한 데 대해 “사실상의 장기보유특별공제 폐지”라며 “끝내 실거주 집착을 버리지 못한 이 정부가 평범한 국민을 부동산 지옥으로 내몰고 있다”고 비판했다.오 시장은 이날 페이스북에 ‘집 한 채 오래 지킨 것이 죄가 되는 나라’라는 제목의 글을 올려 “비거주 1주택자 종부세는 같은 집 한 채라도 살지 않는다는 이유로 기본공제를 실거주자보다 2억원 적게 인정한다”며 “양도세 장기보유특별공제는 2029년부터 보유기간 공제가 사라지고, 수십 년을</content:encoded>
-    </item>
-    <item>
-      <title>오세훈 “실거주 집착 못 버린 정부…국민을 부동산 지옥으로 내몰아”</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395831</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395831</guid>
-      <pubDate>2026-12-01T14:16:15.000Z</pubDate>
-      <content:encoded>오세훈 서울시장은 1일 정부의 부동산 세제개편안이 더불어민주당 주도로 국회 재정경제기획위원회를 통과한 데 대해 “사실상의 장기보유특별공제 폐지”라며 “끝내 실거주 집착을 버리지 못한 이 정부가 평범한 국민을 부동산 지옥으로 내몰고 있다”고 비판했다.오 시장은 이날 페이스북에 ‘집 한 채 오래 지킨 것이 죄가 되는 나라’라는 제목의 글을 올려 “비거주 1주택자 종부세는 같은 집 한 채라도 살지 않는다는 이유로 기본공제를 실거주자보다 2억원 적게 인정한다”며 “양도세 장기보유특별공제는 2029년부터 보유기간 공제가 사라지고, 수십 년을</content:encoded>
-    </item>
-    <item>
-      <title>‘李대통령 친분’ 선 그은 이임성 조작기소 특검 “막중한 책임감”</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395830</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395830</guid>
-      <pubDate>2026-12-01T14:16:15.000Z</pubDate>
-      <content:encoded>윤석열 정권 당시 검찰 등에 의한 조작수사·기소 의혹을 들여다보게 된 이임성 특별검사가 “막중한 책임감을 느낀다”며 임명 소회를 밝혔다. 특검 활동의 최대 관심사인 이른바 ‘공소 취소’에 대해선 “진상 규명까지가 특검의 역할”이라면서도 “여러 다른 논의들이 있는 걸로 안다”고 가능성을 열어뒀다.이 특검은 1일 서울 서초구 법조윤리협의회 사무국 기자회견에서 임명 소감에 대해 “막중한 책임감을 느낀다”며 “잘 소통하면서 수사 기간 동안 차질없이 특검팀을 잘 이끌어 보도록 하겠다”고 밝혔다.이어 “독립적으로 직무를 수행할 그런 자격이 되</content:encoded>
-    </item>
-    <item>
-      <title>‘李대통령 친분’ 선 그은 이임성 조작기소 특검 “막중한 책임감”</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395830</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395830</guid>
-      <pubDate>2026-12-01T14:16:15.000Z</pubDate>
-      <content:encoded>윤석열 정권 당시 검찰 등에 의한 조작수사·기소 의혹을 들여다보게 된 이임성 특별검사가 “막중한 책임감을 느낀다”며 임명 소회를 밝혔다. 특검 활동의 최대 관심사인 이른바 ‘공소 취소’에 대해선 “진상 규명까지가 특검의 역할”이라면서도 “여러 다른 논의들이 있는 걸로 안다”고 가능성을 열어뒀다.이 특검은 1일 서울 서초구 법조윤리협의회 사무국 기자회견에서 임명 소감에 대해 “막중한 책임감을 느낀다”며 “잘 소통하면서 수사 기간 동안 차질없이 특검팀을 잘 이끌어 보도록 하겠다”고 밝혔다.이어 “독립적으로 직무를 수행할 그런 자격이 되</content:encoded>
-    </item>
-    <item>
-      <title>“흉악범 영구 격리”…李대통령, 가석방 없는 무기형 도입 속도 주문</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395844</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395844</guid>
-      <pubDate>2026-12-01T14:17:04.000Z</pubDate>
-      <content:encoded>세종시의 한 중학교에서 발생한 흉기 피습 사건으로 피해자가 숨진 가운데 이재명 대통령은 1일 가석방 없는 무기형 도입 등 강력범죄 대응을 위한 제도 개선에 속도를 낼 것을 주문했다.이 대통령은 이날 청와대에서 주재한 국무회의에서 전날 발생한 세종시 중학교 흉기 피습 사건을 거론하며 “고인의 명복을 빌며 유가족께 진심 어린 위로의 말씀을 드린다”고 말했다.이어 “최근 관계성 범죄와 이상동기 범죄, 약자 겨냥 범죄 등 국민의 일상을 위협하는 강력 사건이 이어지고 있다”며 “이는 피해자뿐 아니라 공동체 전체에 회복하기 어려운 깊은 상처를</content:encoded>
-    </item>
-    <item>
-      <title>“흉악범 영구 격리”…李대통령, 가석방 없는 무기형 도입 속도 주문</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395844</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395844</guid>
-      <pubDate>2026-12-01T14:17:04.000Z</pubDate>
-      <content:encoded>세종시의 한 중학교에서 발생한 흉기 피습 사건으로 피해자가 숨진 가운데 이재명 대통령은 1일 가석방 없는 무기형 도입 등 강력범죄 대응을 위한 제도 개선에 속도를 낼 것을 주문했다.이 대통령은 이날 청와대에서 주재한 국무회의에서 전날 발생한 세종시 중학교 흉기 피습 사건을 거론하며 “고인의 명복을 빌며 유가족께 진심 어린 위로의 말씀을 드린다”고 말했다.이어 “최근 관계성 범죄와 이상동기 범죄, 약자 겨냥 범죄 등 국민의 일상을 위협하는 강력 사건이 이어지고 있다”며 “이는 피해자뿐 아니라 공동체 전체에 회복하기 어려운 깊은 상처를</content:encoded>
-    </item>
-    <item>
-      <title>“정치적 사망선고, 너무 가혹해”…최민희, 중징계에 재심 신청</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395854</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395854</guid>
-      <pubDate>2026-12-01T14:17:57.000Z</pubDate>
-      <content:encoded>최민희 더불어민주당 수석최고위원이 당 윤리심판원의 중징계 결정에 대해 재심을 신청하겠다고 밝혔다. 앞서 최 최고위원은 ‘이재명 대통령이 윤석열 전 대통령 탄핵에 반대했었다’ 취지의 설화 등 연이은 논란으로 당 윤리심판원으로부터 ‘당원권 정지 2년’ 징계 처분을 받았다.최 최고위원은 1일 페이스북을 통해 “오전 9시55분에 중앙당 윤리심판원이 발송한 심판 결정문을 등기우편으로 통지 받았다”며 “너무 가혹한 결정이라 느낀다. 당헌·당규에 따라 재심 신청을 하겠다”고 밝혔다.당규에 따라 당원은 징계 결정을 서면 통보받은 날부터 일주일 이</content:encoded>
-    </item>
-    <item>
-      <title>“정치적 사망선고, 너무 가혹해”…최민희, 중징계에 재심 신청</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395854</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395854</guid>
-      <pubDate>2026-12-01T14:17:57.000Z</pubDate>
-      <content:encoded>최민희 더불어민주당 수석최고위원이 당 윤리심판원의 중징계 결정에 대해 재심을 신청하겠다고 밝혔다. 앞서 최 최고위원은 ‘이재명 대통령이 윤석열 전 대통령 탄핵에 반대했었다’ 취지의 설화 등 연이은 논란으로 당 윤리심판원으로부터 ‘당원권 정지 2년’ 징계 처분을 받았다.최 최고위원은 1일 페이스북을 통해 “오전 9시55분에 중앙당 윤리심판원이 발송한 심판 결정문을 등기우편으로 통지 받았다”며 “너무 가혹한 결정이라 느낀다. 당헌·당규에 따라 재심 신청을 하겠다”고 밝혔다.당규에 따라 당원은 징계 결정을 서면 통보받은 날부터 일주일 이</content:encoded>
-    </item>
-    <item>
-      <title>“조작 제명은 원천 무효” 한동훈, ‘가처분 승부수’ 통할까…김종인, 2일 《전영기의 빅샷》 출연</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395848</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395848</guid>
-      <pubDate>2026-12-01T14:22:13.000Z</pubDate>
-      <content:encoded>한동훈 무소속 의원이 결국 사법적 돌파구를 선택했습니다. 한 의원은 지난달 29일 국회 기자회견에서 &quot;원천 무효인 조작 제명과 기획 숙청에 대해 법원의 신속하고 공정한 판단을 구하겠다&quot;고 밝혔습니다. 제명 결의 무효 확인 소송과 효력정지 가처분을 내겠다는 것입니다. 국민의힘에서 제명된 지 10개월여 만입니다. 황경성 윤리위원이 장동혁 대표의 &apos;징계 개입&apos; 정황이라며 각종 메시지와 이메일 내역을 잇따라 공개하자, 정치적 해법 대신 사법적 대응으로 방향을 튼 셈입니다.장 대표는 물러설 기색이 없습니다. 장 대표는 지난달 27일 뉴데일리</content:encoded>
-    </item>
-    <item>
-      <title>“조작 제명은 원천 무효” 한동훈, ‘가처분 승부수’ 통할까…김종인, 2일 《전영기의 빅샷》 출연</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395848</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395848</guid>
-      <pubDate>2026-12-01T14:22:13.000Z</pubDate>
-      <content:encoded>한동훈 무소속 의원이 결국 사법적 돌파구를 선택했습니다. 한 의원은 지난달 29일 국회 기자회견에서 &quot;원천 무효인 조작 제명과 기획 숙청에 대해 법원의 신속하고 공정한 판단을 구하겠다&quot;고 밝혔습니다. 제명 결의 무효 확인 소송과 효력정지 가처분을 내겠다는 것입니다. 국민의힘에서 제명된 지 10개월여 만입니다. 황경성 윤리위원이 장동혁 대표의 &apos;징계 개입&apos; 정황이라며 각종 메시지와 이메일 내역을 잇따라 공개하자, 정치적 해법 대신 사법적 대응으로 방향을 튼 셈입니다.장 대표는 물러설 기색이 없습니다. 장 대표는 지난달 27일 뉴데일리</content:encoded>
-    </item>
-    <item>
-      <title>선거 앞두고 당명 적힌 옷 착용…용혜인 ‘선거법 위반 혐의’ 송치</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395853</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395853</guid>
-      <pubDate>2026-12-01T14:28:17.000Z</pubDate>
-      <content:encoded>용혜인 기본소득당 의원이 공직선거법 위반 혐의로 불구속 송치됐다. 6·3 지방선거 공식 선거운동 기간을 앞두고 같은 당 후보의 선거사무소 앞에서 당명이 적힌 옷을 착용한 혐의다.1일 경찰에 따르면, 서울 영등포경찰서는 공직선거법 위반 혐의를 받는 용 의원을 이날 오전 서울남부지방공소청에 불구속 송치했다.용 의원은 6·3 지방선거를 앞둔 지난 5월 당시 광주광역시(현 전남광주통합특별시) 광산구에 있는 박은영 기본소득당 후보의 선거사무소 앞에서 당명이 인쇄된 옷을 입은 채 영상을 촬영해 사회관계망서비스(SNS)에 게재했다. 지난 9월</content:encoded>
-    </item>
-    <item>
-      <title>선거 앞두고 당명 적힌 옷 착용…용혜인 ‘선거법 위반 혐의’ 송치</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395853</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395853</guid>
-      <pubDate>2026-12-01T14:28:17.000Z</pubDate>
-      <content:encoded>용혜인 기본소득당 의원이 공직선거법 위반 혐의로 불구속 송치됐다. 6·3 지방선거 공식 선거운동 기간을 앞두고 같은 당 후보의 선거사무소 앞에서 당명이 적힌 옷을 착용한 혐의다.1일 경찰에 따르면, 서울 영등포경찰서는 공직선거법 위반 혐의를 받는 용 의원을 이날 오전 서울남부지방공소청에 불구속 송치했다.용 의원은 6·3 지방선거를 앞둔 지난 5월 당시 광주광역시(현 전남광주통합특별시) 광산구에 있는 박은영 기본소득당 후보의 선거사무소 앞에서 당명이 인쇄된 옷을 입은 채 영상을 촬영해 사회관계망서비스(SNS)에 게재했다. 지난 9월</content:encoded>
-    </item>
-    <item>
-      <title>[천안 24시] 천안시, 자동차·반도체 관련 기업 490억원 투자유치</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395805</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395805</guid>
-      <pubDate>2026-12-01T15:00:53.000Z</pubDate>
-      <content:encoded>천안시는 1일 ㈜스텍, 제닉스로보틱스㈜ 등 3개 기업과 490억원 규모의 투자양해각서(MOU)를 체결했다고 밝혔다.충남도청 대회의실에서 열린 이날 협약식에는 박수현 충남지사, 김석필 천안시 부시장을 비롯해 3개 기업 관계자들이 참석해 생산시설 신·증설과 지역 일자리 창출에 협력하기로 했다.천안에서 성장해 온 스텍과 제닉스로보틱스는 지역 내 생산시설을 확충한다. 자동차 도장면 보호필름을 생산하는 스텍은 성거일반산업단지에 200억원을 들여 제2공장을 짓는다. 제닉스로보틱스는 반도체 공장용 무인 운반 로봇 수요에 대응해 직산읍에 135억</content:encoded>
-    </item>
-    <item>
       <title>더와이즈의 9000억원 베팅…‘홈플러스 주상복합’ 될까</title>
       <link>https://www.sisajournal.com/news/articleView.html?idxno=395855</link>
       <guid>https://www.sisajournal.com/news/articleView.html?idxno=395855</guid>
       <pubDate>2026-12-01T15:01:07.000Z</pubDate>
       <content:encoded>홈플러스 인수에 나선 부동산 개발업체 더와이즈그룹이 인수대금으로 9000억원을 제시한 것으로 파악됐다. 일부 홈플러스 점포를 주상복합으로 개발하고 그 이익을 유통사업에 재투자하겠다는 구상이다. 지난해 한 차례 매각이 무산된 홈플러스에 구체적인 인수 제안이 들어온 가운데 추가 자금 확보와 개발 후보 점포의 매각 대상 포함 여부가 거래 성사의 변수로 떠오르고 있다.1일 투자은행(IB) 업계에 따르면, 더와이즈그룹이 주도하는 컨소시엄은 홈플러스 인수의향서(LOI)를 제출하면서 당초 시장에서 거론됐던 1조원대보다 낮은 금액을 제시했다. 홈</content:encoded>
-    </item>
-    <item>
-      <title>더와이즈의 9000억원 베팅…‘홈플러스 주상복합’ 될까</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395855</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395855</guid>
-      <pubDate>2026-12-01T15:01:07.000Z</pubDate>
-      <content:encoded>홈플러스 인수에 나선 부동산 개발업체 더와이즈그룹이 인수대금으로 9000억원을 제시한 것으로 파악됐다. 일부 홈플러스 점포를 주상복합으로 개발하고 그 이익을 유통사업에 재투자하겠다는 구상이다. 지난해 한 차례 매각이 무산된 홈플러스에 구체적인 인수 제안이 들어온 가운데 추가 자금 확보와 개발 후보 점포의 매각 대상 포함 여부가 거래 성사의 변수로 떠오르고 있다.1일 투자은행(IB) 업계에 따르면, 더와이즈그룹이 주도하는 컨소시엄은 홈플러스 인수의향서(LOI)를 제출하면서 당초 시장에서 거론됐던 1조원대보다 낮은 금액을 제시했다. 홈</content:encoded>
-    </item>
-    <item>
-      <title>[경주 24시] 경주시, 하천·계곡 불법시설 정비 우수기관 선정…특교세 1억원 확보</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395815</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395815</guid>
-      <pubDate>2026-12-01T15:01:41.000Z</pubDate>
-      <content:encoded>경북 경주시가 행정안전부 주관 ‘2026년 하천·계곡 불법시설 조사·정비 평가’에서 우수기관으로 선정돼 행정안전부 장관 표창과 특별교부세 1억원을 확보했다.이번 평가는 지방자치단체의 하천·계곡 불법시설 정비를 활성화하고 우수사례를 확산하기 위해 실시됐다. 경주시는 조사·정비 실적과 재발 방지 노력 등 평가 전반에서 높은 점수를 받았다.경주시는 지난 3월 하천·계곡 불법시설 전수조사에 착수했다. 부시장을 중심으로 관계 부서 합동 태스크포스(TF)를 구성해 조사부터 행정처분, 철거까지 단계별 정비를 추진해 왔다. 전담인력 확보와 여름</content:encoded>
-    </item>
-    <item>
-      <title>[오산 24시] “출산과 양육, 지역사회의 책임이자 과제”…오산시, 생활밀착형 복지 강화</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395835</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395835</guid>
-      <pubDate>2026-12-01T15:15:00.000Z</pubDate>
-      <content:encoded>경기 오산시가 출산과 양육에 따른 가정의 경제적 부담을 덜고 다양한 가족 형태를 포용하기 위한 생활밀착형 복지정책을 확대하고 있다. 출산 초기 지원부터 영유아 돌봄, 가족관계 증진, 취약가정 보호까지 생애주기와 가정별 특성을 고려한 복지서비스를 통해 아이 키우기 좋은 도시 조성에 힘쓰고 있다.일 오산시에 따르면 시는 올해 1월1일 이후 출생하거나 입양한 아동을 대상으로 출산장려금을 대폭 인상했다. 첫째아는 기존 20만원에서 100만원으로, 둘째아는 50만원에서 200만원으로 지원 규모를 늘렸다. 첫만남이용권과 출산축하용품도 함께 지</content:encoded>
-    </item>
-    <item>
-      <title>[충남 24시] ‘충남 학생 15명 중 1명이 이주배경’…충남교육청, ‘공존과 정주’로 승부수</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395817</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395817</guid>
-      <pubDate>2026-12-01T15:25:00.000Z</pubDate>
-      <content:encoded>충남 지역 교실의 풍경이 빠르게 바뀌고 있다. 전체 학생의 6.57%, 15명 중 1명꼴로 이주배경학생이 자리를 채우면서다.이병도 충남교육감은 1일 언론 브리핑을 열고 이 같은 내용을 골자로 한 ‘다문화교육 강화 방안’을 공식 발표했다.충남교육청에 따르면 올해 4월1일 기준 도내 이주배경학생은 총 1만4455명에 달한다. 지난 2019년(9043명)과 비교하면 7년 만에 약 1.6배 급증한 수치다.그동안의 다문화 정책이 이주배경학생을 ‘도움이 필요한 소수’로 규정해 한국어와 한국 문화를 주입하는 초기 적응에 치중했다면, 이제는 이들</content:encoded>
-    </item>
-    <item>
-      <title>유진그룹, 다올투증 품나…이병철 회장 측과 단독 협상</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395858</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395858</guid>
-      <pubDate>2026-12-01T15:31:25.000Z</pubDate>
-      <content:encoded>유진그룹이 다올투자증권 경영권 인수에 나섰다. 최대주주인 이병철 다올금융그룹 회장 측과 단독 협상에 들어간 것으로 파악됐다. 인수가 성사되면 기존 유진투자증권과 다올투자증권의 자기자본을 합산한 규모가 2조원을 넘어서면서 유진그룹의 금융사업도 한층 확대될 전망이다.1일 투자은행(IB) 업계에 따르면, 유진그룹은 최근 이 회장과 특수관계인이 보유한 다올투자증권 지분 28.99%를 인수하기 위한 단독 협상에 착수했다. 공개입찰이 아닌 수의계약 방식으로 거래를 추진하고 있으며 이르면 이달 초 주식매매계약(SPA)을 체결할 것으로 알려졌다.</content:encoded>
     </item>
     <item>
       <title>유진그룹, 다올투증 품나…이병철 회장 측과 단독 협상</title>
@@ -831,130 +425,11 @@
       <content:encoded>금융권에서 해킹 피해가 잇따르는 가운데 NH투자증권도 외부 해킹 공격을 받은 것으로 확인됐다. 임직원과 협력사 직원은 물론 고객까지 총 5102명의 정보가 유출됐다.1일 NH투자증권에 따르면, 외부의 비정상적인 접근으로 임직원과 협력사 직원 등 5042명의 이름과 사번, 부서명 등 내부 업무 관련 정보가 유출됐다. 고객 60명의 이름과 내부관리용 고객관리번호 등도 유출된 것으로 파악됐다.다만 주민등록번호와 계좌번호, 연락처 등 주요 개인정보는 유출되지 않았다. NH투자증권은 핵심 업무시스템에 대한 침해는 없었으며 현재까지 금전적 피</content:encoded>
     </item>
     <item>
-      <title>구멍 뚫린 금융권 보안…NH투증도 5102명 정보 유출</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395870</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395870</guid>
-      <pubDate>2026-12-01T15:41:14.000Z</pubDate>
-      <content:encoded>금융권에서 해킹 피해가 잇따르는 가운데 NH투자증권도 외부 해킹 공격을 받은 것으로 확인됐다. 임직원과 협력사 직원은 물론 고객까지 총 5102명의 정보가 유출됐다.1일 NH투자증권에 따르면, 외부의 비정상적인 접근으로 임직원과 협력사 직원 등 5042명의 이름과 사번, 부서명 등 내부 업무 관련 정보가 유출됐다. 고객 60명의 이름과 내부관리용 고객관리번호 등도 유출된 것으로 파악됐다.다만 주민등록번호와 계좌번호, 연락처 등 주요 개인정보는 유출되지 않았다. NH투자증권은 핵심 업무시스템에 대한 침해는 없었으며 현재까지 금전적 피</content:encoded>
-    </item>
-    <item>
-      <title>[경기 광주 24시] 국지도 98호선 도척~실촌 구간 왕복 4차로 확장 개통</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395837</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395837</guid>
-      <pubDate>2026-12-01T15:45:00.000Z</pubDate>
-      <content:encoded>경기 광주시 동남부 지역의 교통 여건이 한층 개선될 전망이다. 국가지원지방도 98호선 도척~실촌 간 도로 확장 공사가 마무리되면서 도척면과 곤지암읍을 잇는 왕복 4차로 도로가 지난 30일 개통됐다.1일 광주시에 따르면 이번에 개통한 구간은 도척면 진우리에서 곤지암읍 삼리까지 총연장 3.42㎞다. 기존 도로를 왕복 4차로로 확장해 지역 간 이동 편의성을 높이고, 주요 중심도로에 집중됐던 교통량을 분산할 수 있도록 했다.이번 도로 개통으로 도척면과 곤지암읍 주민들의 출퇴근길은 물론 일상생활 속 이동 편의도 개선될 것으로 기대된다. 특히</content:encoded>
-    </item>
-    <item>
-      <title>[진주 24시] 진주시, 상평산단 재생사업 준공…노후산단 새출발</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395825</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395825</guid>
-      <pubDate>2026-12-01T15:45:00.000Z</pubDate>
-      <content:encoded>경남 진주시 상평일반산업단지의 노후 기반시설을 개선하는 8년간의 재생사업이 마무리됐다. 진주시는 지난달 30일 상평일반산업단지 재생사업 준공식을 열었다고 1일 밝혔다.상평일반산업단지는 수십 년간 진주의 산업 발전과 지역경제 성장을 이끌어 온 대표적인 산업 거점이다. 그러나 시설 노후화와 산업환경 변화로 도로와 주차장 등 기반시설 개선의 필요성이 꾸준히 제기돼 왔다.진주시는 노후 산업단지의 경쟁력을 높이고 기업하기 좋은 환경을 조성하기 위해 2018년 재생사업지구 지정 이후 본격적으로 사업을 추진했다.이번 사업으로 산업단지 내 도로</content:encoded>
-    </item>
-    <item>
-      <title>[김제·부안·정읍 24시] 김제시, 민선 8기 투자유치 규모 19% 증가…기업지원체계 확충</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395836</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395836</guid>
-      <pubDate>2026-12-01T15:55:00.000Z</pubDate>
-      <content:encoded>전북자치도 김제시는 민선 8기부터 첨단산업 육성과 기업의 투자 부담 완화를 위한 제도적 기반을 꾸준히 확충한 결과 민선 7기 동기간 대비 19% 확대되며 기업유치 경쟁력을 한층 강화한 것으로 나타났다.실제로 2023년 지평선산단 입주기업인 ㈜호룡과 ㈜두산이 개별형 첨단투자지구로 지정된 데 이어, 2024년 백구·지평선 제2일반산업단지가 미래 모빌리티 분야 기회발전특구로 지정되며 전략산업 중심의 투자유치 기반을 마련했다.특히 전북에서 단 2곳만 지정된 중소기업특별지원지역 중 하나인 지평선산단은 지속적인 연장신청과 적극적인 대응으로 2</content:encoded>
-    </item>
-    <item>
-      <title>[경기 24시] 경기도, 평화경제특구 후보지 4곳으로 확대…김포시 추가 선정</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395839</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395839</guid>
-      <pubDate>2026-12-01T16:05:00.000Z</pubDate>
-      <content:encoded>경기도가 정부의 평화경제특구 지정에 대비해 김포시를 추가 후보지로 선정하면서 도내 후보지가 모두 4곳으로 늘었다. 접경지역의 지역별 특성을 살린 산업 육성과 투자 유치를 통해 지역경제 활성화와 남북 경제교류 기반을 마련한다는 구상이다.도는 지난 30일 경기도청 북부청사에서 ‘평화경제특구 후보지 선정위원회’를 열고 추가 공모에 참여한 5개 시군을 평가한 결과 김포시를 최종 후보지로 선정했다고 1일 밝혔다.이번 추가 공모는 지난 10월21일부터 11월13일까지 진행됐으며, 기존 후보지에 포함되지 않았던 고양·김포·양주·동두천·가평 등</content:encoded>
-    </item>
-    <item>
-      <title>[합천 24시] 함양~울산고속도로 ‘합천 구간’ 개통…광역교통·관광 활성화 기대</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395857</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395857</guid>
-      <pubDate>2026-12-01T16:15:00.000Z</pubDate>
-      <content:encoded>경남 합천군은 오는 2일 오전 10시 고속국도 제14호선 함양~울산선(함양~창녕 구간) 정식 개통을 앞두고 1일 한국도로공사 합천지사에서 개통식을 열었다. 이날 행사에는 국토교통부 제2차관과 경남도지사, 지역 국회의원, 합천군수, 한국도로공사 사장, 지역주민 등 200여 명이 참석했다.합천군은 이번 노선 개통으로 합천호IC와 합천IC가 구축되고 기존 창녕~밀양(28.5㎞), 밀양~울산(45.2㎞) 구간과 연계돼 함양~울산고속도로 전 구간(145㎞)이 이어지면서 광역 이동 여건이 한층 개선될 것으로 보고 있다.함양~창녕 간 이동거리는</content:encoded>
-    </item>
-    <item>
-      <title>[창녕 24시] 창녕박물관, 상설전시실 새단장…1일부터 관람객 맞이</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395845</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395845</guid>
-      <pubDate>2026-12-01T16:15:00.000Z</pubDate>
-      <content:encoded>경남 창녕군은 창녕박물관 상설전시실의 전시 환경 개선을 마무리하고 1일부터 관람객을 맞이한다고 밝혔다.이번 전시 개편은 낡은 시설을 현대화하고 디지털 콘텐츠를 확충해 쾌적한 관람 환경을 조성하고, 창녕의 역사와 문화유산을 보다 생동감 있게 전달하기 위해 추진됐다.창녕군은 2024년부터 3년간 상설전시실의 전시 환경을 단계적으로 정비했다. 실감 영상실 설치와 전시실 도입부 개선, 지석묘 영상 맵핑을 시작으로 대형 쇼케이스 설치, 조명 및 바닥 교체 등 전시시설 전반을 개선했다.특히 올해는 대형 쇼케이스 2개를 추가로 설치하고, 유물의</content:encoded>
-    </item>
-    <item>
-      <title>[임실·순창·장수·완주 24시] 임실형 농어촌 기본소득, 사용처 확대…군민 가계부담 완화</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395860</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395860</guid>
-      <pubDate>2026-12-01T16:25:00.000Z</pubDate>
-      <content:encoded>전북자치도 임실군이 지난 10월 첫 지급을 시작한 ‘임실형 농어촌 기본소득’의 사용처를 추가 확대한 후 군민들의 기한 내 사용을 적극 독려하고 나섰다. 1일 임실군에 따르면 최근 임실군 기본소득위원회 심의를 통해 ‘임실 국민체육센터 수영장’을 면 지역 주민의 예외 사용처로 추가 지정했다. 이로써 1일부터는 면에 거주하는 주민도 임실읍 소재 국민체육센터 수영장 이용료를 기본소득으로 결제할 수 있게 됐다.임실형 농어촌 기본소득은 지역 내 소비 균형과 골목상권 활성화를 위해 거주지별로 사용 권역을 구분하고 있다. 임실읍 주민은 관내 전역</content:encoded>
-    </item>
-    <item>
       <title>시몬스, 할인 판매 시 ‘계약 해지’ 조항…공정위 제재</title>
       <link>https://www.sisajournal.com/news/articleView.html?idxno=395887</link>
       <guid>https://www.sisajournal.com/news/articleView.html?idxno=395887</guid>
       <pubDate>2026-12-01T16:25:13.000Z</pubDate>
       <content:encoded>침대·매트리스 제조업체 시몬스가 대리점에 불리한 계약 조건을 설정해 공정거래위원회의 제재를 받았다. 대리점이 임의로 할인 판매에 나서면 즉시 계약을 해지할 수 있도록 하는 것은 물론 대리점주의 개인 휴대전화와 노트북까지 열람할 수 있는 조항을 마련한 것으로 드러났다.1일 공정위에 따르면, 시몬스는 2019년 12월부터 대리점과 판매대행 계약을 체결하면서 자사가 정한 판매 가격을 지키지 않거나 임의로 할인 판매할 경우 계약을 즉시 해지할 수 있도록 했다. 대리점이 ‘계약상 중요한 의무를 위반한 경우’나 ‘시몬스의 영업 정책에 반하는</content:encoded>
-    </item>
-    <item>
-      <title>시몬스, 할인 판매 시 ‘계약 해지’ 조항…공정위 제재</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395887</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395887</guid>
-      <pubDate>2026-12-01T16:25:13.000Z</pubDate>
-      <content:encoded>침대·매트리스 제조업체 시몬스가 대리점에 불리한 계약 조건을 설정해 공정거래위원회의 제재를 받았다. 대리점이 임의로 할인 판매에 나서면 즉시 계약을 해지할 수 있도록 하는 것은 물론 대리점주의 개인 휴대전화와 노트북까지 열람할 수 있는 조항을 마련한 것으로 드러났다.1일 공정위에 따르면, 시몬스는 2019년 12월부터 대리점과 판매대행 계약을 체결하면서 자사가 정한 판매 가격을 지키지 않거나 임의로 할인 판매할 경우 계약을 즉시 해지할 수 있도록 했다. 대리점이 ‘계약상 중요한 의무를 위반한 경우’나 ‘시몬스의 영업 정책에 반하는</content:encoded>
-    </item>
-    <item>
-      <title>“돈·권력·소송으로 언론사 옥죄”…국힘, ‘언론 4법’에 “靑 하명 입법” 일갈</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395861</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395861</guid>
-      <pubDate>2026-12-01T16:25:42.000Z</pubDate>
-      <content:encoded>국민의힘은 1일 더불어민주당 주도로 국회 문화체육관광위원회 법안심사소위원회를 통과한 이른바 ‘언론 4법(신문법·언론중재법·정부광고법·뉴스통신진흥법)’ 개정안과 관련해 “오히려 언론의 감시와 비판 기능을 축소하고 언론의 자유와 독립성을 흔들 수 있다는 점에서 우려가 크다”며 입법 저지에 나서겠다고 밝혔다.정점식 원내대표는 이날 국회에서 당 정책위원회와 문체위원들이 주최한 ‘언론 길들이기 입법 저지를 위한 긴급 토론회’에 참석해 이같이 말했다.정 원내대표는 “뉴스통신진흥법은 이사회 구성과 대표 선임 방식 변경을 통해 경영진에 대한 영향</content:encoded>
-    </item>
-    <item>
-      <title>“돈·권력·소송으로 언론사 옥죄”…국힘, ‘언론 4법’에 “靑 하명 입법” 일갈</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395861</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395861</guid>
-      <pubDate>2026-12-01T16:25:42.000Z</pubDate>
-      <content:encoded>국민의힘은 1일 더불어민주당 주도로 국회 문화체육관광위원회 법안심사소위원회를 통과한 이른바 ‘언론 4법(신문법·언론중재법·정부광고법·뉴스통신진흥법)’ 개정안과 관련해 “오히려 언론의 감시와 비판 기능을 축소하고 언론의 자유와 독립성을 흔들 수 있다는 점에서 우려가 크다”며 입법 저지에 나서겠다고 밝혔다.정점식 원내대표는 이날 국회에서 당 정책위원회와 문체위원들이 주최한 ‘언론 길들이기 입법 저지를 위한 긴급 토론회’에 참석해 이같이 말했다.정 원내대표는 “뉴스통신진흥법은 이사회 구성과 대표 선임 방식 변경을 통해 경영진에 대한 영향</content:encoded>
-    </item>
-    <item>
-      <title>李대통령, 양극화·불평등 극복 민생대전환위 구성…위원장 우원식</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395872</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395872</guid>
-      <pubDate>2026-12-01T16:26:21.000Z</pubDate>
-      <content:encoded>이재명 대통령이 1일 ‘양극화·불평등 극복을 위한 민생대전환위원회’(민생대전환위원회)를 직속으로 구성할 것을 지시하고 우원식 전 국회의장을 위원장으로 지명했다.임광현 대통령 비서실장은 이날 서면 브리핑을 통해 이같이 전했다.앞서 청와대는 민생 및 양극화 문제 대응을 위해 ‘민생TF(태스크포스)’와 범부처 차원의 ‘양극화 대응 TF’를 각각 설치한 바 있다. 임 실장은 “이 대통령은 여기에 더해 국민 체감도를 높이기 위한 다양한 정책을 제안할 대통령 직속 민생대전환위원회 구성을 지시하고 청와대와 정부, 민간의 유기적 협력이라는 막중한</content:encoded>
-    </item>
-    <item>
-      <title>李대통령, 양극화·불평등 극복 민생대전환위 구성…위원장 우원식</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395872</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395872</guid>
-      <pubDate>2026-12-01T16:26:21.000Z</pubDate>
-      <content:encoded>이재명 대통령이 1일 ‘양극화·불평등 극복을 위한 민생대전환위원회’(민생대전환위원회)를 직속으로 구성할 것을 지시하고 우원식 전 국회의장을 위원장으로 지명했다.임광현 대통령 비서실장은 이날 서면 브리핑을 통해 이같이 전했다.앞서 청와대는 민생 및 양극화 문제 대응을 위해 ‘민생TF(태스크포스)’와 범부처 차원의 ‘양극화 대응 TF’를 각각 설치한 바 있다. 임 실장은 “이 대통령은 여기에 더해 국민 체감도를 높이기 위한 다양한 정책을 제안할 대통령 직속 민생대전환위원회 구성을 지시하고 청와대와 정부, 민간의 유기적 협력이라는 막중한</content:encoded>
-    </item>
-    <item>
-      <title>‘스토킹 파면’ 7일 만에…중학교 침입해 흉기 살해 저지른 전직 공무원</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395843</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395843</guid>
-      <pubDate>2026-12-01T16:27:59.000Z</pubDate>
-      <content:encoded>세종시의 한 중학교에서 전직 교육행정직 공무원이 휘두른 흉기에 크게 다친 행정실 직원이 치료를 받던 중 끝내 숨졌다. 범행을 제지하던 보건교사도 중상을 입어 병원 치료를 받고 있다. 현장에서 붙잡힌 가해자는 이 학교의 또 다른 직원을 스토킹한 혐의로 약식기소돼 일주일 전 파면된 상태였다. 경찰은 기존 스토킹 사건과 이번 범행의 연관성을 집중 조사하고 있다.1일 경찰에 따르면, 지난달 30일 세종시 소담동의 한 중학교에서 전직 교육행정직 공무원 A씨(35)가 행정실 직원 C씨(43)와 보건교사 D씨(56)에게 흉기를 휘둘렀다. 심정지</content:encoded>
-    </item>
-    <item>
-      <title>‘스토킹 파면’ 7일 만에…중학교 침입해 흉기 살해 저지른 전직 공무원</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395843</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395843</guid>
-      <pubDate>2026-12-01T16:27:59.000Z</pubDate>
-      <content:encoded>세종시의 한 중학교에서 전직 교육행정직 공무원이 휘두른 흉기에 크게 다친 행정실 직원이 치료를 받던 중 끝내 숨졌다. 범행을 제지하던 보건교사도 중상을 입어 병원 치료를 받고 있다. 현장에서 붙잡힌 가해자는 이 학교의 또 다른 직원을 스토킹한 혐의로 약식기소돼 일주일 전 파면된 상태였다. 경찰은 기존 스토킹 사건과 이번 범행의 연관성을 집중 조사하고 있다.1일 경찰에 따르면, 지난달 30일 세종시 소담동의 한 중학교에서 전직 교육행정직 공무원 A씨(35)가 행정실 직원 C씨(43)와 보건교사 D씨(56)에게 흉기를 휘둘렀다. 심정지</content:encoded>
-    </item>
-    <item>
-      <title>‘재판 독립’ 내세운 법관대표회의…박지원 “사법부 독립 아닌 조희대 독립”</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395893</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395893</guid>
-      <pubDate>2026-12-01T16:30:04.000Z</pubDate>
-      <content:encoded>박지원 더불어민주당 의원은 1일 전국법관대표회의가 전날 조희대 대법원장 탄핵 추진과 관련해 “사법권과 법관의 재판 독립을 뿌리째 흔드는 부당한 탄핵 등 정치적 시도를 반대한다”는 입장을 밝힌 데 대해 “반성은커녕 조희대만을 엄호하는 것을 심각하게 규탄한다”고 밝혔다.국회 법제사법위원인 박 의원은 이날 페이스북에 글을 올려 “국민은 지금 사법부 신뢰를 묻고 있다. 그런데 사법부는 신뢰로 답하지 않고 독립을 운운한다”며 “이는 사법부 독립이 아니라 조희대의 독립”이라고 지적했다.이어 “사법부가 조희대를 비호하는 조폭이 되어서는 안 된다</content:encoded>
-    </item>
-    <item>
-      <title>‘재판 독립’ 내세운 법관대표회의…박지원 “사법부 독립 아닌 조희대 독립”</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395893</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395893</guid>
-      <pubDate>2026-12-01T16:30:04.000Z</pubDate>
-      <content:encoded>박지원 더불어민주당 의원은 1일 전국법관대표회의가 전날 조희대 대법원장 탄핵 추진과 관련해 “사법권과 법관의 재판 독립을 뿌리째 흔드는 부당한 탄핵 등 정치적 시도를 반대한다”는 입장을 밝힌 데 대해 “반성은커녕 조희대만을 엄호하는 것을 심각하게 규탄한다”고 밝혔다.국회 법제사법위원인 박 의원은 이날 페이스북에 글을 올려 “국민은 지금 사법부 신뢰를 묻고 있다. 그런데 사법부는 신뢰로 답하지 않고 독립을 운운한다”며 “이는 사법부 독립이 아니라 조희대의 독립”이라고 지적했다.이어 “사법부가 조희대를 비호하는 조폭이 되어서는 안 된다</content:encoded>
     </item>
     <item>
       <title>中유학생, 日여대생 전철역서 밀어 ‘참변’…격앙된 日 “중국인 금지”</title>
@@ -964,81 +439,11 @@
       <content:encoded>일본 도쿄의 한 전철역에서 중국인 유학생이 일면식도 없는 일본 여대생을 선로로 밀어 숨지게 한 이른바 ‘묻지마 범죄’ 사건이 발생했다. 이에 일본 SNS에선 중국인에 대한 반감과 외국인 수용 정책을 비판하는 목소리가 나오고 있다.1일 일본 소식통에 따르면, 일본 경찰은 스크린도어가 설치되지 않은 도쿄도 주오구 JR 바쿠로초역에서 여성을 선로로 밀어 떨어뜨린 혐의로 중국 국적의 장위쉬안(20)을 체포했다. 도쿄도 다이토구에 거주하며 일본어학교에 다니는 장씨는 피해자인 모 대학교 1학년생 야나세 하루카(19)와 일면식도 없는 사이로 알</content:encoded>
     </item>
     <item>
-      <title>中유학생, 日여대생 전철역서 밀어 ‘참변’…격앙된 日 “중국인 금지”</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395879</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395879</guid>
-      <pubDate>2026-12-01T16:37:22.000Z</pubDate>
-      <content:encoded>일본 도쿄의 한 전철역에서 중국인 유학생이 일면식도 없는 일본 여대생을 선로로 밀어 숨지게 한 이른바 ‘묻지마 범죄’ 사건이 발생했다. 이에 일본 SNS에선 중국인에 대한 반감과 외국인 수용 정책을 비판하는 목소리가 나오고 있다.1일 일본 소식통에 따르면, 일본 경찰은 스크린도어가 설치되지 않은 도쿄도 주오구 JR 바쿠로초역에서 여성을 선로로 밀어 떨어뜨린 혐의로 중국 국적의 장위쉬안(20)을 체포했다. 도쿄도 다이토구에 거주하며 일본어학교에 다니는 장씨는 피해자인 모 대학교 1학년생 야나세 하루카(19)와 일면식도 없는 사이로 알</content:encoded>
-    </item>
-    <item>
-      <title>교육장관 직무대행, ‘세종 흉기난동’에 “비극 없도록 최선 다할 것”</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395863</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395863</guid>
-      <pubDate>2026-12-01T16:42:06.000Z</pubDate>
-      <content:encoded>세종시의 한 중학교에서 외부인이 교직원을 상대로 흉기난동을 벌여 2명의 사상자가 나온 가운데 교육부 총책임자와 관할 교육청 수장이 희생자에 대한 애도를 표했다.최은옥 교육부 장관 직무대행(차관)은 1일 SNS에 올린 글에서 이번 사건에 대해 “너무나 안타까운 심정”이라며 “고인의 명복을 빌며 유가족분들에게도 깊은 위로의 말씀을 드린다”고 밝혔다.이어 최 대행은 “교육부는 이번 사건을 면밀히 분석하고, 학교 출입 및 안전 관련 종합적인 검토를 통해 재발방지 대책을 수립하겠다”며 “이런 비극적인 사고가 다시 발생하지 않도록 최선의 노력</content:encoded>
-    </item>
-    <item>
-      <title>교육장관 직무대행, ‘세종 흉기난동’에 “비극 없도록 최선 다할 것”</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395863</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395863</guid>
-      <pubDate>2026-12-01T16:42:06.000Z</pubDate>
-      <content:encoded>세종시의 한 중학교에서 외부인이 교직원을 상대로 흉기난동을 벌여 2명의 사상자가 나온 가운데 교육부 총책임자와 관할 교육청 수장이 희생자에 대한 애도를 표했다.최은옥 교육부 장관 직무대행(차관)은 1일 SNS에 올린 글에서 이번 사건에 대해 “너무나 안타까운 심정”이라며 “고인의 명복을 빌며 유가족분들에게도 깊은 위로의 말씀을 드린다”고 밝혔다.이어 최 대행은 “교육부는 이번 사건을 면밀히 분석하고, 학교 출입 및 안전 관련 종합적인 검토를 통해 재발방지 대책을 수립하겠다”며 “이런 비극적인 사고가 다시 발생하지 않도록 최선의 노력</content:encoded>
-    </item>
-    <item>
       <title>정부는 ‘원가’, 정유사는 ‘시세’…2.5조원 간극에 갈등</title>
       <link>https://www.sisajournal.com/news/articleView.html?idxno=395889</link>
       <guid>https://www.sisajournal.com/news/articleView.html?idxno=395889</guid>
       <pubDate>2026-12-01T16:48:47.000Z</pubDate>
       <content:encoded>정부가 석유 최고가격제 시행에 따른 정유사들의 1차 손실보전액을 1조674억원으로 확정했다. 정유업계는 국제 시세를 기준으로 손실 규모를 3조6000억원으로 추산했으나 정부는 실제 투입 원가를 중심으로 보전액을 산정했다. 양측의 산정액 차이가 2조5000억원을 넘어서면서 정유사들의 이의신청과 행정소송 가능성도 거론된다.1일 산업통상부에 따르면, 정부는 석유 최고가격제 시행에 따른 정유사 5곳의 손실보전액을 총 1조674억원으로 확정했다. 정산 대상은 3월13일부터 6월30일까지 국내에서 판매한 휘발유·경유·등유다. 대상 기업은 SK</content:encoded>
-    </item>
-    <item>
-      <title>정부는 ‘원가’, 정유사는 ‘시세’…2.5조원 간극에 갈등</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395889</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395889</guid>
-      <pubDate>2026-12-01T16:48:47.000Z</pubDate>
-      <content:encoded>정부가 석유 최고가격제 시행에 따른 정유사들의 1차 손실보전액을 1조674억원으로 확정했다. 정유업계는 국제 시세를 기준으로 손실 규모를 3조6000억원으로 추산했으나 정부는 실제 투입 원가를 중심으로 보전액을 산정했다. 양측의 산정액 차이가 2조5000억원을 넘어서면서 정유사들의 이의신청과 행정소송 가능성도 거론된다.1일 산업통상부에 따르면, 정부는 석유 최고가격제 시행에 따른 정유사 5곳의 손실보전액을 총 1조674억원으로 확정했다. 정산 대상은 3월13일부터 6월30일까지 국내에서 판매한 휘발유·경유·등유다. 대상 기업은 SK</content:encoded>
-    </item>
-    <item>
-      <title>경찰 수사·중수청 법리 검토…내란 특수본, ‘검찰 없는 수사’ 통할까</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395876</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395876</guid>
-      <pubDate>2026-12-01T17:15:12.000Z</pubDate>
-      <content:encoded>12·3 비상계엄 2주년을 앞두고 경찰과 중대범죄수사청(중수청)이 합동 특별수사본부를 출범시켰다. 검찰청 폐지 등 형사사법체계 개편 이후 두 수사기관이 공동으로 수사본부를 꾸린 첫 사례다. 수사 권한과 조직 운영 방식이 서로 다른 두 기관이 하나의 수사본부에서 얼마나 유기적으로 협력할 수 있을지가 새로운 국가 수사체계의 안착 여부를 가늠할 시험대가 될 전망이다.중수청과 경찰청은 1일 오전 서울 중구에서 ‘내란 등 종합특검 인계사건 중수청·경찰청 합동 특별수사본부(특수본)’ 현판식을 열었다. 김정환 서울지방중수청 반부패수사국장과 강일</content:encoded>
-    </item>
-    <item>
-      <title>경찰 수사·중수청 법리 검토…내란 특수본, ‘검찰 없는 수사’ 통할까</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395876</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395876</guid>
-      <pubDate>2026-12-01T17:15:12.000Z</pubDate>
-      <content:encoded>12·3 비상계엄 2주년을 앞두고 경찰과 중대범죄수사청(중수청)이 합동 특별수사본부를 출범시켰다. 검찰청 폐지 등 형사사법체계 개편 이후 두 수사기관이 공동으로 수사본부를 꾸린 첫 사례다. 수사 권한과 조직 운영 방식이 서로 다른 두 기관이 하나의 수사본부에서 얼마나 유기적으로 협력할 수 있을지가 새로운 국가 수사체계의 안착 여부를 가늠할 시험대가 될 전망이다.중수청과 경찰청은 1일 오전 서울 중구에서 ‘내란 등 종합특검 인계사건 중수청·경찰청 합동 특별수사본부(특수본)’ 현판식을 열었다. 김정환 서울지방중수청 반부패수사국장과 강일</content:encoded>
-    </item>
-    <item>
-      <title>[전북 24시] 민주당 전북도당 “제2차 공공기관 이전 준비된 전북으로”</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395875</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395875</guid>
-      <pubDate>2026-12-01T17:19:10.000Z</pubDate>
-      <content:encoded>더불어민주당 전북특별자치도당 제2차 공공기관 전북 이전 유치 특별위원회(이하, 공공기관 전북이전 특위)는 1일 전북도의회 브리핑룸에서 기자회견을 갖고 정부의 제2차 공공기관 이전 계획을 앞두고 핵심 공공기관의 전북 이전을 강력히 촉구했다.이날 회견에는 염영선·정종복 공공기관 전북 이전 특위 공동위원장을 비롯한 위원들이 참석했다.이들은 “정부가 추진하는 5극 3특 중심의 국가발전 전략이 지역의 고른 성장 기반마련에 목적이 있는 만큼, 제2차 공공기관 이전은 수도권 중심의 성장 구조를 바꾸고 국가균형발전을 실현하는 중요한 전환점이 되어</content:encoded>
-    </item>
-    <item>
-      <title>[인천 24시]  “검단구에 교육사업비 제대로 편성되지 않아”</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395896</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395896</guid>
-      <pubDate>2026-12-01T17:20:00.000Z</pubDate>
-      <content:encoded>새해 3월1일 문을 여는 ‘검단교육지원청’에 내년도 교육사업 예산이 제대로 반영되지 않은 것으로 나타났다.1일 인천시의회에 따르면, 서해구를 담당하는 서부교육지원청은 ‘늘봄학교 지역연계 운영 사업’을 진행하기 위해 7960만원의 예산을 편성했다. 프로그램 운영비가 2840만원과 통학차량 운영비 4000만원, 안전관리 강화비 1120만원이다.또 ‘읽걷쓰AI 프로젝트 교육지원 사업’을 위해 초등학교 32곳에 3200만 원과 중학교 19곳에 1425만원 등 4625만원의 예산을 마련한다. 하지만, 서부교육지원청에서 분리되는 검단교육지원청</content:encoded>
-    </item>
-    <item>
-      <title>‘탄핵 압박’ 조희대 연수원 동기 82명 시국 성명…“독재적 발상”</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395877</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395877</guid>
-      <pubDate>2026-12-01T17:20:30.000Z</pubDate>
-      <content:encoded>조희대 대법원장에 대한 여권의 탄핵 추진이 진행중인 가운데 조 대법원장의 사법연수원 동기들이 시국성명서를 통해 이를 규탄하고 사법부 독립 수호를 촉구했다.박영화 변호사 등 사법연수원 13기 출신 법조인 82명은 1일 ‘사법부 독립 수호와 대법원장 탄핵 추진 철회를 촉구하는 시국성명서’라는 제목의 입장문에서 조 대법원장 탄핵 추진에 대해 “사법부를 정치 권력에 예속시키려는 위험한 발상”이라고 밝혔다.박 변호사 등은 조 대법원장 탄핵을 추진중인 정치권을 향해 “자신들이 기대한 결론과 다른 판결이 선고됐다는 이유로 대법원장을 공격하고 탄</content:encoded>
-    </item>
-    <item>
-      <title>‘탄핵 압박’ 조희대 연수원 동기 82명 시국 성명…“독재적 발상”</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395877</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395877</guid>
-      <pubDate>2026-12-01T17:20:30.000Z</pubDate>
-      <content:encoded>조희대 대법원장에 대한 여권의 탄핵 추진이 진행중인 가운데 조 대법원장의 사법연수원 동기들이 시국성명서를 통해 이를 규탄하고 사법부 독립 수호를 촉구했다.박영화 변호사 등 사법연수원 13기 출신 법조인 82명은 1일 ‘사법부 독립 수호와 대법원장 탄핵 추진 철회를 촉구하는 시국성명서’라는 제목의 입장문에서 조 대법원장 탄핵 추진에 대해 “사법부를 정치 권력에 예속시키려는 위험한 발상”이라고 밝혔다.박 변호사 등은 조 대법원장 탄핵을 추진중인 정치권을 향해 “자신들이 기대한 결론과 다른 판결이 선고됐다는 이유로 대법원장을 공격하고 탄</content:encoded>
     </item>
     <item>
       <title>결국 해 넘기는 수협은행장 인선…연말 임원인사도 ‘난제’</title>
@@ -1048,151 +453,746 @@
       <content:encoded>Sh수협은행의 차기 은행장 인선이 결국 해를 넘기게 됐다. 집행부행장 6명 전원을 비롯해 임원 10명의 임기가 이달 만료되는 가운데 이미 임기가 끝난 신학기 수협은행장이 연말 임원인사를 맡아야 할 것으로 보인다. 차기 은행장이 결정되지 않은 상황에서 핵심 경영진을 구성해야 하는 만큼 향후 조직 운영에도 부담이 될 수 있다는 우려가 나온다.1일 금융권에 따르면, 수협은행 은행장후보추천위원회(행추위)는 이날 오후 5차 회의를 열었으나 차기 은행장 최종 후보를 선정하지 못했다. 행추위는 후보 재공모 없이 내년 1월22일 다시 협의하기로</content:encoded>
     </item>
     <item>
-      <title>결국 해 넘기는 수협은행장 인선…연말 임원인사도 ‘난제’</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395895</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395895</guid>
-      <pubDate>2026-12-01T17:21:57.000Z</pubDate>
-      <content:encoded>Sh수협은행의 차기 은행장 인선이 결국 해를 넘기게 됐다. 집행부행장 6명 전원을 비롯해 임원 10명의 임기가 이달 만료되는 가운데 이미 임기가 끝난 신학기 수협은행장이 연말 임원인사를 맡아야 할 것으로 보인다. 차기 은행장이 결정되지 않은 상황에서 핵심 경영진을 구성해야 하는 만큼 향후 조직 운영에도 부담이 될 수 있다는 우려가 나온다.1일 금융권에 따르면, 수협은행 은행장후보추천위원회(행추위)는 이날 오후 5차 회의를 열었으나 차기 은행장 최종 후보를 선정하지 못했다. 행추위는 후보 재공모 없이 내년 1월22일 다시 협의하기로</content:encoded>
+      <title>HL로보틱스, 실내외 자율주행 주차로봇 ‘파키’ ‘스탠’으로 공간 효율 혁신</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=395911</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395911</guid>
+      <pubDate>2026-12-02T09:02:40.000Z</pubDate>
+      <content:encoded>HL로보틱스가 실내외 자율주행 주차로봇 상용화 기술을 앞세워 공항과 주거시설, 대형 물류센터 등 모빌리티 공간의 운영 효율을 높이고 있다.HL그룹의 로봇 솔루션 전문기업 HL로보틱스는 10월27일부터 김포국제공항 국제선 지하 1층 주차장에서 일반 이용객을 대상으로 자율주행 주차로봇 ‘파키(PARKIE)’의 발레파킹 시범 서비스를 운영하고 있다. 충북 콘텐츠기업지원센터 실증을 거쳐 도입된 파키는 초기 시범운영 결과 종합 만족도 5점 만점에 4.56점, 긍정 응답률 94%를 기록했다.파키는 두께 9.5cm의 초저상형 설계를 적용해 차량</content:encoded>
     </item>
     <item>
-      <title>지평, 행복얼라이언스와 결식우려아동 ‘행복상자’ 봉사활동 [로펌 인사이드]</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395897</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395897</guid>
-      <pubDate>2026-12-01T17:22:14.000Z</pubDate>
-      <content:encoded>법무법인(유) 지평이 사회공헌 네트워크 행복얼라이언스와 함께 결식우려아동을 지원하는 ‘행복상자 프로젝트’ 봉사활동을 진행했다.지평은 서울사무소에서 임직원 50여 명이 참여한 가운데 아동들에게 보낼 행복상자를 포장하고 손편지를 작성했다고 1일 밝혔다.행복상자 프로젝트는 행복얼라이언스 멤버사들이 후원한 영양간식, 위생용품, 생활용품 등을 선물상자에 담아 복지 사각지대 아동에게 전달하는 사업이다. 올해는 전국 결식우려아동 등 1만2000명을 지원할 예정이다. 지평은 행복얼라이언스 멤버사로 이번 활동에 참여했다.문수생 지평 공익위원장은 “</content:encoded>
+      <title>RSV 입원환자 2주 새 2배…영유아·고령자 감염 주의</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=395943</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395943</guid>
+      <pubDate>2026-12-02T09:05:59.000Z</pubDate>
+      <content:encoded>질병관리청은 호흡기세포융합바이러스(RSV) 감염증 입원환자가 빠르게 늘고 있다며 신생아와 영유아가 생활하는 산후조리원과 보육시설 등에 호흡기감염병 예방·관리를 강화해 달라고 당부했다.병원급 의료기관 223곳을 대상으로 표본감시를 실시한 결과, RSV 감염증 입원환자는 10월 이후 두 달 연속 늘었으며 최근 2주 사이에는 2배 이상으로 증가하는 등 가파른 증가세를 보이고 있다. 최근 4주간 입원환자 582명 가운데 0~6세 영유아가 506명(86.9%)으로 대부분을 차지했으며, 65세 이상 고령자는 46명(7.9%)이었다.RSV 감염</content:encoded>
     </item>
     <item>
-      <title>지평, 행복얼라이언스와 결식우려아동 ‘행복상자’ 봉사활동 [로펌 인사이드]</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395897</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395897</guid>
-      <pubDate>2026-12-01T17:22:14.000Z</pubDate>
-      <content:encoded>법무법인(유) 지평이 사회공헌 네트워크 행복얼라이언스와 함께 결식우려아동을 지원하는 ‘행복상자 프로젝트’ 봉사활동을 진행했다.지평은 서울사무소에서 임직원 50여 명이 참여한 가운데 아동들에게 보낼 행복상자를 포장하고 손편지를 작성했다고 1일 밝혔다.행복상자 프로젝트는 행복얼라이언스 멤버사들이 후원한 영양간식, 위생용품, 생활용품 등을 선물상자에 담아 복지 사각지대 아동에게 전달하는 사업이다. 올해는 전국 결식우려아동 등 1만2000명을 지원할 예정이다. 지평은 행복얼라이언스 멤버사로 이번 활동에 참여했다.문수생 지평 공익위원장은 “</content:encoded>
+      <title>[속보] 여야, 내년도 예산안 합의…오후 본회의 처리</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=395956</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395956</guid>
+      <pubDate>2026-12-02T09:29:11.000Z</pubDate>
+      <content:encoded></content:encoded>
     </item>
     <item>
-      <title>정청래, 민주당의 ‘친청’ 최민희 중징계에 “부당하고 과도” 작심 비판</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395903</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395903</guid>
-      <pubDate>2026-12-01T17:31:20.000Z</pubDate>
-      <content:encoded>정청래 전 더불어민주당 대표는 1일 최민희 최고위원이 민주당 윤리심판원으로부터 중징계를 받은 데 대해 “부당하고 과도하다”고 비판했다.정 전 대표는 이날 의원총회 이후 취재진과 만나 ‘최 최고위원에 대한 징계를 어떻게 보는지’ 묻자 “재심 절차를 밟는다고 하니 최 최고위원에게 좋은 결과가 있기를 바란다”며 이같이 말했다.정 전 대표는 이어 “모든 국민이 법 앞에 평등하듯 모든 당원은 징계 앞에 평등해야 한다”며 “당헌·당규에 맞게 당원이든 당대표든 예외 없이 적용돼야 한다”고 강조했다.그러면서 “그것이 또 당원들의 외침이기도 하다.</content:encoded>
+      <title>당정, 5차 철도망 구축에 103.6조…“비수도권에 60% 반영”</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=395964</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395964</guid>
+      <pubDate>2026-12-02T09:47:09.000Z</pubDate>
+      <content:encoded>더불어민주당과 정부가 103조6000억원 규모의 제5차 국가철도망 구축계획(2026~2035년)을 추진한다. 이전 계획 당시 신규 사업 규모(약 43조원)의 2.4배 수준이다. 비수도권에 전체 사업의 60%가량을 반영했으며 수도권광역급행철도(GTX) D·E·F 노선 등도 계획에 담겼다.정부는 2일 국회에서 열린 당정협의회에서 이같이 보고했다고 국회 국토교통위원회 여당 간사인 복기왕 민주당 의원이 브리핑에서 밝혔다.복 의원은 “4차 (국가철도망 구축계획) 같은 경우도 그렇고 이전에는 40조원 규모의 사업을 주로 채택했는데 이번에는 1</content:encoded>
     </item>
     <item>
-      <title>정청래, 민주당의 ‘친청’ 최민희 중징계에 “부당하고 과도” 작심 비판</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395903</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395903</guid>
-      <pubDate>2026-12-01T17:31:20.000Z</pubDate>
-      <content:encoded>정청래 전 더불어민주당 대표는 1일 최민희 최고위원이 민주당 윤리심판원으로부터 중징계를 받은 데 대해 “부당하고 과도하다”고 비판했다.정 전 대표는 이날 의원총회 이후 취재진과 만나 ‘최 최고위원에 대한 징계를 어떻게 보는지’ 묻자 “재심 절차를 밟는다고 하니 최 최고위원에게 좋은 결과가 있기를 바란다”며 이같이 말했다.정 전 대표는 이어 “모든 국민이 법 앞에 평등하듯 모든 당원은 징계 앞에 평등해야 한다”며 “당헌·당규에 맞게 당원이든 당대표든 예외 없이 적용돼야 한다”고 강조했다.그러면서 “그것이 또 당원들의 외침이기도 하다.</content:encoded>
+      <title>“北·中 장기 집권 능력 높여야”…김정은·시진핑 정상회담 ‘말말말’</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=395966</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395966</guid>
+      <pubDate>2026-12-02T09:51:22.000Z</pubDate>
+      <content:encoded>김정은 북한 국무위원장과 시진핑 중국 국가주석이 지난 1일 중국 베이징 인민대회당에서 진행된 북·중 정상회담을 통해 ‘양국 간 전략적 소통’ 활성화로 주권과 안보를 공동 수호하고 ‘상호 장기집권 능력’을 높이기 위한 협력도 강화하기로 합의했다. 양국 현지 매체들은 이날 회담이 “건설적이며 신뢰적인 분위기 속에서 진행됐다”고 일제히 보도했다.북한 관영 매체 조선중앙통신은 2일 보도를 통해 “조·중(북·중) 두 당, 두 나라 사이의 고위급 왕래를 통한 전략적 의사소통을 긴밀히 하여 정치적 및 동지적 신뢰 관계를 더욱 공고히 하고 양국의</content:encoded>
     </item>
     <item>
-      <title>교도소 과밀화, 사형제 존치 여부…‘가석방 없는 종신형’ 도입 전 넘어야 할 산들</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395902</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395902</guid>
-      <pubDate>2026-12-01T17:41:33.000Z</pubDate>
-      <content:encoded>이재명 대통령이 흉악범의 영구적 사회 격리를 위한 이른바 ‘가석방 없는 무기징역’(종신형) 도입을 위한 절차에 속도를 낼 것을 관계당국에 주문했다. 이미 과밀화된 시설의 수용 능력과 사형제 존치 여부 등이 종신형 도입 논의에 있어 핵심 쟁점이 될 것으로 보인다.이 대통령은 1일 청와대에서 주재한 제51회 국무회의에서 최근 발생한 일명 ‘세종 중학교 흉기난동’ 사건을 언급하며 “최근 관계성 범죄와 이상동기 범죄, 약자 겨냥 범죄 등 국민의 일상을 위협하는 강력 사건이 계속 이어지고 있다”며 “가석방 없는 무기형 도입도 신속하게 추진해</content:encoded>
+      <title>KAI, 국산 항공기 230여 대 수출 이어 KF-21 본격 양산…글로벌 방산 공급망 핵심 부상</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=395913</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395913</guid>
+      <pubDate>2026-12-02T10:00:00.000Z</pubDate>
+      <content:encoded>한국항공우주산업(KAI)이 국산 항공기 수출 실적 확대와 초음속 전투기 KF-21 양산 체제 돌입을 바탕으로 글로벌 방위산업 시장에서 입지를 넓히고 있다.1950년 한국전쟁 당시 우방국 원조 기체로 영공을 방어하던 대한민국은 세계 8번째 초음속 전투기 개발국으로 도약했다. 그 중심에 선 KAI는 기본훈련기 KT-1을 시작으로 초음속 경전투기 FA-50, 국산기동헬기 KUH, 소형무장헬기 LAH 등을 국산화하며 항공 제조 기술력을 축적했다.수출 성과도 이어지고 있다. KAI는 인도네시아·필리핀·태국·말레이시아 등 동남아시아를 비롯해</content:encoded>
     </item>
     <item>
-      <title>교도소 과밀화, 사형제 존치 여부…‘가석방 없는 종신형’ 도입 전 넘어야 할 산들</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395902</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395902</guid>
-      <pubDate>2026-12-01T17:41:33.000Z</pubDate>
-      <content:encoded>이재명 대통령이 흉악범의 영구적 사회 격리를 위한 이른바 ‘가석방 없는 무기징역’(종신형) 도입을 위한 절차에 속도를 낼 것을 관계당국에 주문했다. 이미 과밀화된 시설의 수용 능력과 사형제 존치 여부 등이 종신형 도입 논의에 있어 핵심 쟁점이 될 것으로 보인다.이 대통령은 1일 청와대에서 주재한 제51회 국무회의에서 최근 발생한 일명 ‘세종 중학교 흉기난동’ 사건을 언급하며 “최근 관계성 범죄와 이상동기 범죄, 약자 겨냥 범죄 등 국민의 일상을 위협하는 강력 사건이 계속 이어지고 있다”며 “가석방 없는 무기형 도입도 신속하게 추진해</content:encoded>
+      <title>여야, 825조원 규모 내년도 예산안 합의…정부안보다 4.1조원 증액</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=395974</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395974</guid>
+      <pubDate>2026-12-02T10:17:17.000Z</pubDate>
+      <content:encoded>여야가 예산안 처리 법정 시한인 2일 825조원 규모의 내년도 예산안 처리에 합의했다. 당초 정부가 제출한 예산안보다 4조1000억원 늘어난 규모다. 여야는 이날 오후 6시 국회 본회의를 열고 이를 처리할 계획이다. 한병도 더불어민주당 원내대표와 정점식 국민의힘 원내대표는 이날 오전 국회에서 회동을 갖고 이 같은 내용의 예산안 처리 합의문에 서명했다.여야는 당초 정부가 제출한 820조9000억원 규모의 예산안에서 6조2000억원을 감액하고 10조3000억원을 증액하기로 했다. 이에 따라 내년도 총지출은 올해 본예산(727조9000억</content:encoded>
     </item>
     <item>
-      <title>“너 나한테 죽을래?”…‘102억 불법 기부 혐의’ 전광훈, 취재진에 폭언</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395908</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395908</guid>
-      <pubDate>2026-12-01T17:42:20.000Z</pubDate>
-      <content:encoded>100억원대 교회 자금을 자유통일당에 불법 정치자금으로 건넨 혐의를 받는 전광훈 사랑제일교회 목사가 또다시 구속 갈림길에 섰다. 전 목사는 구속 전 피의자 심문(영장실질심사)에 출석하면서 관련 혐의를 부인하는 한편 취재진의 거듭된 질문에 “너 나한테 죽을래?”라고 말하는 등 격앙된 반응을 보였다.서울북부지법 박사랑 영장전담 부장판사는 1일 오전 10시30분부터 정치자금법 위반 등 혐의를 받는 전 목사와 자유통일당 관계자 고영일씨에 대한 영장실질심사를 진행했다.이날 오전 10시께 법원에 모습을 드러낸 전 목사는 정치자금법 위반 및 횡</content:encoded>
+      <title>[르포] ‘스시자로’ 받기까지 단 3분…‘친구 소개 할인 쿠폰’도 뿌렸다</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=395900</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395900</guid>
+      <pubDate>2026-12-02T10:46:48.000Z</pubDate>
+      <content:encoded>“예약 내역과 여권을 보여주세요.” “5mg, 1month(1개월) 맞으시죠?”11월29일 오후 일본의 지방 도시 다카마쓰 시내 상점가에 위치한 A 클리닉(Clinic·소규모 개인병원). 이곳을 방문한 기자가 마운자로를 수령하기까지 걸린 시간은 불과 3분 남짓이었다. 필요한 것은 여권과 신용카드, 그리고 온라인 사전 예약 내역이 전부였다. 쓰시마섬(대마도)에서처럼 길게 줄을 서서 기다릴 필요도 없었다.대면 진료는 형식적인 수준에 그쳤다. 기자는 A 클리닉 방문에 앞서 “최근 급격히 살이 찌고 있어 체중 관리가 필요합니다”라는 짧은</content:encoded>
     </item>
     <item>
-      <title>“너 나한테 죽을래?”…‘102억 불법 기부 혐의’ 전광훈, 취재진에 폭언</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395908</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395908</guid>
-      <pubDate>2026-12-01T17:42:20.000Z</pubDate>
-      <content:encoded>100억원대 교회 자금을 자유통일당에 불법 정치자금으로 건넨 혐의를 받는 전광훈 사랑제일교회 목사가 또다시 구속 갈림길에 섰다. 전 목사는 구속 전 피의자 심문(영장실질심사)에 출석하면서 관련 혐의를 부인하는 한편 취재진의 거듭된 질문에 “너 나한테 죽을래?”라고 말하는 등 격앙된 반응을 보였다.서울북부지법 박사랑 영장전담 부장판사는 1일 오전 10시30분부터 정치자금법 위반 등 혐의를 받는 전 목사와 자유통일당 관계자 고영일씨에 대한 영장실질심사를 진행했다.이날 오전 10시께 법원에 모습을 드러낸 전 목사는 정치자금법 위반 및 횡</content:encoded>
+      <title>빗썸, 전사적 AX 가속…조직 업무와 고객 서비스 전반에 AI 접목</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=395914</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395914</guid>
+      <pubDate>2026-12-02T11:00:00.000Z</pubDate>
+      <content:encoded>가상자산 거래소 빗썸이 리더십의 방향 정립과 임직원의 실무 활용, 이용자 맞춤형 서비스 개발을 아우르며 조직과 서비스 전반에 인공지능 전환(AX)을 본격화하고 있다.빗썸은 지난 8월 임원진에 이어 실장·팀장급 리더를 대상으로 첫 ‘AX 부트캠프’를 열고 전사적 공감대를 형성했다. 전문가 특강과 워크숍을 통해 AI가 가져올 업무 변화와 우선 혁신 영역을 점검하며 구체적 실천 로드맵을 도출했다. 실무 현장에는 AI 전담팀 주도로 데이터 취합과 보고서 작성을 돕는 ‘인사이트 에이전트’, 일상 언어를 데이터 분석 명령어로 변환하는 ‘분석</content:encoded>
     </item>
     <item>
-      <title>전·현직 검사 90명 겨눈 특검…“폭거” 전직 검사장들 ‘위헌’ 맞불</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395886</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395886</guid>
-      <pubDate>2026-12-01T18:01:37.000Z</pubDate>
-      <content:encoded>이재명 대통령의 형사사건을 들여다볼 ‘조작기소 특검(특별검사)’이 출범 준비 단계부터 암초를 만났다. 전직 검사장들은 이례적으로 무더기 수사 대상에 오른 전·현직 검사들을 지원하기 위해 법률지원단을 꾸리고 특검법의 위헌성을 다투는 법적 대응에 나서기로 했다. 직접수사권이 폐지된 검사가 특검팀에 파견돼 수사할 수 있느냐는 문제도 쟁점화됐다. 이 대통령이 본인 사건을 수사할 특검과 특검보를 임명하는 데 따른 이해충돌 논란까지 재점화하면서 특검법을 둘러싼 위헌 논쟁은 식지 않을 것으로 보인다. 대통령이 임명한 ‘대통령 사건’ 특검더불어민</content:encoded>
+      <title>누적 수익률 610만% 남긴 ‘오마하의 현인’ 워런 버핏 별세</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=395959</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395959</guid>
+      <pubDate>2026-12-02T11:11:08.000Z</pubDate>
+      <content:encoded>세계적인 투자자이자 ‘오마하의 현인’으로 불린 워런 버핏 버크셔해서웨이 명예회장이 별세했다. 향년 96세.버크셔해서웨이는 1일(현지시간) 버핏 명예회장이 세상을 떠났다고 발표했다. 버핏은 60여 년간 버크셔를 이끌며 쇠락하던 섬유회사를 보험·철도·에너지 사업 등을 아우르는 시가총액 1조 달러 규모의 기업으로 키워냈다.1930년 미국 네브래스카주 오마하에서 태어난 버핏은 11세에 처음 주식을 사들이며 투자에 발을 들였다. 10대 시절에는 신문 배달과 핀볼 기계 사업으로 종잣돈을 모았다. 이후 컬럼비아대 경영대학원에서 ‘가치투자의 아버</content:encoded>
     </item>
     <item>
-      <title>전·현직 검사 90명 겨눈 특검…“폭거” 전직 검사장들 ‘위헌’ 맞불</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395886</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395886</guid>
-      <pubDate>2026-12-01T18:01:37.000Z</pubDate>
-      <content:encoded>이재명 대통령의 형사사건을 들여다볼 ‘조작기소 특검(특별검사)’이 출범 준비 단계부터 암초를 만났다. 전직 검사장들은 이례적으로 무더기 수사 대상에 오른 전·현직 검사들을 지원하기 위해 법률지원단을 꾸리고 특검법의 위헌성을 다투는 법적 대응에 나서기로 했다. 직접수사권이 폐지된 검사가 특검팀에 파견돼 수사할 수 있느냐는 문제도 쟁점화됐다. 이 대통령이 본인 사건을 수사할 특검과 특검보를 임명하는 데 따른 이해충돌 논란까지 재점화하면서 특검법을 둘러싼 위헌 논쟁은 식지 않을 것으로 보인다. 대통령이 임명한 ‘대통령 사건’ 특검더불어민</content:encoded>
+      <title>‘국민의힘 입당 강요’ 신천지 이만희 보석 허가…전자장치 부착 조건</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=395980</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395980</guid>
+      <pubDate>2026-12-02T11:14:29.000Z</pubDate>
+      <content:encoded>신도들에게 국민의힘 당원 가입을 강요한 혐의로 구속기소된 이만희(95) 신천지예수교증거장막성전(신천지) 총회장이 보석을 허가받았다. 이 총회장은 전자장치 부착 등의 조건을 이행하며 불구속 상태로 재판을 받게 됐다.2일 법조계에 따르면, 서울중앙지법 형사합의27부(우인성 부장판사)는 전날 정당법 위반 등 혐의로 재판에 넘겨진 이 총회장의 보석 청구를 인용했다.재판부는 보석 조건으로 보증금 500만원 납부와 전자장치 부착, 주거 제한, 사건 관계자 접촉 금지 등을 명했다. 이 총회장은 재판에 성실히 출석하고 법원의 허가 없이 출국하거나</content:encoded>
     </item>
     <item>
-      <title>유시민, 최민희 징계에 “권력자의 이상주의자 숙청…민주당 망해가는 증상”</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395917</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395917</guid>
-      <pubDate>2026-12-01T18:44:33.000Z</pubDate>
-      <content:encoded>진보진영의 핵심 스피커로 꼽히는 유시민 작가가 최민희 더불어민주당 수석최고위원에 대한 당원 자격정지 2년 징계를 두고 조지 오웰의 소설 《동물농장》 속 권력자의 정적 숙청에 빗대며 “권력자의 이상주의자 숙청이고, 민주당 윤리심판원은 그 (숙청을 이행하는) 개”라며 “민주당이 망해가는 증상 중 하나”라고 말했다. 그러면서 김민석 지도부와 이재명 대통령을 강도 높게 비판했다.유 작가는 1일 유튜브 방송 《새날》에 출연해 이 같이 말했다. 그는 최근 본인의 유튜브 발언을 두고 여권 내 비판 공세를 받는 것에 대해 “(저는) 이재명 대통령</content:encoded>
+      <title>침묵 지킨 조희대, 들끓는 법조계…변협 원로부터 민변까지 “탄핵 중단”</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=395978</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395978</guid>
+      <pubDate>2026-12-02T11:23:06.000Z</pubDate>
+      <content:encoded>더불어민주당이 이르면 3일 조희대 대법원장에 대한 탄핵소추안을 발의할 것으로 전망되는 가운데 해외 출장을 마치고 업무에 복귀한 조 대법원장은 탄핵 추진에 대해 구체적인 입장을 밝히지 않았다. 반면 법조계와 시민사회계에서는 법관 대표들에 이어 변호사단체 전직 회장단, 조 대법원장의 사법연수원 동기, 민주사회를 위한 변호사모임(민변)까지 잇따라 탄핵 반대 성명을 내며 반발이 확산하는 모양새다. 조 대법원장의 거취를 바라보는 시각에는 차이가 있지만, 판결을 문제 삼아 법관을 탄핵하는 것은 사법권 독립을 위협한다는 데 한목소리를 냈다.조</content:encoded>
     </item>
     <item>
-      <title>유시민, 최민희 징계에 “권력자의 이상주의자 숙청…민주당 망해가는 증상”</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395917</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395917</guid>
-      <pubDate>2026-12-01T18:44:33.000Z</pubDate>
-      <content:encoded>진보진영의 핵심 스피커로 꼽히는 유시민 작가가 최민희 더불어민주당 수석최고위원에 대한 당원 자격정지 2년 징계를 두고 조지 오웰의 소설 《동물농장》 속 권력자의 정적 숙청에 빗대며 “권력자의 이상주의자 숙청이고, 민주당 윤리심판원은 그 (숙청을 이행하는) 개”라며 “민주당이 망해가는 증상 중 하나”라고 말했다. 그러면서 김민석 지도부와 이재명 대통령을 강도 높게 비판했다.유 작가는 1일 유튜브 방송 《새날》에 출연해 이 같이 말했다. 그는 최근 본인의 유튜브 발언을 두고 여권 내 비판 공세를 받는 것에 대해 “(저는) 이재명 대통령</content:encoded>
+      <title>공공에 집 팔면 양도세 최대 2억원 감면…정부, ‘공공매입임대’ 본격 가동</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=395967</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395967</guid>
+      <pubDate>2026-12-02T11:27:50.000Z</pubDate>
+      <content:encoded>정부가 전월세 공급 부족에 대응하기 위해 이미 지어진 주택을 사들여 무주택자에게 시세보다 저렴하게 임대하는 방안을 추진한다. 신규 주택 건설에 드는 시간을 줄이고 임대 물량을 신속히 확보하겠다는 구상이다. 공공에 주택을 매각하는 등록임대사업자에게는 양도소득세를 최대 2억원까지 감면해 줄 방침이다.정부는 2일 비상경제장관회의를 거쳐 이 같은 내용의 ‘공공매입임대 추진 방안’을 발표했다. 다주택자 규제 강화 등으로 전월세로 공급되던 주택이 매매시장에 나오면서 임대차 시장의 수급이 불안정해지자 기존 주택을 활용해 임대주택 공급을 확대하기</content:encoded>
     </item>
     <item>
-      <title>‘세종 중학교 흉기난동’ 30대, 스토킹 혐의로 정식 재판 받는다</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395915</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395915</guid>
-      <pubDate>2026-12-01T18:54:31.000Z</pubDate>
-      <content:encoded>스토킹 혐의로 약식기소된 상태서 이른바 ‘세종 중학교 흉기난동’을 벌인 전직 공무원이 정식 재판을 받게 됐다.1일 법조계에 따르면, 대전지법은 세종 중학교 흉기난동 사건 피의자인 30대 남성 A씨의 스토킹 범죄의 처벌 등에 관한 법률 위반 혐의 약식 사건을 공판 절차에 회부했다. 다만 A씨가 정식 공판 절차에 회부된 정확한 이유는 파악되지 않았다.전직 세종시교육청 소속 행정공무원인 A씨는 동료 직원에게 편지를 전달하는 등 당사자가 원치 않는 연락을 한 혐의로 올해 9월 약식기소 됐다. 약식기소는 검사가 정식 재판 없이 서면 심리만으</content:encoded>
+      <title>김민석, 조희대 겨냥 “부당한 내란 재판 지연·재판부 교체는 내란 지지”</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=395999</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395999</guid>
+      <pubDate>2026-12-02T11:31:13.000Z</pubDate>
+      <content:encoded>김민석 더불어민주당 대표는 2일 최상목 전 부총리의 재판 지연 문제를 거론하며 조희대 대법원장을 겨냥해 “내란 재판을 부당하게 미루는 것도, 또 재판부를 부당하게 교체하는 것도 다 사실상 내란을 지지하는 행동이 될 것”이라고 말했다.김 대표는 이날 국회에서 열린 최고위원회의에서 “헌법재판관 미임명 죄를 저지른 최상목 전 부총리에 대한 재판은 계속 미뤄지고 있다”며 이같이 밝혔다.그는 “재판 지연을 위해서 지난 2월 재판부 기피 신청을 낸 데 대해서 서울지법과 고법이 모두 기각했음에도 불구하고 대법의 결정이 6개월 이상 지연되고 있다</content:encoded>
     </item>
     <item>
-      <title>‘세종 중학교 흉기난동’ 30대, 스토킹 혐의로 정식 재판 받는다</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395915</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395915</guid>
-      <pubDate>2026-12-01T18:54:31.000Z</pubDate>
-      <content:encoded>스토킹 혐의로 약식기소된 상태서 이른바 ‘세종 중학교 흉기난동’을 벌인 전직 공무원이 정식 재판을 받게 됐다.1일 법조계에 따르면, 대전지법은 세종 중학교 흉기난동 사건 피의자인 30대 남성 A씨의 스토킹 범죄의 처벌 등에 관한 법률 위반 혐의 약식 사건을 공판 절차에 회부했다. 다만 A씨가 정식 공판 절차에 회부된 정확한 이유는 파악되지 않았다.전직 세종시교육청 소속 행정공무원인 A씨는 동료 직원에게 편지를 전달하는 등 당사자가 원치 않는 연락을 한 혐의로 올해 9월 약식기소 됐다. 약식기소는 검사가 정식 재판 없이 서면 심리만으</content:encoded>
+      <title>유시민 ‘권력 중독’ 비판 이튿날…李 “권력 잃었을 때 극단적 광인 행태”</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=395982</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395982</guid>
+      <pubDate>2026-12-02T11:32:21.000Z</pubDate>
+      <content:encoded>이재명 대통령은 2일 “권력을 얻거나 잃으면서 자신까지 잃고, 심지어 사회에 해악을 끼치는 사람들을 보면 참으로 안타깝다”고 밝혔다. 유시민 작가가 이 대통령의 권력 중독이 심각하다고 비판한 지 하루 만이다.이 대통령은 이날 엑스(X·구 트위터)에 미국 정치인 로버트 잉거솔의 말인 ‘인간의 본성을 시험하려면 권력을 주어보라’를 인용하며 이같이 밝혔다.이 대통령은 “권력을 얻거나 잃었을 때 도저히 이해할 수 없는 극단적 광인 행태를 보이는 사람들이 있다”며 “그로서는 감당하기 어려운 무거운 왕관이었거나, 극도로 취약한 자존감을 지켜주</content:encoded>
     </item>
     <item>
-      <title>“李, 1년 반 후 아무것도 못 할 것”…유시민의 ‘예언’에 또 흔들리는 與</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395923</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395923</guid>
-      <pubDate>2026-12-01T20:15:19.000Z</pubDate>
-      <content:encoded>“이재명 대통령을 만들었던 지지연합은 이미 다 쪼개졌다. 1년 반(총선) 후 아무것도 할 수 없는 대통령이 될 것이다.”‘유시민의 입’이 다시 여권을 흔들었다. 유 작가는 최민희 수석최고위원의 당원권 정지 2년 징계를 조지 오웰의 소설 《동물농장》에 빗대 ‘이상주의자 숙청’으로 규정하고 당 윤리심판원을 권력자의 정적을 제거하는 ‘개’에 비유했다. 사실상 정청래·최민희 노선에 정당성을 부여하면서 그의 입이 여권 내전을 한층 격화시킬 기폭제가 될 것으로 예상된다. 이미 여권 안팎에서는 “선을 한참 넘었다” “정작 본인이 민주 진영을 분</content:encoded>
+      <title>진술 거부하는 ‘세종 중학교 흉기살해’ 30대…“미안하다”는 말만</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=395993</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395993</guid>
+      <pubDate>2026-12-02T11:39:58.000Z</pubDate>
+      <content:encoded>세종의 한 중학교에서 교직원들을 상대로 흉기난동을 벌여 총 2명의 사상자를 낸 뒤 자해한 30대 남성이 기본적인 의사소통이 가능함에도 “미안하다”는 말 외엔 진술 거부를 이어가고 있다.2일 뉴스1에 따르면, 이 사건 피의자인 30대 남성 A씨는 “미안하다”는 말 외엔 경찰 수사팀의 질문에 답변을 거부하고 있다.A씨는 지난 달 30일 오전 세종시 소담동의 모 중학교에 침입해 행정실 여성 직원 B씨(43)와 여성 보건교사 C씨(56)를 상대로 흉기를 휘둘러 각각 살해하고 중상을 입힌 혐의를 받는다. 그는 범행 직후 자해로 병원에 입원했</content:encoded>
     </item>
     <item>
-      <title>“李, 1년 반 후 아무것도 못 할 것”…유시민의 ‘예언’에 또 흔들리는 與</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395923</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395923</guid>
-      <pubDate>2026-12-01T20:15:19.000Z</pubDate>
-      <content:encoded>“이재명 대통령을 만들었던 지지연합은 이미 다 쪼개졌다. 1년 반(총선) 후 아무것도 할 수 없는 대통령이 될 것이다.”‘유시민의 입’이 다시 여권을 흔들었다. 유 작가는 최민희 수석최고위원의 당원권 정지 2년 징계를 조지 오웰의 소설 《동물농장》에 빗대 ‘이상주의자 숙청’으로 규정하고 당 윤리심판원을 권력자의 정적을 제거하는 ‘개’에 비유했다. 사실상 정청래·최민희 노선에 정당성을 부여하면서 그의 입이 여권 내전을 한층 격화시킬 기폭제가 될 것으로 예상된다. 이미 여권 안팎에서는 “선을 한참 넘었다” “정작 본인이 민주 진영을 분</content:encoded>
+      <title>변협·여변 前 회장들 “판결 불만으로 대법원장 탄핵…국회가 상급심 되겠다는 것”</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=396002</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=396002</guid>
+      <pubDate>2026-12-02T11:45:30.000Z</pubDate>
+      <content:encoded>대한변호사협회(변협)와 한국여성변호사회(여변) 전직 회장들은 2일 더불어민주당의 조희대 대법원장 탄핵 추진을 즉각 중단하라고 요구했다. 이들은 “재판이 마음에 들지 않는다고 그 법관을 탄핵한다면, 국회가 대법원 위의 상급심이 되겠다는 것”이라고 비판했다.변협·여변 전 회장 15명은 이날 오전 공동 성명을 내고 “현재 거론되는 탄핵 사유는 (헌법재판소의 파면) 기준에 훨씬 미치지 못한다”며 “구체적인 위헌·위법 사실 없이 재판의 결과를 바꾸거나 사법부의 독립된 권능을 사실상 무력화할 목적으로 탄핵소추권을 행사한다면, 그것은 국회의 권</content:encoded>
     </item>
     <item>
-      <title>“총체적 한심”…70명 모여 20명 남은 국힘 ‘맹탕 의총’</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395928</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395928</guid>
-      <pubDate>2026-12-01T21:54:36.000Z</pubDate>
-      <content:encoded>“속 터지네, 속 터져. 다 한심해. 총체적 한심이다.”1일 오후 국회 의원총회장을 나온 국민의힘의 전직 대표 김기현 의원이 기자들에게 한 말이다. 누구를 두고 한 말인지는 밝히지 않았지만, 조작징계 의혹을 두고 맞서고 있는 장동혁 대표와 한동훈 전 대표를 향한 말로 들렸다. 한 전 대표는 제명 효력을 법원에서 다투겠다고 했고, 장 대표는 그 제명 경위를 따지기 위해 열린 의총에 참석하지 않았다. 한 사람은 법정으로 갈 채비를 하고, 다른 한 사람은 의원들 앞에 서지 않았다. 당대표를 지낸 또 한 사람의 말에는 두 사람이 어쩌다 여</content:encoded>
+      <title>박현주 회장 장남 박준범, 1년 만에 ‘팀장’ 승진…핵심 PI 성장투자팀 지휘</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=395981</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395981</guid>
+      <pubDate>2026-12-02T11:47:05.000Z</pubDate>
+      <content:encoded>박현주 미래에셋그룹 회장의 장남 박준범(33)씨가 미래에셋증권에 합류한 지 약 1년 만에 팀장으로 승진했다. 회사의 핵심 수익원으로 떠오른 자기자본투자(PI) 부문에서 중책을 맡게 됐다.2일 금융투자업계에 따르면, 미래에셋증권은 최근 조직 개편을 통해 박씨를 PI 부문 성장투자팀장으로 선임했다. 박씨는 미래에셋벤처투자에서 미래에셋증권으로 자리를 옮긴 뒤 주식투자팀 수석매니저로 근무해왔다.1993년생인 박씨는 미국 세인트루이스 워싱턴대에서 경제학을 전공했다. 2020년 넷마블에 입사하며 직장 생활을 시작했으며, 2022년 미래에셋벤처</content:encoded>
     </item>
     <item>
-      <title>“총체적 한심”…70명 모여 20명 남은 국힘 ‘맹탕 의총’</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395928</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395928</guid>
-      <pubDate>2026-12-01T21:54:36.000Z</pubDate>
-      <content:encoded>“속 터지네, 속 터져. 다 한심해. 총체적 한심이다.”1일 오후 국회 의원총회장을 나온 국민의힘의 전직 대표 김기현 의원이 기자들에게 한 말이다. 누구를 두고 한 말인지는 밝히지 않았지만, 조작징계 의혹을 두고 맞서고 있는 장동혁 대표와 한동훈 전 대표를 향한 말로 들렸다. 한 전 대표는 제명 효력을 법원에서 다투겠다고 했고, 장 대표는 그 제명 경위를 따지기 위해 열린 의총에 참석하지 않았다. 한 사람은 법정으로 갈 채비를 하고, 다른 한 사람은 의원들 앞에 서지 않았다. 당대표를 지낸 또 한 사람의 말에는 두 사람이 어쩌다 여</content:encoded>
+      <title>‘중징계’ 최민희 “신천지 의혹 책임 안 묻겠다”</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=396017</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=396017</guid>
+      <pubDate>2026-12-02T12:35:41.000Z</pubDate>
+      <content:encoded>더불어민주당 친청(친정청래)계 최고위원들이 2일 김민석 대표가 제기한 이른바 ‘반명(반이재명)·분열주의·신천지(반·분·신)’ 3자 비밀연합 의혹을 놓고 공세를 이어갔다. 다만 당 윤리심판원으로부터 중징계를 받은 최민희 최고위원은 김 대표에 대한 책임 추궁보다 재발 방지 대책 마련에 무게를 뒀다.최 최고위원은 이날 최고위원회의에서 “저는 신천지 의혹에 대하여 책임 묻지 않겠다. 애초 그럴 의도도 저는 없었다”며 “애초 이 사안에 대해서 저 개인적으로는 책임에 대해서는 크게 관심이 없었다”고 말했다.이어 재발 방지 대책의 핵심으로 “반</content:encoded>
     </item>
     <item>
-      <title>진중권 “김민석, 당장 소나기 피하려다 與지지율 20%대 갈 것”</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395936</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395936</guid>
-      <pubDate>2026-12-01T22:04:30.000Z</pubDate>
-      <content:encoded>진중권 동양대 교수가 김민석 더불어민주당 대표의 조희대 대법원장 탄핵 추진 배경에 당내 권력투쟁이 자리하고 있다고 주장했다. 친명(親이재명)계와 친청(親정청래)계의 갈등 속에서 리더십 위기에 처한 김 대표가 강성 지지층의 일부를 자기편으로 끌어들이기 위해 탄핵 카드를 꺼냈다는 분석이다. 진 교수는 전국법관대표회의의 반대에도 탄핵을 강행할 경우 민주당 지지율이 20%대로 추락할 수 있다고 내다봤다.진 교수는 1일 시사저널TV 《시사끝짱》에 출연해 “얼마 전까지만 해도 김 대표는 (조 대법원장) 탄핵이라는 말을 감히 입에 못 냈다”며</content:encoded>
+      <title>국내 금융사 ‘탈중국’ 뚜렷…10년 새 해외법인 50% 늘 때 중국만 줄었다</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=395998</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395998</guid>
+      <pubDate>2026-12-02T12:57:57.000Z</pubDate>
+      <content:encoded>국내 금융사의 해외 사업 지형이 달라지고 있다. 최근 10년간 해외법인 수가 50% 넘게 늘어난 가운데 중국에서만 법인 수가 감소한 것으로 나타났다. 한때 미국과 함께 국내 금융사의 최대 해외 진출 무대였던 중국은 인도네시아와 베트남에도 밀려 4위로 내려앉았다.2일 기업데이터연구소 CEO스코어에 따르면, 국내 자산 규모 상위 50개 금융사의 올해 9월 말 기준 해외법인은 총 187곳으로 집계됐다. 2016년 9월 말(124곳)보다 63곳(50.8%) 증가한 수치다. 지역별로 보면 중국의 비중 축소가 두드러졌다. 2016년 중국은 해</content:encoded>
     </item>
     <item>
-      <title>진중권 “김민석, 당장 소나기 피하려다 與지지율 20%대 갈 것”</title>
-      <link>https://www.sisajournal.com/news/articleView.html?idxno=395936</link>
-      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395936</guid>
-      <pubDate>2026-12-01T22:04:30.000Z</pubDate>
-      <content:encoded>진중권 동양대 교수가 김민석 더불어민주당 대표의 조희대 대법원장 탄핵 추진 배경에 당내 권력투쟁이 자리하고 있다고 주장했다. 친명(親이재명)계와 친청(親정청래)계의 갈등 속에서 리더십 위기에 처한 김 대표가 강성 지지층의 일부를 자기편으로 끌어들이기 위해 탄핵 카드를 꺼냈다는 분석이다. 진 교수는 전국법관대표회의의 반대에도 탄핵을 강행할 경우 민주당 지지율이 20%대로 추락할 수 있다고 내다봤다.진 교수는 1일 시사저널TV 《시사끝짱》에 출연해 “얼마 전까지만 해도 김 대표는 (조 대법원장) 탄핵이라는 말을 감히 입에 못 냈다”며</content:encoded>
+      <title>올겨울 갑작스러운 한파 주의…고령층 저체온증 위험</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=395945</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395945</guid>
+      <pubDate>2026-12-02T13:39:55.000Z</pubDate>
+      <content:encoded>질병관리청은 겨울철 한파로 인한 건강 피해를 예방하기 위해 12월1일부터 내년 2월28일까지 ‘한랭질환 응급실 감시체계’를 운영한다. 아울러 기온이 급격히 떨어지는 날에는 저체온증과 동상 등 한랭질환에 각별히 주의하고, 외출 전 체감온도를 확인해 달라고 당부했다.이번 감시체계에는 전국 500여 개 의료기관의 응급실이 참여한다. 참여 의료기관은 응급실에서 확인된 한랭질환자와 한랭질환으로 인한 것으로 추정되는 사망자를 관할 보건소와 시·도를 거쳐 질병관리청에 신고한다. 질병관리청은 이를 토대로 한랭질환 발생 현황을 매일 누리집에 공개한</content:encoded>
+    </item>
+    <item>
+      <title>한양대 부정행위 20대, ‘세무냥이 수법’ 모방했나…타 대학 2건도 자백</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=396018</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=396018</guid>
+      <pubDate>2026-12-02T13:40:29.000Z</pubDate>
+      <content:encoded>한양대 논술 시험에서 부정행위를 시도했다가 적발된 20대 남성이 세무사 시험 수석 합격자의 부정행위 수법을 참고한 정황이 드러났다. 해당 남성은 성균관대 및 가천대 약대 논술시험에서도 부정행위를 했다고 자백한 것으로 전해진다.2일 연합뉴스에 따르면, 위계에 의한 업무방해 혐의를 받는 20대 남성 피의자 A씨는 전날 서울동부지방공소청의 구속영장 청구 전 피의자 면담 과정에서 “성균관대·가천대 약대 논술시험에서도 부정행위를 했다”는 취지로 자백했다. 자백이 사실이라면, 지난 달 29일 한양대 논술 시험 과정에서 부정행위자로 적발되기 전</content:encoded>
+    </item>
+    <item>
+      <title>‘술 접대 의혹’ 지귀연 측 “공수처에 기소권 없어…공소 기각해야”</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=396021</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=396021</guid>
+      <pubDate>2026-12-02T13:43:47.000Z</pubDate>
+      <content:encoded>‘술 접대 의혹’으로 법정에 선 지귀연 서울북부지법 부장판사 측은 고위공직자범죄수사처에 기소권이 없다는 이유를 들어 공소 기각을 요청했다.2일 법조계에 따르면, 지 부장판사 측 변호인은 이날 서울중앙지법 형사10단독(이재욱 부장판사) 심리로 진행된 청탁금지법 위반 혐의 사건 첫 공판준비기일에서 이같은 입장을 밝혔다.공판준비기일이란 본격적인 공판에 앞서 양측의 입장 등을 정리하는 절차다. 이때 피고인의 출석 의무는 없어 지 부장판사는 이날 공판준비기일에 출석하지 않았다.지 부장판사 측은 “한 달전에 공수처에 기소권이 있는지 의문을 제</content:encoded>
+    </item>
+    <item>
+      <title>[단독] 신세계 정용진이 주도한 ‘록브리지’ 김해영 이사장 돌연 사임, 까닭은?</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=395904</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395904</guid>
+      <pubDate>2026-12-02T14:02:35.000Z</pubDate>
+      <content:encoded>정용진 신세계그룹 회장이 주도해 출범한 비영리 민간 싱크탱크 ‘재단법인 록브리지네트워크 코리아(록브리지 코리아)’의 초대 수장을 맡았던 김해영 전 더불어민주당 의원이 취임 1년도 채 되지 않아 이사장직에서 물러난 것으로 확인됐다. 미국 트럼프 행정부 핵심 네트워크와 연계된 재단에서 ‘초당적 외연 확장’의 상징으로 꼽혔던 김 전 이사장이 돌연 사임하면서 그 배경에 정·재계의 시선이 쏠리고 있다.시사저널 취재를 종합하면 김 전 이사장은 지난해 10월 록브리지 코리아가 정식 설립된 지 약 11개월 만인 지난 9월 말 자리에서 물러났다.</content:encoded>
+    </item>
+    <item>
+      <title>[단독] 신세계 정용진이 주도한 ‘록브리지’ 김해영 이사장 돌연 사임, 까닭은?</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=395904</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395904</guid>
+      <pubDate>2026-12-02T14:02:35.000Z</pubDate>
+      <content:encoded>정용진 신세계그룹 회장이 주도해 출범한 비영리 민간 싱크탱크 ‘재단법인 록브리지네트워크 코리아(록브리지 코리아)’의 초대 수장을 맡았던 김해영 전 더불어민주당 의원이 취임 1년도 채 되지 않아 이사장직에서 물러난 것으로 확인됐다. 미국 트럼프 행정부 핵심 네트워크와 연계된 재단에서 ‘초당적 외연 확장’의 상징으로 꼽혔던 김 전 이사장이 돌연 사임하면서 그 배경에 정·재계의 시선이 쏠리고 있다.시사저널 취재를 종합하면 김 전 이사장은 지난해 10월 록브리지 코리아가 정식 설립된 지 약 11개월 만인 지난 9월 말 자리에서 물러났다.</content:encoded>
+    </item>
+    <item>
+      <title>[천안 24시] 천안시, 10개 권역 시민 간담회 건의사항 78.3% 반영</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=395969</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395969</guid>
+      <pubDate>2026-12-02T14:13:08.000Z</pubDate>
+      <content:encoded>천안시는 ‘천안의 미래, 시민에게 듣다’를 통해 접수한 시민 건의사항 341건 중 78.3%(267건)를 시정에 반영해 추진하고 있다고 1일 밝혔다.장기수 천안시장은 지난 7월20일~9월16일 31개 읍면동을 개별 방문하던 기존 방식에서 벗어나 생활권이 비슷한 읍면동을 10개 권역으로 묶어 권역별 주요 현안에 대한 시민 의견을 청취했다.접수된 341건 중 완료 25건, 추진 중 71건, 장기 추진 171건, 미반영 74건으로 집계됐다.시는 봉서산 황토길 조성, 천안사랑카드 한도 상향 등 시민 생활과 밀접하고 신속한 조치가 가능한 건</content:encoded>
+    </item>
+    <item>
+      <title>[안양 24시] ‘2026년 안양시정 10대 뉴스’ 시민이 뽑는다…13일까지 온라인 투표</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=396010</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=396010</guid>
+      <pubDate>2026-12-02T14:14:13.000Z</pubDate>
+      <content:encoded>경기 안양시가 시민들과 함께 올 한 해 시정 성과를 돌아보고, 가장 주목받은 정책과 사업을 선정하는 자리를 마련한다.2일 안양시에 따르면 시는 이날부터 13일까지 12일간 ‘2026년 안양시정 10대 뉴스’ 선정을 위한 온라인 시민 투표를 진행한다.이번 투표는 올해 안양시가 추진한 주요 정책과 사업 가운데 시민들이 가장 의미 있다고 생각하는 성과를 직접 선정하기 위해 마련됐다. 시는 시민 참여를 통해 시정 성과를 공유하고, 투표 결과를 향후 시정 운영 방향에도 반영할 계획이다.투표 후보는 모두 18개로, 민선 9기 출범과 함께 제시</content:encoded>
+    </item>
+    <item>
+      <title>전국 최대 서울중앙지법도 움직였다…與 ‘조희대 탄핵’에 부장판사회의 소집</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=396031</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=396031</guid>
+      <pubDate>2026-12-02T14:19:03.000Z</pubDate>
+      <content:encoded>여권에서 조희대 대법원장 탄핵을 추진 중인 가운데 전국 최대 규모 지방법원인 서울중앙지법이 부장판사회의를 열어 사법부 독립 등을 논의한다.2일 법조계에 따르면, 서울중앙지법은 이날 오전 부장판사회의 소집 동의 요건이 충족됨에 따라 회의 소집을 결정했다. 다만 구체적인 회의 일정은 아직 공개되지 않았다.회의에는 조 대법원장 탄핵과 관련한 단일 안건이 상정됐다. 해당 안건엔 “언제든지 다수파와 소수파의 상황이 역전될 수 있는 민주주의 정치 체계에서 사법의 독립을 보장하는 것만이 소수파의 권리를 보장할 수 있는 방법이자 민주주의를 장기적</content:encoded>
+    </item>
+    <item>
+      <title>전국 최대 서울중앙지법도 움직였다…與 ‘조희대 탄핵’에 부장판사회의 소집</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=396031</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=396031</guid>
+      <pubDate>2026-12-02T14:19:03.000Z</pubDate>
+      <content:encoded>여권에서 조희대 대법원장 탄핵을 추진 중인 가운데 전국 최대 규모 지방법원인 서울중앙지법이 부장판사회의를 열어 사법부 독립 등을 논의한다.2일 법조계에 따르면, 서울중앙지법은 이날 오전 부장판사회의 소집 동의 요건이 충족됨에 따라 회의 소집을 결정했다. 다만 구체적인 회의 일정은 아직 공개되지 않았다.회의에는 조 대법원장 탄핵과 관련한 단일 안건이 상정됐다. 해당 안건엔 “언제든지 다수파와 소수파의 상황이 역전될 수 있는 민주주의 정치 체계에서 사법의 독립을 보장하는 것만이 소수파의 권리를 보장할 수 있는 방법이자 민주주의를 장기적</content:encoded>
+    </item>
+    <item>
+      <title>[의령 24시] 의령군, AI 호출형 버스 10일 첫 운행…농촌 주민 이동권 확대</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=395975</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395975</guid>
+      <pubDate>2026-12-02T14:25:00.000Z</pubDate>
+      <content:encoded>경남 최초로 버스완전공영제를 시행한 의령군이 ‘빵빵버스’에 AI 기술을 접목해 주민이 필요할 때 버스를 불러 타는 수요맞춤형 교통서비스를 선보인다. 의령군은 오는 10일부터 부림면 일원에서 AI 기반 수요응답형 버스(DRT) 시범운행을 시작한다고 2일 밝혔다.이번 사업은 농림축산식품부 주관 ‘농촌 특화 AI 기반 수요맞춤형 교통모델’ 실증사업 공모 선정에 따른 것이다. 농촌 주민의 이동권을 보장하고 의료·복지 등 생활서비스 접근성을 높이기 위해 추진됐다.AI 수요응답형 버스는 정해진 시간과 노선에 따라 운행하는 기존 버스와 달리 주</content:encoded>
+    </item>
+    <item>
+      <title>대전 ‘흉기 피습’에 목숨 잃은 30대 여성…사망 전 “가해자, 처음 본 사람”</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=396008</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=396008</guid>
+      <pubDate>2026-12-02T14:31:13.000Z</pubDate>
+      <content:encoded>대전 도심 상가·주택 밀집 지역에서 30대 여성이 흉기를 든 괴한에 습격당해 사망한 가운데 경찰은 서로 일면식이 없는 사이에서 벌어진 강도살인 사건일 가능성에 무게를 두고 있다. 피해 여성이 사망 전 피의자인 30대 남성과 안면이 없는 관계라고 진술한 점 등에 근거한 추론이다.2일 대전서부경찰서에 따르면, 이 사건 피의자인 30대 남성 A씨는 전날 오후 6시10분쯤 대전 서구 도안동의 상가 및 주택 밀집 지역 골목에서 30대 여성 B씨의 목과 왼쪽 팔 등을 흉기로 찌른 혐의를 받는다.범행 직후 차량으로 도주한 A씨는 약 2시간 만에</content:encoded>
+    </item>
+    <item>
+      <title>대전 ‘흉기 피습’에 목숨 잃은 30대 여성…사망 전 “가해자, 처음 본 사람”</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=396008</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=396008</guid>
+      <pubDate>2026-12-02T14:31:13.000Z</pubDate>
+      <content:encoded>대전 도심 상가·주택 밀집 지역에서 30대 여성이 흉기를 든 괴한에 습격당해 사망한 가운데 경찰은 서로 일면식이 없는 사이에서 벌어진 강도살인 사건일 가능성에 무게를 두고 있다. 피해 여성이 사망 전 피의자인 30대 남성과 안면이 없는 관계라고 진술한 점 등에 근거한 추론이다.2일 대전서부경찰서에 따르면, 이 사건 피의자인 30대 남성 A씨는 전날 오후 6시10분쯤 대전 서구 도안동의 상가 및 주택 밀집 지역 골목에서 30대 여성 B씨의 목과 왼쪽 팔 등을 흉기로 찌른 혐의를 받는다.범행 직후 차량으로 도주한 A씨는 약 2시간 만에</content:encoded>
+    </item>
+    <item>
+      <title>[광명 24시] “평생교육이용권 모든 청년으로 확대해야…학습수요 맞춰 다양화 필요”</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=396011</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=396011</guid>
+      <pubDate>2026-12-02T14:35:00.000Z</pubDate>
+      <content:encoded>박승원 경기 광명시장이 청년들의 학습 기회를 넓히기 위해 평생교육이용권 지원 대상을 모든 청년으로 확대하고, 사용 범위도 실제 학습 수요에 맞춰 다양화해야 한다고 제안했다.2일 안양시에 따르면 박 시장은 지난달 30일 국회의원회관에서 열린 ‘교육 소외계층과 고졸 청년을 위한 평생교육이용권 확대 방안 국회토론회’에 참석해 청년의 학습권 보장과 취업·자립을 위한 정책 과제를 제시했다.박 시장은 토론회에서 현재 저소득 취약계층 중심으로 운영되는 평생교육이용권을 모든 청년에게 확대해야 한다고 강조했다. 재정 여건상 전면 확대가 어렵다면 고</content:encoded>
+    </item>
+    <item>
+      <title>[강원 고성 24시] 고성군, 내년 예산 4933억원 편성…미래 성장기반 확충</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=395984</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395984</guid>
+      <pubDate>2026-12-02T14:45:00.000Z</pubDate>
+      <content:encoded>강원특별자치도 고성군이 군민 생활안정과 지역경제 활성화, 미래 성장기반 확충에 초점을 맞춘 2027년도 예산안을 군의회에 제출했다.내년도 예산안은 올해 당초예산보다 618억원(14.32%) 증가한 4933억원이다. 일반회계 4693억원, 특별회계 240억원이다.고성군은 농어촌 기본소득과 권역별 관광 특성화, 청년 정착 및 일자리 창출, 교육·문화·체육, 농어촌 경쟁력 강화, 정주여건 개선, 미래 성장기반 구축 등 7대 분야에 집중 투자한다.농어촌 기본소득 시범사업 선정에 대비해 지급예산 60억원 등 63억원을 편성했다. 의료·요양·</content:encoded>
+    </item>
+    <item>
+      <title>[동두천 24시] 동두천시, 내년도 예산안 6181억원 편성…민생안정·미래성장 방점</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=396012</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=396012</guid>
+      <pubDate>2026-12-02T14:55:00.000Z</pubDate>
+      <content:encoded>경기 동두천시가 2027년도 예산안 6181억원을 편성하고 시민 생활 안정과 지역의 미래 성장 기반 확충에 중점을 둔 내년도 시정 운영 방향을 제시했다.동두천시는 지난 1일 열린 제351회 동두천시의회 제2차 정례회에 2027년도 예산안을 제출하고, 박형덕 시장의 시정연설을 통해 내년도 주요 시정 운영 방향과 재정 운용 계획을 밝혔다.시는 지속적인 인구 감소와 지역경제 침체, 복지 수요 증가 등 어려운 재정 여건을 고려해 시민 생활과 직결되는 필수 사업을 우선적으로 반영하고, 지역의 지속 가능한 성장을 위한 기반 확충에도 예산을 투</content:encoded>
+    </item>
+    <item>
+      <title>與, 예산안 끝내고 조희대 탄핵으로…260쪽 소추안 지도부 보고</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=396026</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=396026</guid>
+      <pubDate>2026-12-02T15:04:02.000Z</pubDate>
+      <content:encoded>더불어민주당이 내년도 정부 예산안 처리를 마무리한 2일 조희대 대법원장에 대한 탄핵 추진에 속도를 내고 있다. 지난달 조 대법원장 탄핵을 당론으로 확정한 이후 예산안 처리와 탄핵소추안 작성 등을 위해 미뤄왔던 후속 절차에 본격적으로 나서는 것이다.박성준 수석대변인에 따르면 민주당 ‘조희대 대법원장 탄핵소추 추진단’은 이날 당 지도부에 탄핵소추안을 비공개로 보고한다.양부남 의원이 단장을 맡은 추진단은 지난달 26일 탄핵안 초안을 마련한 뒤 수차례 강독을 거쳐 전날 최종안을 완성했다.260쪽가량의 탄핵안에는 지난 대선 직전 이재명 대통</content:encoded>
+    </item>
+    <item>
+      <title>與, 예산안 끝내고 조희대 탄핵으로…260쪽 소추안 지도부 보고</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=396026</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=396026</guid>
+      <pubDate>2026-12-02T15:04:02.000Z</pubDate>
+      <content:encoded>더불어민주당이 내년도 정부 예산안 처리를 마무리한 2일 조희대 대법원장에 대한 탄핵 추진에 속도를 내고 있다. 지난달 조 대법원장 탄핵을 당론으로 확정한 이후 예산안 처리와 탄핵소추안 작성 등을 위해 미뤄왔던 후속 절차에 본격적으로 나서는 것이다.박성준 수석대변인에 따르면 민주당 ‘조희대 대법원장 탄핵소추 추진단’은 이날 당 지도부에 탄핵소추안을 비공개로 보고한다.양부남 의원이 단장을 맡은 추진단은 지난달 26일 탄핵안 초안을 마련한 뒤 수차례 강독을 거쳐 전날 최종안을 완성했다.260쪽가량의 탄핵안에는 지난 대선 직전 이재명 대통</content:encoded>
+    </item>
+    <item>
+      <title>靑, 북·중 정상회담에 “한반도 평화·안정에 기여하길 기대”</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=396042</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=396042</guid>
+      <pubDate>2026-12-02T15:04:18.000Z</pubDate>
+      <content:encoded>청와대는 2일 김정은 북한 국무위원장과 시진핑 중국 국가주석 간 정상회담과 관련해 “이번 정상회담을 비롯한 북·중 간 교류가 한반도의 평화와 안정에 기여하는 방향으로 이뤄지길 기대한다”고 밝혔다.청와대는 이날 언론 공지를 통해 “정부는 김정은 위원장의 국빈 방중 및 북·중 정상회담 관련 동향을 주목하고 있다”고 설명했다.중국에 대해서는 “그동안 일관되게 밝혀 온 한반도 문제에 대한 기본 입장에 따라, 앞으로도 한반도의 평화·안정을 위한 건설적 역할을 계속해 나갈 것으로 기대한다”고 했다.청와대는 아울러 “정부는 북핵 문제 해결 및</content:encoded>
+    </item>
+    <item>
+      <title>靑, 북·중 정상회담에 “한반도 평화·안정에 기여하길 기대”</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=396042</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=396042</guid>
+      <pubDate>2026-12-02T15:04:18.000Z</pubDate>
+      <content:encoded>청와대는 2일 김정은 북한 국무위원장과 시진핑 중국 국가주석 간 정상회담과 관련해 “이번 정상회담을 비롯한 북·중 간 교류가 한반도의 평화와 안정에 기여하는 방향으로 이뤄지길 기대한다”고 밝혔다.청와대는 이날 언론 공지를 통해 “정부는 김정은 위원장의 국빈 방중 및 북·중 정상회담 관련 동향을 주목하고 있다”고 설명했다.중국에 대해서는 “그동안 일관되게 밝혀 온 한반도 문제에 대한 기본 입장에 따라, 앞으로도 한반도의 평화·안정을 위한 건설적 역할을 계속해 나갈 것으로 기대한다”고 했다.청와대는 아울러 “정부는 북핵 문제 해결 및</content:encoded>
+    </item>
+    <item>
+      <title>여야 예산안 합의에도…장동혁 “대통령 한 사람이 100조 털어먹겠다고”</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=396034</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=396034</guid>
+      <pubDate>2026-12-02T15:04:48.000Z</pubDate>
+      <content:encoded>장동혁 국민의힘 대표는 2일 여야 원내대표가 합의한 내년도 정부 예산안과 관련해 “대통령 한 사람이 1년 예산에 100조원을 털어먹겠다고 하는데 그동안 예산부처 공무원들은 무엇을 한 것이냐”고 비판했다.장 대표는 이날 국회의원회관에서 열린 김민전 국민의힘 의원 주최 ‘재외국민 전자투표제의 법리적 쟁점과 부정선거 가능성 진단’ 토론회 축사에서 미래대응기금 문제를 거론하며 이같이 밝혔다.그는 “오늘 100조원 넘는 쌈짓돈을 미래대응기금으로 통과시키기 위해 본회의가 잡혔다”며 “대한민국이 생긴 이래 예산부처가 국민 혈세를 아끼기 위해 기</content:encoded>
+    </item>
+    <item>
+      <title>여야 예산안 합의에도…장동혁 “대통령 한 사람이 100조 털어먹겠다고”</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=396034</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=396034</guid>
+      <pubDate>2026-12-02T15:04:48.000Z</pubDate>
+      <content:encoded>장동혁 국민의힘 대표는 2일 여야 원내대표가 합의한 내년도 정부 예산안과 관련해 “대통령 한 사람이 1년 예산에 100조원을 털어먹겠다고 하는데 그동안 예산부처 공무원들은 무엇을 한 것이냐”고 비판했다.장 대표는 이날 국회의원회관에서 열린 김민전 국민의힘 의원 주최 ‘재외국민 전자투표제의 법리적 쟁점과 부정선거 가능성 진단’ 토론회 축사에서 미래대응기금 문제를 거론하며 이같이 밝혔다.그는 “오늘 100조원 넘는 쌈짓돈을 미래대응기금으로 통과시키기 위해 본회의가 잡혔다”며 “대한민국이 생긴 이래 예산부처가 국민 혈세를 아끼기 위해 기</content:encoded>
+    </item>
+    <item>
+      <title>[하남 24시] 하남 장지천에 음악·조명 어우러진 대형 분수 조성…내년 3월 준공 목표</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=396013</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=396013</guid>
+      <pubDate>2026-12-02T15:05:00.000Z</pubDate>
+      <content:encoded>경기 하남시 장지천이 음악과 조명이 어우러진 대형 분수를 갖춘 새로운 수변 휴식 공간으로 탈바꿈한다.하남시는 지난 1일 위례도서관 뒤 잔디광장에서 이현재 하남시장과 시의원, 지역 주민 등 80여명이 참석한 가운데 ‘장지천 발원지 디자인 특화사업’ 착공식을 개최했다고 2일 밝혔다.이번 사업은 위례신도시 개발 이후 장지천 발원지 주변의 단조롭고 인공적인 경관을 개선하고, 시민들이 물과 자연을 가까이에서 즐길 수 있는 여가 공간을 조성하기 위해 추진됐다.특히 총사업비 17억원을 서울주택도시개발공사(SH)가 전액 부담한다는 점에서 의미가</content:encoded>
+    </item>
+    <item>
+      <title>‘집값 띄우기’ 허위거래 직격한 李대통령…“과태료 ‘거래액의 몇 %’로”</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=396047</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=396047</guid>
+      <pubDate>2026-12-02T15:05:09.000Z</pubDate>
+      <content:encoded>이재명 대통령이 2일 주택을 고가로 거래한 뒤 계약을 해제하는 방식인 이른바 ‘집값 띄우기’에 대해 제재 수위를 높여야 한다는 뜻을 밝혔다.이 대통령은 이날 엑스(X·옛 트위터)를 통해 정부가 집값 띄우기 사례에 대한 전수 조사를 진행한다는 내용의 기사를 공유했다.이 대통령은 “집값 띄우기 고가 허위거래를 전수조사로 다 적발해 3000만원의 과태료를 부과할 예정”이라며 “그런데 제재가 너무 약하다. 거래액의 몇 퍼센트 등으로 제재 수위를 대폭 강화하는 게 어떤가”라고 밝혔다.앞서 국토교통부는 2023년부터 올해 상반기까지 신고된 전</content:encoded>
+    </item>
+    <item>
+      <title>‘집값 띄우기’ 허위거래 직격한 李대통령…“과태료 ‘거래액의 몇 %’로”</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=396047</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=396047</guid>
+      <pubDate>2026-12-02T15:05:09.000Z</pubDate>
+      <content:encoded>이재명 대통령이 2일 주택을 고가로 거래한 뒤 계약을 해제하는 방식인 이른바 ‘집값 띄우기’에 대해 제재 수위를 높여야 한다는 뜻을 밝혔다.이 대통령은 이날 엑스(X·옛 트위터)를 통해 정부가 집값 띄우기 사례에 대한 전수 조사를 진행한다는 내용의 기사를 공유했다.이 대통령은 “집값 띄우기 고가 허위거래를 전수조사로 다 적발해 3000만원의 과태료를 부과할 예정”이라며 “그런데 제재가 너무 약하다. 거래액의 몇 퍼센트 등으로 제재 수위를 대폭 강화하는 게 어떤가”라고 밝혔다.앞서 국토교통부는 2023년부터 올해 상반기까지 신고된 전</content:encoded>
+    </item>
+    <item>
+      <title>[청송·영양 24시] 청송군, 4일부터 ‘바람과 여백의 풍경’ 전시</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=396019</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=396019</guid>
+      <pubDate>2026-12-02T15:15:00.000Z</pubDate>
+      <content:encoded>경북 청송문화관광재단은 12월4일부터 내년 1월12일까지 남관생활문화센터 작은미술관에서 국립현대미술관 미술은행 소장품 대여전 ‘바람과 여백의 풍경’을 개최한다. 이번 전시는 ‘2026년 작은미술관 조성 및 지원사업’의 여섯 번째이자 마지막 전시다.청송 작은미술관은 올해 청송백자 사진연출전과 지역작가 수묵회화전, 남관 화백 미디어아트전, 청송백자를 매개로 한 외부 작가 협업전, 지역작가 단체전 등 전시를 열어 지역 문화자원과 다양한 예술 장르를 연계해 왔다.이번 전시는 주왕산의 암봉과 계곡, 주산지의 물빛 등 청송의 자연환경에서 영감</content:encoded>
+    </item>
+    <item>
+      <title>대금 선지급 대가로 이자 공제…농협유통 과징금 42억원</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=396036</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=396036</guid>
+      <pubDate>2026-12-02T15:20:53.000Z</pubDate>
+      <content:encoded>하나로마트를 운영하는 농협유통이 납품업체에 상품 대금을 일찍 지급한다는 이유로 이자를 공제하고, 물류센터를 이용하지 않은 업체에도 부당하게 수수료를 받아 과징금 처분을 받았다. 공정거래위원회가 상품 대금 선지급을 이유로 한 이자 공제를 위법한 대금 감액으로 판단해 제재한 것은 이번이 처음이다.공정위는 2일 대규모유통업법을 위반한 농협유통에 시정명령과 함께 과징금 42억3800만원을 부과했다고 밝혔다.공정위에 따르면, 농협유통은 2018년 1월부터 올해 10월까지 중소기업 납품업체 71곳의 요청에 따라 상품 대금 1298억원을 계약서</content:encoded>
+    </item>
+    <item>
+      <title>대금 선지급 대가로 이자 공제…농협유통 과징금 42억원</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=396036</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=396036</guid>
+      <pubDate>2026-12-02T15:20:53.000Z</pubDate>
+      <content:encoded>하나로마트를 운영하는 농협유통이 납품업체에 상품 대금을 일찍 지급한다는 이유로 이자를 공제하고, 물류센터를 이용하지 않은 업체에도 부당하게 수수료를 받아 과징금 처분을 받았다. 공정거래위원회가 상품 대금 선지급을 이유로 한 이자 공제를 위법한 대금 감액으로 판단해 제재한 것은 이번이 처음이다.공정위는 2일 대규모유통업법을 위반한 농협유통에 시정명령과 함께 과징금 42억3800만원을 부과했다고 밝혔다.공정위에 따르면, 농협유통은 2018년 1월부터 올해 10월까지 중소기업 납품업체 71곳의 요청에 따라 상품 대금 1298억원을 계약서</content:encoded>
+    </item>
+    <item>
+      <title>박삼구 일가 증여세 1339억 과세 차질…감사원, 징계 요구</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=396045</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=396045</guid>
+      <pubDate>2026-12-02T15:21:46.000Z</pubDate>
+      <content:encoded>박삼구 전 금호아시아나그룹 회장 일가에 대한 1339억원 규모의 증여세 과세가 세무당국의 업무 처리 소홀로 차질을 빚은 것으로 나타났다. 서울지방국세청이 2021년 과세 관련 자료를 통보하거나 과세를 지시했지만, 관할 세무서가 수년간 증여세를 부과하지 않은 것이다. 감사원은 관련 직원에 대한 징계를 요구했다.1일 감사원이 발표한 ‘과세 취약 분야 관리 실태’ 주요 감사 결과에 따르면, 서울지방국세청(서울청)은 2021년 아시아나항공이 스위스 게이트그룹에 기내식 독점 공급권을 주는 대가로 특수관계에 있는 금호기업의 회사채를 무이자로</content:encoded>
+    </item>
+    <item>
+      <title>박삼구 일가 증여세 1339억 과세 차질…감사원, 징계 요구</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=396045</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=396045</guid>
+      <pubDate>2026-12-02T15:21:46.000Z</pubDate>
+      <content:encoded>박삼구 전 금호아시아나그룹 회장 일가에 대한 1339억원 규모의 증여세 과세가 세무당국의 업무 처리 소홀로 차질을 빚은 것으로 나타났다. 서울지방국세청이 2021년 과세 관련 자료를 통보하거나 과세를 지시했지만, 관할 세무서가 수년간 증여세를 부과하지 않은 것이다. 감사원은 관련 직원에 대한 징계를 요구했다.1일 감사원이 발표한 ‘과세 취약 분야 관리 실태’ 주요 감사 결과에 따르면, 서울지방국세청(서울청)은 2021년 아시아나항공이 스위스 게이트그룹에 기내식 독점 공급권을 주는 대가로 특수관계에 있는 금호기업의 회사채를 무이자로</content:encoded>
+    </item>
+    <item>
+      <title>“뜬구름 잡는 대책”…교육부 ‘세종 흉기난동’ 재발방지안에 여야 질타</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=396051</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=396051</guid>
+      <pubDate>2026-12-02T15:31:29.000Z</pubDate>
+      <content:encoded>교육부가 ‘세종 중학교 흉기난동’ 사건 발생 후 재발방지 대책을 발표한 가운데 국회 교육위원회 소속 여야 위원들은 한 목소리로 보다 실효성 있는 대책 마련을 당부했다.최은옥 교육부 장관 직무대행(차관)은 2일 국회 교육위 전체회의에 출석해 세종 중학교 흉기난동 사건 희생자에 대한 애도를 표한 뒤 “이러한 비극이 반복되지 않도록 외부의 위험으로부터 학교와 교직원을 보호하기 위한 학교 안전 강화 방안을 준비해 나가겠다”고 밝혔다.이어 최 대행은 △학교 출입 관리 현황 전수조사 연내 실시 △외부인의 학교 출입 가이드라인 보완 △학교 방문</content:encoded>
+    </item>
+    <item>
+      <title>“뜬구름 잡는 대책”…교육부 ‘세종 흉기난동’ 재발방지안에 여야 질타</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=396051</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=396051</guid>
+      <pubDate>2026-12-02T15:31:29.000Z</pubDate>
+      <content:encoded>교육부가 ‘세종 중학교 흉기난동’ 사건 발생 후 재발방지 대책을 발표한 가운데 국회 교육위원회 소속 여야 위원들은 한 목소리로 보다 실효성 있는 대책 마련을 당부했다.최은옥 교육부 장관 직무대행(차관)은 2일 국회 교육위 전체회의에 출석해 세종 중학교 흉기난동 사건 희생자에 대한 애도를 표한 뒤 “이러한 비극이 반복되지 않도록 외부의 위험으로부터 학교와 교직원을 보호하기 위한 학교 안전 강화 방안을 준비해 나가겠다”고 밝혔다.이어 최 대행은 △학교 출입 관리 현황 전수조사 연내 실시 △외부인의 학교 출입 가이드라인 보완 △학교 방문</content:encoded>
+    </item>
+    <item>
+      <title>김종철 경찰청장 “불법 계엄에 일부 경찰 동원돼…명백한 잘못”</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=396063</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=396063</guid>
+      <pubDate>2026-12-02T15:39:30.000Z</pubDate>
+      <content:encoded>김종철 경찰청장은 12·3 비상계엄 2년차를 하루 앞둔 2일 앞서 일부 경찰이 계엄 사태에 동원된 것은 잘못이라며 재발방지를 위한 교육 제도 보완 등을 약속했다.김 청장은 이날 서울 기동본부에서 주재한 ‘12·3 국민주권의 날 기념식’ 대비 상황점검회의에서 “12·3 불법 계엄은 민주주의와 헌정 질서를 어지럽히고 국민의 일상을 위협한 위헌·위법한 행위”라며 “불법 계엄에 일부가 동원된 점은 명백한 잘못”이라고 밝혔다.이어 김 청장은 “다시는 불행한 역사가 반복되지 않도록 헌법과 인권 의식을 내재화시키는 등 교육 제도를 보완하고 현장</content:encoded>
+    </item>
+    <item>
+      <title>김종철 경찰청장 “불법 계엄에 일부 경찰 동원돼…명백한 잘못”</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=396063</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=396063</guid>
+      <pubDate>2026-12-02T15:39:30.000Z</pubDate>
+      <content:encoded>김종철 경찰청장은 12·3 비상계엄 2년차를 하루 앞둔 2일 앞서 일부 경찰이 계엄 사태에 동원된 것은 잘못이라며 재발방지를 위한 교육 제도 보완 등을 약속했다.김 청장은 이날 서울 기동본부에서 주재한 ‘12·3 국민주권의 날 기념식’ 대비 상황점검회의에서 “12·3 불법 계엄은 민주주의와 헌정 질서를 어지럽히고 국민의 일상을 위협한 위헌·위법한 행위”라며 “불법 계엄에 일부가 동원된 점은 명백한 잘못”이라고 밝혔다.이어 김 청장은 “다시는 불행한 역사가 반복되지 않도록 헌법과 인권 의식을 내재화시키는 등 교육 제도를 보완하고 현장</content:encoded>
+    </item>
+    <item>
+      <title>민주당 2037년 정년 65세 추진…경제6단체 “입법 중단해야”</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=396066</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=396066</guid>
+      <pubDate>2026-12-02T15:40:26.000Z</pubDate>
+      <content:encoded>더불어민주당이 노사 합의 없이 법정 정년을 65세까지 연장하는 입법에 나서기로 하자 경제계가 반대 입장을 내놨다. 일률적인 정년 연장이 청년 일자리를 줄이고 기업의 인건비 부담을 가중할 수 있다는 이유에서다.한국경영자총협회와 대한상공회의소, 한국경제인협회, 한국무역협회, 중소기업중앙회, 한국중견기업연합회 등 경제6단체는 2일 공동 성명을 내고 “청년 일자리를 위축시키는 성급한 법정 정년연장 입법을 즉각 중단해야 한다”고 촉구했다.이날 민주당 정년연장특위는 마지막 전체회의를 열었다. 노동계는 법정 정년의 즉각적인 상향과 현행 근로조건</content:encoded>
+    </item>
+    <item>
+      <title>민주당 2037년 정년 65세 추진…경제6단체 “입법 중단해야”</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=396066</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=396066</guid>
+      <pubDate>2026-12-02T15:40:26.000Z</pubDate>
+      <content:encoded>더불어민주당이 노사 합의 없이 법정 정년을 65세까지 연장하는 입법에 나서기로 하자 경제계가 반대 입장을 내놨다. 일률적인 정년 연장이 청년 일자리를 줄이고 기업의 인건비 부담을 가중할 수 있다는 이유에서다.한국경영자총협회와 대한상공회의소, 한국경제인협회, 한국무역협회, 중소기업중앙회, 한국중견기업연합회 등 경제6단체는 2일 공동 성명을 내고 “청년 일자리를 위축시키는 성급한 법정 정년연장 입법을 즉각 중단해야 한다”고 촉구했다.이날 민주당 정년연장특위는 마지막 전체회의를 열었다. 노동계는 법정 정년의 즉각적인 상향과 현행 근로조건</content:encoded>
+    </item>
+    <item>
+      <title>[속보] ‘대북송금 수사’ 박상용 검사 징계위 10일 개최</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=396073</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=396073</guid>
+      <pubDate>2026-12-02T15:42:17.000Z</pubDate>
+      <content:encoded>‘쌍방울 불법 대북송금’ 사건을 수사했던 박상용(45·사법연수원 38기) 인천지방공소청 부부장검사의 징계 여부를 심의할 법무부 검사징계위원회가 오는 10일 열린다.전직 검사장들로 구성된 ‘위헌 특검법 대응을 위한 법률지원단’(지원단)은 2일 박 검사가 법무부로부터 10일 오후 2시 징계위원회에 출석하라는 통보를 받았다고 밝혔다.지원단은 “준비에 매우 촉박한 일정이지만 (박 검사와 변호인이) 출석해 징계위원들께 징계의 부당함을 소명할 예정”이라고 했다.</content:encoded>
+    </item>
+    <item>
+      <title>[속보] ‘대북송금 수사’ 박상용 검사 징계위 10일 개최</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=396073</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=396073</guid>
+      <pubDate>2026-12-02T15:42:17.000Z</pubDate>
+      <content:encoded>‘쌍방울 불법 대북송금’ 사건을 수사했던 박상용(45·사법연수원 38기) 인천지방공소청 부부장검사의 징계 여부를 심의할 법무부 검사징계위원회가 오는 10일 열린다.전직 검사장들로 구성된 ‘위헌 특검법 대응을 위한 법률지원단’(지원단)은 2일 박 검사가 법무부로부터 10일 오후 2시 징계위원회에 출석하라는 통보를 받았다고 밝혔다.지원단은 “준비에 매우 촉박한 일정이지만 (박 검사와 변호인이) 출석해 징계위원들께 징계의 부당함을 소명할 예정”이라고 했다.</content:encoded>
+    </item>
+    <item>
+      <title>‘원현주와 파경’ 양홍원, 마포 길거리서 몸싸움</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=396068</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=396068</guid>
+      <pubDate>2026-12-02T15:50:24.000Z</pubDate>
+      <content:encoded>래퍼 양홍원이 서울 마포구 길거리에서 소속사 프로듀서와 몸싸움을 벌여 경찰이 출동했다. 두 사람 모두 처벌을 원하지 않아 사건은 입건 없이 종결됐다.경찰과 양홍원 측에 따르면, 양홍원은 2일 오전 서울 마포구 서교동 인디고뮤직 작업실 인근 노상에서 소속사 프로듀서 A씨와 몸싸움을 벌였다. 두 사람은 함께 술을 마시다 시비가 붙었다고 경찰에 진술했다.온라인에 공개된 영상을 보면, 양홍원은 상의를 벗은 채 A씨에게 달려들어 주먹을 휘둘렀다. 주변 사람들이 두 사람을 떼어놓았지만, 소란은 한동안 이어진 것으로 전해졌다.2017년 Mnet</content:encoded>
+    </item>
+    <item>
+      <title>[속보] 서울중앙지법, 부장판사회의 이어 단독판사회의 소집…대법원장 탄핵 논의</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=396072</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=396072</guid>
+      <pubDate>2026-12-02T15:50:58.000Z</pubDate>
+      <content:encoded>서울중앙지법이 부장판사회의와 단독판사회의를 각각 열고 더불어민주당의 조희대 대법원장 탄핵 추진 관련 입장을 논의하기로 했다.서울중앙지법은 2일 “중앙지법 부장판사회의 구성원과 단독판사회의 구성원이 각각 소집 동의 요청을 했다”며 “오전 중에 5분의 1 이상 동의를 얻어 소집 요건이 충족됐다”고 했다. 아직 회의 날짜는 정해지지 않았다.대법원장 탄핵과 관련한 안건이 두 회의에 동일하게 상정됐다. 이 안건에는 “언제든지 다수파와 소수파의 상황이 역전될 수 있는 민주주의 정치 체제에서, 사법의 독립을 보장하는 것만이 소수파의 권리를 보장</content:encoded>
+    </item>
+    <item>
+      <title>[속보] 서울중앙지법, 부장판사회의 이어 단독판사회의 소집…대법원장 탄핵 논의</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=396072</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=396072</guid>
+      <pubDate>2026-12-02T15:50:58.000Z</pubDate>
+      <content:encoded>서울중앙지법이 부장판사회의와 단독판사회의를 각각 열고 더불어민주당의 조희대 대법원장 탄핵 추진 관련 입장을 논의하기로 했다.서울중앙지법은 2일 “중앙지법 부장판사회의 구성원과 단독판사회의 구성원이 각각 소집 동의 요청을 했다”며 “오전 중에 5분의 1 이상 동의를 얻어 소집 요건이 충족됐다”고 했다. 아직 회의 날짜는 정해지지 않았다.대법원장 탄핵과 관련한 안건이 두 회의에 동일하게 상정됐다. 이 안건에는 “언제든지 다수파와 소수파의 상황이 역전될 수 있는 민주주의 정치 체제에서, 사법의 독립을 보장하는 것만이 소수파의 권리를 보장</content:encoded>
+    </item>
+    <item>
+      <title>[단독] 美 CSIS, 검찰 폐지 후 北 해킹 수사공조 ‘구멍’ 우려…“협력채널 유지해야” [2026 간첩보고서②]</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=395934</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395934</guid>
+      <pubDate>2026-12-02T16:00:00.000Z</pubDate>
+      <content:encoded>대한민국의 적은 이제 철책을 넘지 않는다. 키보드 뒤에 숨은 침입자들은 코드 몇 줄로 국경을 넘고, 국가 시스템의 심장부를 겨눈다. 인공지능(AI)의 발전은 공격의 속도와 규모를 바꿔놓았고, 보이지 않는 위협은 국가와 기업을 넘어 개인의 일상 깊숙이 파고들고 있다. 문제는 공격의 기술이 진화하는 속도를 우리의 보안 의식과 대응체계가 따라잡지 못하고 있다는 점이다. 총성도, 예고도 없이 벌어지는 사이버 침공. 대한민국의 방어선은 어디까지 뚫려 있으며, 무엇으로 이 거대한 위협에 맞설 수 있는가. 시사저널은 사정당국 관계자들과 해외 사</content:encoded>
+    </item>
+    <item>
+      <title>“나 결혼해”…친구 번호로 온 청첩장, 알고 보니 해킹의 덫 [2026 간첩보고서③]</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=395921</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395921</guid>
+      <pubDate>2026-12-02T16:00:00.000Z</pubDate>
+      <content:encoded>대한민국의 적은 이제 철책을 넘지 않는다. 키보드 뒤에 숨은 침입자들은 코드 몇 줄로 국경을 넘고, 국가 시스템의 심장부를 겨눈다. 인공지능(AI)의 발전은 공격의 속도와 규모를 바꿔놓았고, 보이지 않는 위협은 국가와 기업을 넘어 개인의 일상 깊숙이 파고들고 있다. 문제는 공격의 기술이 진화하는 속도를 우리의 보안 의식과 대응체계가 따라잡지 못하고 있다는 점이다. 총성도, 예고도 없이 벌어지는 사이버 침공. 대한민국의 방어선은 어디까지 뚫려 있으며, 무엇으로 이 거대한 위협에 맞설 수 있는가. 시사저널은 사정당국 관계자들과 해외 사</content:encoded>
+    </item>
+    <item>
+      <title>[단독] 방화벽 비웃은 ‘사원증’…기술유출 10건 중 9건 내부 소행 [2026 간첩보고서①]</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=395894</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395894</guid>
+      <pubDate>2026-12-02T16:00:00.000Z</pubDate>
+      <content:encoded>대한민국의 적은 이제 철책을 넘지 않는다. 키보드 뒤에 숨은 침입자들은 코드 몇 줄로 국경을 넘고, 국가 시스템의 심장부를 겨눈다. 인공지능(AI)의 발전은 공격의 속도와 규모를 바꿔놓았고, 보이지 않는 위협은 국가와 기업을 넘어 개인의 일상 깊숙이 파고들고 있다. 문제는 공격의 기술이 진화하는 속도를 우리의 보안 의식과 대응체계가 따라잡지 못하고 있다는 점이다. 총성도, 예고도 없이 벌어지는 사이버 침공. 대한민국의 방어선은 어디까지 뚫려 있으며, 무엇으로 이 거대한 위협에 맞설 수 있는가. 시사저널은 사정당국 관계자들과 해외 사</content:encoded>
+    </item>
+    <item>
+      <title>“韓, 사이버 공격 ‘최대 위험지대’…北 해킹에 ‘선제 대응’해야” [2026 간첩보고서④]</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=395623</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395623</guid>
+      <pubDate>2026-12-02T16:00:00.000Z</pubDate>
+      <content:encoded>대한민국의 적은 이제 철책을 넘지 않는다. 키보드 뒤에 숨은 침입자들은 코드 몇 줄로 국경을 넘고, 국가 시스템의 심장부를 겨눈다. 인공지능(AI)의 발전은 공격의 속도와 규모를 바꿔놓았고, 보이지 않는 위협은 국가와 기업을 넘어 개인의 일상 깊숙이 파고들고 있다. 문제는 공격의 기술이 진화하는 속도를 우리의 보안 의식과 대응체계가 따라잡지 못하고 있다는 점이다. 총성도, 예고도 없이 벌어지는 사이버 침공. 대한민국의 방어선은 어디까지 뚫려 있으며, 무엇으로 이 거대한 위협에 맞설 수 있는가. 시사저널은 사정당국 관계자들과 해외 사</content:encoded>
+    </item>
+    <item>
+      <title>[단독] 美 CSIS, 검찰 폐지 후 北 해킹 수사공조 ‘구멍’ 우려…“협력채널 유지해야” [2026 간첩보고서②]</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=395934</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395934</guid>
+      <pubDate>2026-12-02T16:00:00.000Z</pubDate>
+      <content:encoded>대한민국의 적은 이제 철책을 넘지 않는다. 키보드 뒤에 숨은 침입자들은 코드 몇 줄로 국경을 넘고, 국가 시스템의 심장부를 겨눈다. 인공지능(AI)의 발전은 공격의 속도와 규모를 바꿔놓았고, 보이지 않는 위협은 국가와 기업을 넘어 개인의 일상 깊숙이 파고들고 있다. 문제는 공격의 기술이 진화하는 속도를 우리의 보안 의식과 대응체계가 따라잡지 못하고 있다는 점이다. 총성도, 예고도 없이 벌어지는 사이버 침공. 대한민국의 방어선은 어디까지 뚫려 있으며, 무엇으로 이 거대한 위협에 맞설 수 있는가. 시사저널은 사정당국 관계자들과 해외 사</content:encoded>
+    </item>
+    <item>
+      <title>[단독] 방화벽 비웃은 ‘사원증’…기술유출 10건 중 9건 내부 소행 [2026 간첩보고서①]</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=395894</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395894</guid>
+      <pubDate>2026-12-02T16:00:00.000Z</pubDate>
+      <content:encoded>대한민국의 적은 이제 철책을 넘지 않는다. 키보드 뒤에 숨은 침입자들은 코드 몇 줄로 국경을 넘고, 국가 시스템의 심장부를 겨눈다. 인공지능(AI)의 발전은 공격의 속도와 규모를 바꿔놓았고, 보이지 않는 위협은 국가와 기업을 넘어 개인의 일상 깊숙이 파고들고 있다. 문제는 공격의 기술이 진화하는 속도를 우리의 보안 의식과 대응체계가 따라잡지 못하고 있다는 점이다. 총성도, 예고도 없이 벌어지는 사이버 침공. 대한민국의 방어선은 어디까지 뚫려 있으며, 무엇으로 이 거대한 위협에 맞설 수 있는가. 시사저널은 사정당국 관계자들과 해외 사</content:encoded>
+    </item>
+    <item>
+      <title>“韓, 사이버 공격 ‘최대 위험지대’…北 해킹에 ‘선제 대응’해야” [2026 간첩보고서④]</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=395623</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395623</guid>
+      <pubDate>2026-12-02T16:00:00.000Z</pubDate>
+      <content:encoded>대한민국의 적은 이제 철책을 넘지 않는다. 키보드 뒤에 숨은 침입자들은 코드 몇 줄로 국경을 넘고, 국가 시스템의 심장부를 겨눈다. 인공지능(AI)의 발전은 공격의 속도와 규모를 바꿔놓았고, 보이지 않는 위협은 국가와 기업을 넘어 개인의 일상 깊숙이 파고들고 있다. 문제는 공격의 기술이 진화하는 속도를 우리의 보안 의식과 대응체계가 따라잡지 못하고 있다는 점이다. 총성도, 예고도 없이 벌어지는 사이버 침공. 대한민국의 방어선은 어디까지 뚫려 있으며, 무엇으로 이 거대한 위협에 맞설 수 있는가. 시사저널은 사정당국 관계자들과 해외 사</content:encoded>
+    </item>
+    <item>
+      <title>“나 결혼해”…친구 번호로 온 청첩장, 알고 보니 해킹의 덫 [2026 간첩보고서③]</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=395921</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=395921</guid>
+      <pubDate>2026-12-02T16:00:00.000Z</pubDate>
+      <content:encoded>대한민국의 적은 이제 철책을 넘지 않는다. 키보드 뒤에 숨은 침입자들은 코드 몇 줄로 국경을 넘고, 국가 시스템의 심장부를 겨눈다. 인공지능(AI)의 발전은 공격의 속도와 규모를 바꿔놓았고, 보이지 않는 위협은 국가와 기업을 넘어 개인의 일상 깊숙이 파고들고 있다. 문제는 공격의 기술이 진화하는 속도를 우리의 보안 의식과 대응체계가 따라잡지 못하고 있다는 점이다. 총성도, 예고도 없이 벌어지는 사이버 침공. 대한민국의 방어선은 어디까지 뚫려 있으며, 무엇으로 이 거대한 위협에 맞설 수 있는가. 시사저널은 사정당국 관계자들과 해외 사</content:encoded>
+    </item>
+    <item>
+      <title>대학교 18곳서 6만8000개 계정 개인정보 유출…주진우 “해킹 근원지 찾아야”</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=396079</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=396079</guid>
+      <pubDate>2026-12-02T16:25:50.000Z</pubDate>
+      <content:encoded>주진우 국민의힘 의원은 2일 대학 정보시스템 해킹 피해 조사 대상 31곳 중 18곳에서 총 6만8644개 계정의 개인정보 유출이 확인됐다고 전했다.주 의원은 이날 교육부로부터 제출받은 대학별 개인정보 유출 현황을 분석한 결과를 발표하면서 이같이 밝혔다.유출 계정이 가장 많은 대학은 인제대로 총 2만411개였고, 이어 부산대(1만2170개), 충남대(7331개) 순인 것으로 파악됐다.이번 자료에서 구체적인 유출 계정 수를 새로 확인한 8곳은 부산대와 더불어 용인대(2088개), 동의대(1402개), 숙명여대(1284개), 강원대(82</content:encoded>
+    </item>
+    <item>
+      <title>대학교 18곳서 6만8000개 계정 개인정보 유출…주진우 “해킹 근원지 찾아야”</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=396079</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=396079</guid>
+      <pubDate>2026-12-02T16:25:50.000Z</pubDate>
+      <content:encoded>주진우 국민의힘 의원은 2일 대학 정보시스템 해킹 피해 조사 대상 31곳 중 18곳에서 총 6만8644개 계정의 개인정보 유출이 확인됐다고 전했다.주 의원은 이날 교육부로부터 제출받은 대학별 개인정보 유출 현황을 분석한 결과를 발표하면서 이같이 밝혔다.유출 계정이 가장 많은 대학은 인제대로 총 2만411개였고, 이어 부산대(1만2170개), 충남대(7331개) 순인 것으로 파악됐다.이번 자료에서 구체적인 유출 계정 수를 새로 확인한 8곳은 부산대와 더불어 용인대(2088개), 동의대(1402개), 숙명여대(1284개), 강원대(82</content:encoded>
+    </item>
+    <item>
+      <title>한동훈 “제명, 절차·내용 모두 잘못” 가처분 신청…복당 속도낸다</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=396087</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=396087</guid>
+      <pubDate>2026-12-02T16:27:41.000Z</pubDate>
+      <content:encoded>한동훈 무소속 의원은 2일 국민의힘에서 제명된 지 10개월 만에 법원에 제명 무효 소송과 효력정지 가처분을 신청했다.한 의원은 이날 언론 공지에서 “제명은 절차와 내용 모두 잘못되어 무효”라며 “오늘 서울남부지방법원에 제명 무효 확인의 소를 제기함과 동시에 제명 효력 정지 가처분을 신청했다”고 밝혔다. 앞서 남부지법 재판부는 친한(親한동훈)계 배현진 의원·김종혁 전 최고위원이 제기한 징계 효력을 정지하라고 결정한 바 있다.한 의원은 지난달 29일 국회에서 기자회견을 열어 “원천 무효인 조작 제명과 기획 숙청에 대해 법원에 신속·공정</content:encoded>
+    </item>
+    <item>
+      <title>한동훈 “제명, 절차·내용 모두 잘못” 가처분 신청…복당 속도낸다</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=396087</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=396087</guid>
+      <pubDate>2026-12-02T16:27:41.000Z</pubDate>
+      <content:encoded>한동훈 무소속 의원은 2일 국민의힘에서 제명된 지 10개월 만에 법원에 제명 무효 소송과 효력정지 가처분을 신청했다.한 의원은 이날 언론 공지에서 “제명은 절차와 내용 모두 잘못되어 무효”라며 “오늘 서울남부지방법원에 제명 무효 확인의 소를 제기함과 동시에 제명 효력 정지 가처분을 신청했다”고 밝혔다. 앞서 남부지법 재판부는 친한(親한동훈)계 배현진 의원·김종혁 전 최고위원이 제기한 징계 효력을 정지하라고 결정한 바 있다.한 의원은 지난달 29일 국회에서 기자회견을 열어 “원천 무효인 조작 제명과 기획 숙청에 대해 법원에 신속·공정</content:encoded>
+    </item>
+    <item>
+      <title>김동선, 한화M&amp;S 지분 35.43% 확보</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=396081</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=396081</guid>
+      <pubDate>2026-12-02T16:30:20.000Z</pubDate>
+      <content:encoded>김동선 한화머시너리앤서비스홀딩스(한화M&amp;S) 미래전략총괄 사장이 2차 공개매수를 통해 보통주 약 205만 주를 추가로 사들였다. 이번 공개매수에 약 164억원을 투입하면서 김 사장의 보통주 지분율은 35.43%로 높아졌다.2일 금융감독원 전자공시시스템에 따르면, 김 사장은 지난달 9~30일 진행한 한화M&amp;S 보통주 공개매수를 통해 205만964주를 매수했다.김 사장은 당초 전체 보통주의 4%에 해당하는 338만 주를 주당 8000원에 매입할 계획이었다. 실제 매도 신청 물량은 약 205만 주로 당초 목표에 미치지 못했으나, 김 사장</content:encoded>
+    </item>
+    <item>
+      <title>김동선, 한화M&amp;S 지분 35.43% 확보</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=396081</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=396081</guid>
+      <pubDate>2026-12-02T16:30:20.000Z</pubDate>
+      <content:encoded>김동선 한화머시너리앤서비스홀딩스(한화M&amp;S) 미래전략총괄 사장이 2차 공개매수를 통해 보통주 약 205만 주를 추가로 사들였다. 이번 공개매수에 약 164억원을 투입하면서 김 사장의 보통주 지분율은 35.43%로 높아졌다.2일 금융감독원 전자공시시스템에 따르면, 김 사장은 지난달 9~30일 진행한 한화M&amp;S 보통주 공개매수를 통해 205만964주를 매수했다.김 사장은 당초 전체 보통주의 4%에 해당하는 338만 주를 주당 8000원에 매입할 계획이었다. 실제 매도 신청 물량은 약 205만 주로 당초 목표에 미치지 못했으나, 김 사장</content:encoded>
+    </item>
+    <item>
+      <title>‘대장동 수사’ 강백신 “대장동이 조작기소라면 국정농단도 조작기소”</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=396074</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=396074</guid>
+      <pubDate>2026-12-02T16:31:11.000Z</pubDate>
+      <content:encoded>대장동·위례신도시 개발 비리 의혹 수사를 이끌었던 강백신 대구광역공소청 검사(사법연수원 34기)가 조작기소 특별검사팀(이임성 특별검사) 출범이 본격화하자 여권을 공개 비판했다. 과거 국정농단 사건과 대장동 사건을 동일한 원칙에 따라 수사했음에도 정치권이 정파적 이해관계에 따라 수사의 정당성을 달리 판단하고 있다는 주장이다. 이재명 대통령 관련 사건을 직접 수사한 강 검사는 조작기소 특검의 수사선상에 오를 가능성이 있는 현직 검사 중 한 명이다.2일 법조계에 따르면, 강 검사는 전날 자신의 페이스북에 글을 올려 더불어민주당을 비롯한</content:encoded>
+    </item>
+    <item>
+      <title>‘대장동 수사’ 강백신 “대장동이 조작기소라면 국정농단도 조작기소”</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=396074</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=396074</guid>
+      <pubDate>2026-12-02T16:31:11.000Z</pubDate>
+      <content:encoded>대장동·위례신도시 개발 비리 의혹 수사를 이끌었던 강백신 대구광역공소청 검사(사법연수원 34기)가 조작기소 특별검사팀(이임성 특별검사) 출범이 본격화하자 여권을 공개 비판했다. 과거 국정농단 사건과 대장동 사건을 동일한 원칙에 따라 수사했음에도 정치권이 정파적 이해관계에 따라 수사의 정당성을 달리 판단하고 있다는 주장이다. 이재명 대통령 관련 사건을 직접 수사한 강 검사는 조작기소 특검의 수사선상에 오를 가능성이 있는 현직 검사 중 한 명이다.2일 법조계에 따르면, 강 검사는 전날 자신의 페이스북에 글을 올려 더불어민주당을 비롯한</content:encoded>
+    </item>
+    <item>
+      <title>‘세종 흉기난동’ 30대 남성, 두 손 모으더니 “진심으로 죄송합니다”</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=396077</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=396077</guid>
+      <pubDate>2026-12-02T16:44:08.000Z</pubDate>
+      <content:encoded>세종시 모 중학교에 침입해 교직원 대상 흉기난동을 벌여 2명의 사상자를 낸 30대 남성이 구속됐다.2일 법조계에 따르면, 송선양 대전지법 영장전담 부장판사는 살인 및 살인미수 혐의로 구속영장이 청구된 30대 남성 A씨에 대한 구속 전 피의자 심문(영장실질심사)을 진행한 뒤 도주 우려 등을 이유로 영장을 발부했다.전직 세종시교육청 소속 공무원인 A씨는 지난 달 30일 오전 세종시 소담동의 모 중학교에 침입해 행정실 여성 직원 B씨(43)와 여성 보건교사 C씨(56)를 상대로 흉기를 휘둘러 각각 살해하고 중상을 입힌 혐의를 받는다.검거</content:encoded>
+    </item>
+    <item>
+      <title>‘세종 흉기난동’ 30대 남성, 두 손 모으더니 “진심으로 죄송합니다”</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=396077</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=396077</guid>
+      <pubDate>2026-12-02T16:44:08.000Z</pubDate>
+      <content:encoded>세종시 모 중학교에 침입해 교직원 대상 흉기난동을 벌여 2명의 사상자를 낸 30대 남성이 구속됐다.2일 법조계에 따르면, 송선양 대전지법 영장전담 부장판사는 살인 및 살인미수 혐의로 구속영장이 청구된 30대 남성 A씨에 대한 구속 전 피의자 심문(영장실질심사)을 진행한 뒤 도주 우려 등을 이유로 영장을 발부했다.전직 세종시교육청 소속 공무원인 A씨는 지난 달 30일 오전 세종시 소담동의 모 중학교에 침입해 행정실 여성 직원 B씨(43)와 여성 보건교사 C씨(56)를 상대로 흉기를 휘둘러 각각 살해하고 중상을 입힌 혐의를 받는다.검거</content:encoded>
+    </item>
+    <item>
+      <title>혁신당, 전국법관대표회의 의장 고발…“법복 귀족들이 시위”</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=396094</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=396094</guid>
+      <pubDate>2026-12-02T16:46:22.000Z</pubDate>
+      <content:encoded>범여권이 조희대 대법원장 탄핵을 추진중인 가운데 조국혁신당은 강동원 전국법관대표회의 의장(서울가정법원 부장판사)을 경찰에 고발했다. 법관들의 집단 행동을 종용하고 공무원으로서의 정치적 중립을 어기도록 했다는 이유에서다.차규근 조국혁신당 최고위원과 정춘생 조국혁신당 사무총장은 2일 서울 서대문구 경찰청 앞 기자회견에서 “전국법관대표회의 의장인 강동원 판사를 국가수사본부에 고발한다”고 밝혔다. 고발 혐의는 국가공무원법 위반이다.차 최고위원은 강 부장판사를 고발하는 이유에 대해 “특정 정당의 정치 행위가 아닌, 국민으로부터 위임받은 주권</content:encoded>
+    </item>
+    <item>
+      <title>혁신당, 전국법관대표회의 의장 고발…“법복 귀족들이 시위”</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=396094</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=396094</guid>
+      <pubDate>2026-12-02T16:46:22.000Z</pubDate>
+      <content:encoded>범여권이 조희대 대법원장 탄핵을 추진중인 가운데 조국혁신당은 강동원 전국법관대표회의 의장(서울가정법원 부장판사)을 경찰에 고발했다. 법관들의 집단 행동을 종용하고 공무원으로서의 정치적 중립을 어기도록 했다는 이유에서다.차규근 조국혁신당 최고위원과 정춘생 조국혁신당 사무총장은 2일 서울 서대문구 경찰청 앞 기자회견에서 “전국법관대표회의 의장인 강동원 판사를 국가수사본부에 고발한다”고 밝혔다. 고발 혐의는 국가공무원법 위반이다.차 최고위원은 강 부장판사를 고발하는 이유에 대해 “특정 정당의 정치 행위가 아닌, 국민으로부터 위임받은 주권</content:encoded>
+    </item>
+    <item>
+      <title>정권 바뀌자 감사관 5명 공직 박탈…文 통계 감사팀 ‘줄소송’ 전초전</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=396070</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=396070</guid>
+      <pubDate>2026-12-02T16:51:34.000Z</pubDate>
+      <content:encoded>문재인 정부의 부동산 통계 조작을 확인했다고 발표했던 감사원이 당시 감사를 맡은 국장급 간부부터 6급 실무자까지 직원 10명에게 무더기 중징계를 내렸다. 지난 4월 여당 주도의 국정조사 이후 꾸려진 내부 태스크포스(TF)가 ‘강압 감사’와 ‘위법한 디지털 포렌식’이 있었다고 판단한 결과다. 하지만 앞서 같은 감사팀을 점검한 내부 조사에서는 별다른 문제점이 나오지 않아, 정권 교체 이후 두 차례 조사가 엇갈린 결론을 내린 셈이 됐다. 징계 대상자 대부분은 소청심사와 행정소송 등 불복 절차에 나설 것으로 알려졌다. ‘강압 감사’로 파면</content:encoded>
+    </item>
+    <item>
+      <title>정권 바뀌자 감사관 5명 공직 박탈…文 통계 감사팀 ‘줄소송’ 전초전</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=396070</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=396070</guid>
+      <pubDate>2026-12-02T16:51:34.000Z</pubDate>
+      <content:encoded>문재인 정부의 부동산 통계 조작을 확인했다고 발표했던 감사원이 당시 감사를 맡은 국장급 간부부터 6급 실무자까지 직원 10명에게 무더기 중징계를 내렸다. 지난 4월 여당 주도의 국정조사 이후 꾸려진 내부 태스크포스(TF)가 ‘강압 감사’와 ‘위법한 디지털 포렌식’이 있었다고 판단한 결과다. 하지만 앞서 같은 감사팀을 점검한 내부 조사에서는 별다른 문제점이 나오지 않아, 정권 교체 이후 두 차례 조사가 엇갈린 결론을 내린 셈이 됐다. 징계 대상자 대부분은 소청심사와 행정소송 등 불복 절차에 나설 것으로 알려졌다. ‘강압 감사’로 파면</content:encoded>
+    </item>
+    <item>
+      <title>김건희 ‘매관매직 의혹’ 상고심 선고 D-1…대법, 생중계 결정</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=396098</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=396098</guid>
+      <pubDate>2026-12-02T16:56:46.000Z</pubDate>
+      <content:encoded>대법원이 김건희 여사의 일명 ‘매관매직(賣官賣職) 의혹’ 사건 상고심 선고를 생중계하기로 결정했다.2일 법조계에 따르면, 대법원 2부(주심 오경미 대법관)는 오는 3일 오전 11시로 예정된 김 여사의 특정범죄가중법상 알선수재 등 혐의 사건 상고심 선고공판을 생중계한다고 결정했다.김 여사의 상고심 선고 생중계는 법원 자체 장비로 촬영한 영상을 방송사에 실시간 송출하는 방식으로 이뤄질 예정이다. 다만 상고심엔 피고인의 출석 의무가 없는 만큼, 김 여사의 출석 여부는 불투명한 상황이다.김 여사는 △이봉관 서희건설 회장에게 맏사위의 공직</content:encoded>
+    </item>
+    <item>
+      <title>김건희 ‘매관매직 의혹’ 상고심 선고 D-1…대법, 생중계 결정</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=396098</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=396098</guid>
+      <pubDate>2026-12-02T16:56:46.000Z</pubDate>
+      <content:encoded>대법원이 김건희 여사의 일명 ‘매관매직(賣官賣職) 의혹’ 사건 상고심 선고를 생중계하기로 결정했다.2일 법조계에 따르면, 대법원 2부(주심 오경미 대법관)는 오는 3일 오전 11시로 예정된 김 여사의 특정범죄가중법상 알선수재 등 혐의 사건 상고심 선고공판을 생중계한다고 결정했다.김 여사의 상고심 선고 생중계는 법원 자체 장비로 촬영한 영상을 방송사에 실시간 송출하는 방식으로 이뤄질 예정이다. 다만 상고심엔 피고인의 출석 의무가 없는 만큼, 김 여사의 출석 여부는 불투명한 상황이다.김 여사는 △이봉관 서희건설 회장에게 맏사위의 공직</content:encoded>
+    </item>
+    <item>
+      <title>성호전자 미공개 정보로 200억대 차익 혐의…11명 조사</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=396096</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=396096</guid>
+      <pubDate>2026-12-02T16:59:50.000Z</pubDate>
+      <content:encoded>코스닥 상장사 성호전자의 기업 인수 관련 미공개 정보를 이용해 200억원대 부당이득을 취한 혐의로 회사 임원과 사모펀드(PEF) 운용사 임원 등이 금융당국의 조사를 받고 있다. 이들은 미공개 정보를 주식 거래에 이용하고 가족과 대학 동문 등에게도 전달한 혐의를 받는다.금융위원회·금융감독원·한국거래소로 구성된 주가조작 근절 합동대응단은 2일 자본시장법상 미공개 중요정보 이용 혐의로 상장사 임원과 사모펀드 운용사 임원, 전업투자자 등 11명의 자택과 근무지 약 20곳을 압수수색했다. 증권선물위원회는 부당이득의 은닉과 유출을 막기 위해</content:encoded>
+    </item>
+    <item>
+      <title>성호전자 미공개 정보로 200억대 차익 혐의…11명 조사</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=396096</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=396096</guid>
+      <pubDate>2026-12-02T16:59:50.000Z</pubDate>
+      <content:encoded>코스닥 상장사 성호전자의 기업 인수 관련 미공개 정보를 이용해 200억원대 부당이득을 취한 혐의로 회사 임원과 사모펀드(PEF) 운용사 임원 등이 금융당국의 조사를 받고 있다. 이들은 미공개 정보를 주식 거래에 이용하고 가족과 대학 동문 등에게도 전달한 혐의를 받는다.금융위원회·금융감독원·한국거래소로 구성된 주가조작 근절 합동대응단은 2일 자본시장법상 미공개 중요정보 이용 혐의로 상장사 임원과 사모펀드 운용사 임원, 전업투자자 등 11명의 자택과 근무지 약 20곳을 압수수색했다. 증권선물위원회는 부당이득의 은닉과 유출을 막기 위해</content:encoded>
+    </item>
+    <item>
+      <title>‘친한’ 안상훈 “한동훈, 복당 후 전대 출마 의사…즉시 판 바뀔 것”</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=396101</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=396101</guid>
+      <pubDate>2026-12-02T17:12:38.000Z</pubDate>
+      <content:encoded>안상훈 국민의힘 의원은 2일 한동훈 무소속 의원이 국민의힘에 복당한 후 차기 전당대회에 출마할 의사가 있다고 전했다.친한(친한동훈)계인 안 의원은 이날 YTN 라디오 《장성철의 뉴스명당》 인터뷰에서 ‘한 의원의 계획은 가처분 인용을 받고 당에 들어와 전당대회에 출마하는 것이냐’는 질문에 “그런 생각을 갖고 있다”고 답했다.안 의원은 “장동혁 국민의힘 대표가 (임기) 끝까지 있는다고 해도 (내년) 8월”이라며 “전당대회 피선거권을 갖추려면 6개월 동안 책임당원으로서 당비를 내야 한다. 역산해보면 지금 시간이 별로 없다”고 말했다.그는</content:encoded>
+    </item>
+    <item>
+      <title>‘친한’ 안상훈 “한동훈, 복당 후 전대 출마 의사…즉시 판 바뀔 것”</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=396101</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=396101</guid>
+      <pubDate>2026-12-02T17:12:38.000Z</pubDate>
+      <content:encoded>안상훈 국민의힘 의원은 2일 한동훈 무소속 의원이 국민의힘에 복당한 후 차기 전당대회에 출마할 의사가 있다고 전했다.친한(친한동훈)계인 안 의원은 이날 YTN 라디오 《장성철의 뉴스명당》 인터뷰에서 ‘한 의원의 계획은 가처분 인용을 받고 당에 들어와 전당대회에 출마하는 것이냐’는 질문에 “그런 생각을 갖고 있다”고 답했다.안 의원은 “장동혁 국민의힘 대표가 (임기) 끝까지 있는다고 해도 (내년) 8월”이라며 “전당대회 피선거권을 갖추려면 6개월 동안 책임당원으로서 당비를 내야 한다. 역산해보면 지금 시간이 별로 없다”고 말했다.그는</content:encoded>
+    </item>
+    <item>
+      <title>[익산·군산 24시] 익산시, 지방소멸 대응 능력 빛나…30억 원 기금 확보</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=396044</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=396044</guid>
+      <pubDate>2026-12-02T17:19:07.000Z</pubDate>
+      <content:encoded>익산시가 지방소멸 위기를 극복하기 위해 추진해 온 인구 활력 정책의 성과를 인정받아 정부 평가에서 최고 등급을 차지했다. 전북자치도 익산시는 2027년 지방소멸대응기금 투자계획 평가에서 최우수 등급을 확정받아 30억 원을 확보했다고 2일 밝혔다. 2022년 기금 도입 이후 내년까지 누적 확보액은 총 142억 원에 달한다.이번 평가에서 높은 점수를 받은 배경에는 지역 특성을 반영한 실효성 있는 사업 추진이 자리하고 있다. 그동안 시는 청년 창업과 주거 안정, 노인 일자리, 돌봄, 기업 금융지원 등 7개 핵심 사업을 통해 인구 유입과</content:encoded>
+    </item>
+    <item>
+      <title>[남해 24시] 바다 조망을 공공자산으로…남해군, 경관행정 대통령상 수상</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=396030</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=396030</guid>
+      <pubDate>2026-12-02T17:20:32.000Z</pubDate>
+      <content:encoded>경남 남해군이 2일 국토교통부와 국토연구원이 주최하는 ‘2026 대한민국 국토대전’에서 최고상인 대통령상을 받았다.수상작은 경관행정 부문 ‘바다가 가려지면, 남해가 사라진다 - 30년의 경험을 제도로 만든 남해군 해안조망 경관행정’이다. 남해군은 지난 30년간 해안조망과 공공경관을 보전하기 위해 추진해 온 경관행정의 성과를 인정받았다.대한민국 국토대전은 국토·도시·경관 분야의 우수사례를 발굴하는 대표 행사다. 남해군은 해안경관을 공공자산으로 인식하고 이를 제도와 현장 행정으로 지켜온 점에서 높은 평가를 받았다.남해군은 204㎞에 이</content:encoded>
+    </item>
+    <item>
+      <title>전남광주시, 정책자문관·특보 26명 위촉 추진…비판 잇따르는 까닭</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=396033</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=396033</guid>
+      <pubDate>2026-12-02T17:21:16.000Z</pubDate>
+      <content:encoded>전남광주통합특별시가 추진하고 있는 정책자문관과 특별보좌관 운영을 두고 적지 않게 시끄럽다. 대규모 숫자 뿐만 아니라 기존 정무보좌진과의 기능 중복 우려와 운영 기준 미비 등이 비판의 주된 이유다. 전남광주시는 조직의 신설이 아니라 옛 광주시와 전남도의 정책자문제도를 일원화하기 위해 조례안을 마련했다는 입장이다.지역정가 일각에선 민형배 시장과 가까운 일부 인사들의 우회 입성 통로로 변질돼 ‘선거 보은성 위인설관(爲人設官)’이 될수 있다는 우려가 나오고 있다. 특히 비상근·무보수 명예직에서 월 최대 200만원의 보상금을 지급하는 조례안</content:encoded>
+    </item>
+    <item>
+      <title>[대구 24시] 임효신 시의원, 개정 자전거법 시행 앞두고 ‘픽시자전거’ 안전관리 강화 촉구</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=396027</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=396027</guid>
+      <pubDate>2026-12-02T17:22:31.000Z</pubDate>
+      <content:encoded>내년 개정 자전거법 시행을 앞두고 대구시의회에서 브레이크 없는 ‘픽시자전거’의 안전관리 대책 마련을 촉구하는 목소리가 나왔다.대구시가 임효신 대구시의원에게 제출한 자료에 따르면 지난해 9월부터 11월까지 대구에서 제동장치를 장착하지 않은 픽시자전거 적발 건수는 총 83건이었다. 이 가운데 2011~2014년생의 적발 건수는 75건으로 전체의 90.4%를 차지했다. 당시 초등학생 연령대인 2013~2014년생의 적발 건수도 28건에 달했다.경찰 적발 현황을 보면 북부경찰서가 38건, 성서경찰서 15건, 강북경찰서 14건으로 전체 80</content:encoded>
+    </item>
+    <item>
+      <title>통합 LCC 본사 유치로 들썩이는 부산…연간 수 조원대 파급효과 기대</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=396058</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=396058</guid>
+      <pubDate>2026-12-02T17:24:47.000Z</pubDate>
+      <content:encoded>내년 3월 출범하는 통합 저비용항공사(LCC) 본사의 부산행이 확정되면서 부산이 들썩이고 있다. 통합 LCC는 진에어가 에어부산과 에어서울을 흡수합병하는 방식으로 출범한다. 연간 최소 수 조원에 달하는 경제 파급효과가 나타날 것이란 분석이 나온다. 부산시 등에 따르면 부산시와 한진그룹은 최근 내년 3월 출범하는 통합 LCC 본사를 부산에 두기로 합의했다. 이들은 남부권 항공 거점 구축과 지역 항공산업 발전을 위해 긴밀히 협력하기로 했다.내년 2월 합병 의결을 위한 임시 주주총회가 열릴 계획이다. 이후 관련법에 따라 주식 매수 청구권</content:encoded>
+    </item>
+    <item>
+      <title>고위험음주율 상승세 꺾인 김해, 인제대와 음주폐해 예방사업 확대</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=396046</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=396046</guid>
+      <pubDate>2026-12-02T17:28:46.000Z</pubDate>
+      <content:encoded>경남 김해시에서 수년간 이어진 고위험음주율 상승세가 지난해 꺾였다. 김해시는 음주폐해를 줄이기 위해 공원과 광장을 금주구역으로 지정해 왔다. 올해는 금주구역을 추가로 지정하기 위해 주민 의견을 받고 있다. 김해시보건소와 인제대학교가 진행하는 고3 학생 대상 음주폐해 예방교육도 지난해 고교 2곳에서 올해 김해 동부권 고교 4곳으로 확대한다.질병관리청 지역사회건강조사에 따르면 2021년 김해시의 월간음주율은 58.2%, 고위험음주율은 11.5%였다. 이는 경남의 월간음주율 55.1%와 고위험음주율 11.2%를 웃돌았다.김해시는 2021</content:encoded>
+    </item>
+    <item>
+      <title>[전북 24시] 전국원전동맹, 원자력안전교부세 신설 공동 대응 지속</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=396053</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=396053</guid>
+      <pubDate>2026-12-02T17:35:00.000Z</pubDate>
+      <content:encoded>전국원전 인근지역 동맹 행정협의회(이하 전국원전동맹)는 원자력 안전 교부세 신설을 위해 공동 대응을 지속해 나가기로 했다. 전국원전동맹은 최근 서울에서 회원 지자체 단체장 등이 참석한 가운데 2026년 정례회를 개최하고 2027년도 본예산 확정 및 경북 영양군 신규 회원 가입안 등을 심의했다. 이어 제5대 회장 지자체로는 부산 해운대구를, 부회장 지자체로는 울산 북구와 경북 봉화군을 각각 선출했다. 또 2년간 회장을 지낸 권익현 부안군수의 이임식과 신임 김성수 회장의 취임식이 열렸다. 권익현 군수는 재임 기간 회원 지자체의 의견을</content:encoded>
+    </item>
+    <item>
+      <title>이천우, 서울시체육회장 출마 선언 “현장 목소리가 결정되는 서울체육 만들 것”</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=396097</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=396097</guid>
+      <pubDate>2026-12-02T17:35:43.000Z</pubDate>
+      <content:encoded>이천우 전 서울특별시유도회장이 2일 제36대 서울특별시체육회장 선거 출마를 공식 선언했다. 이 출마예정자는 이날 발표한 출마선언문에서 ‘현장의 목소리가 결정이 되는 서울체육’과 ‘진심으로 듣고, 변화로 답하다’를 핵심 기치로 내걸며 서울체육의 새로운 변화를 다짐했다. 유도 8단으로 지난 50여 년간 체육인의 길을 걸어온 그는 서울특별시유도회장과 서울특별시체육회 종목단체회장협의회장, 서울특별시체육회 감사, 대한체육회 인권경영위원회 부위원장 등을 두루 역임하며 현장과 행정을 폭넓게 경험했다. 또한 용인대학교 총학생회장을 거쳐 용인대 경</content:encoded>
+    </item>
+    <item>
+      <title>이천우, 서울시체육회장 출마 선언 “현장 목소리가 결정되는 서울체육 만들 것”</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=396097</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=396097</guid>
+      <pubDate>2026-12-02T17:35:43.000Z</pubDate>
+      <content:encoded>이천우 전 서울특별시유도회장이 2일 제36대 서울특별시체육회장 선거 출마를 공식 선언했다. 이 출마예정자는 이날 발표한 출마선언문에서 ‘현장의 목소리가 결정이 되는 서울체육’과 ‘진심으로 듣고, 변화로 답하다’를 핵심 기치로 내걸며 서울체육의 새로운 변화를 다짐했다. 유도 8단으로 지난 50여 년간 체육인의 길을 걸어온 그는 서울특별시유도회장과 서울특별시체육회 종목단체회장협의회장, 서울특별시체육회 감사, 대한체육회 인권경영위원회 부위원장 등을 두루 역임하며 현장과 행정을 폭넓게 경험했다. 또한 용인대학교 총학생회장을 거쳐 용인대 경</content:encoded>
+    </item>
+    <item>
+      <title>핀플루언서의 배신…코인 투자법 악용해 시세조종 혐의</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=396104</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=396104</guid>
+      <pubDate>2026-12-02T17:36:04.000Z</pubDate>
+      <content:encoded>유튜브에서 가상자산 투자기법을 소개해 온 핀플루언서가 자신이 알려준 매매기법을 역이용해 시세를 조종한 혐의로 금융당국에 적발됐다. 투자자들이 매수 시점으로 판단할 만한 신호를 인위적으로 만들어 가격 상승을 유도한 뒤 차익을 챙긴 혐의다.금융위원회는 2일 정례회의를 열고 해당 사건을 포함한 가상자산 시세조종 사건 2건의 혐의자를 수사기관에 통보하기로 의결했다. 핀플루언서는 금융(Finance)과 인플루언서(Influencer)의 합성어로, 온라인에서 금융·투자 정보를 제공하며 영향력을 행사하는 사람을 뜻한다.금융당국에 따르면, 가상자</content:encoded>
+    </item>
+    <item>
+      <title>핀플루언서의 배신…코인 투자법 악용해 시세조종 혐의</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=396104</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=396104</guid>
+      <pubDate>2026-12-02T17:36:04.000Z</pubDate>
+      <content:encoded>유튜브에서 가상자산 투자기법을 소개해 온 핀플루언서가 자신이 알려준 매매기법을 역이용해 시세를 조종한 혐의로 금융당국에 적발됐다. 투자자들이 매수 시점으로 판단할 만한 신호를 인위적으로 만들어 가격 상승을 유도한 뒤 차익을 챙긴 혐의다.금융위원회는 2일 정례회의를 열고 해당 사건을 포함한 가상자산 시세조종 사건 2건의 혐의자를 수사기관에 통보하기로 의결했다. 핀플루언서는 금융(Finance)과 인플루언서(Influencer)의 합성어로, 온라인에서 금융·투자 정보를 제공하며 영향력을 행사하는 사람을 뜻한다.금융당국에 따르면, 가상자</content:encoded>
+    </item>
+    <item>
+      <title>[인천 24시] 인천시, 5개 핵심 철도사업 반영 총력전</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=396111</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=396111</guid>
+      <pubDate>2026-12-02T17:43:13.000Z</pubDate>
+      <content:encoded>인천시가 제5차 국가철도망 구축계획에 인천의 핵심 철도사업이 반영될 수 있도록 총력을 기울인다.2일 인천시에 따르면, 국토교통부는 오는 4일 국가철도공단에서 ‘제5차 국가철도망 구축계획(2026~2035) 공청회’를 개최한다. 국가 철도정책의 중장기 방향과 주요 사업계획을 공개하고 전문가와 국민의 의견을 듣는 절차다.인천시는 수도권광역급행철도(GTX)-D Y자 노선과 GTX-E 노선, 대장홍대선 청라 연장, 인천발 KTX 인천공항 연장, 인천신항선 등 5개 핵심 노선을 제5차 국가철도망 구축계획에 반영해 달라고 건의한 상태다. 이</content:encoded>
+    </item>
+    <item>
+      <title>“다수파·소수파 언제든 뒤바뀐다”…서울중앙지법 판사들, 與 탄핵 추진에 경고장</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=396114</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=396114</guid>
+      <pubDate>2026-12-02T18:26:41.000Z</pubDate>
+      <content:encoded>서울중앙지법 단독판사들이 오는 7일 판사회의를 열고 더불어민주당의 조희대 대법원장 탄핵 추진에 대한 입장을 논의한다. 전국 최대 법원의 일선 판사들이 집단 의견을 낼지 주목된다.2일 법조계에 따르면 서울중앙지법 단독판사들은 이날 오전 직급별 판사회의 소집을 요청했고, 내규상 판사회의 소집 요건인 구성원 5분의 1 이상의 동의를 얻었다. 소집 요구 메일을 받은 단독판사는 98명으로, 최소 20명 이상이 뜻을 함께한 셈이다. 회의는 7일 오후 1시 서울중앙지법 동관 4층 중회의실에서 열린다. 같은 날 부장판사들도 161명 가운데 33명</content:encoded>
+    </item>
+    <item>
+      <title>“다수파·소수파 언제든 뒤바뀐다”…서울중앙지법 판사들, 與 탄핵 추진에 경고장</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=396114</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=396114</guid>
+      <pubDate>2026-12-02T18:26:41.000Z</pubDate>
+      <content:encoded>서울중앙지법 단독판사들이 오는 7일 판사회의를 열고 더불어민주당의 조희대 대법원장 탄핵 추진에 대한 입장을 논의한다. 전국 최대 법원의 일선 판사들이 집단 의견을 낼지 주목된다.2일 법조계에 따르면 서울중앙지법 단독판사들은 이날 오전 직급별 판사회의 소집을 요청했고, 내규상 판사회의 소집 요건인 구성원 5분의 1 이상의 동의를 얻었다. 소집 요구 메일을 받은 단독판사는 98명으로, 최소 20명 이상이 뜻을 함께한 셈이다. 회의는 7일 오후 1시 서울중앙지법 동관 4층 중회의실에서 열린다. 같은 날 부장판사들도 161명 가운데 33명</content:encoded>
+    </item>
+    <item>
+      <title>“저주의 망언” “배신자의 말로”…‘李, 尹 닮아가’ 유시민에 격앙된 與</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=396126</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=396126</guid>
+      <pubDate>2026-12-02T23:57:52.000Z</pubDate>
+      <content:encoded>유시민 작가가 “이재명 대통령은 윤석열 전 대통령을 닮아가고 있다” “최민희 더불어민주당 수석최고위원 징계는 숙청이고 민주당이 망해가는 증상” 등 연일 강도 높은 발언을 쏟아내자 여당 의원들의 반발이 이어지고 있다. 친명(親이재명)계 민주당 의원들은 유 작가의 발언을 “저주의 망언” “배신자의 말로”로 규정하며 맞받았다. 다만 친청(親정청래)계 일각에선 최 최고위원 징계의 절차적 문제를 지적하며 유 작가의 발언에 일부 동조하는 모습도 보였다.이건태 민주당 의원은 2일 민주당 유튜브 채널 《민티07》에서 유 작가의 발언을 조목조목 반</content:encoded>
+    </item>
+    <item>
+      <title>“저주의 망언” “배신자의 말로”…‘李, 尹 닮아가’ 유시민에 격앙된 與</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=396126</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=396126</guid>
+      <pubDate>2026-12-02T23:57:52.000Z</pubDate>
+      <content:encoded>유시민 작가가 “이재명 대통령은 윤석열 전 대통령을 닮아가고 있다” “최민희 더불어민주당 수석최고위원 징계는 숙청이고 민주당이 망해가는 증상” 등 연일 강도 높은 발언을 쏟아내자 여당 의원들의 반발이 이어지고 있다. 친명(親이재명)계 민주당 의원들은 유 작가의 발언을 “저주의 망언” “배신자의 말로”로 규정하며 맞받았다. 다만 친청(親정청래)계 일각에선 최 최고위원 징계의 절차적 문제를 지적하며 유 작가의 발언에 일부 동조하는 모습도 보였다.이건태 민주당 의원은 2일 민주당 유튜브 채널 《민티07》에서 유 작가의 발언을 조목조목 반</content:encoded>
+    </item>
+    <item>
+      <title>‘825조’ 내년도 슈퍼예산, 제시간에 국회 문턱 넘었다</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=396132</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=396132</guid>
+      <pubDate>2026-12-03T00:34:00.000Z</pubDate>
+      <content:encoded>국회가 825조원 규모의 내년도 예산안을 법정 처리 기한 마지막 날인 2일 처리했다. 올해 예산안 대비 97조1000억원 증가했고, 당초 정부 예산안보다 4조1000억원 증액됐다. 여야는 최대 쟁점이던 미래대응기금을 신설하되 일부를 국채 상환 및 지방재정 지원에 투입하기로 했다. 또 정부의 자체 변경 한도를 30%에서 20%로 줄이기로 합의했다.국회는 이날 오후 본회의를 열고 이재명 정부 두 번째 본예산안과 예산 부수 법안을 여야 합의로 통과시켰다. 정부안 820조9000억원에서 6조2000억원을 감액하고 10조3000억원을 증액해</content:encoded>
+    </item>
+    <item>
+      <title>‘825조’ 내년도 슈퍼예산, 제시간에 국회 문턱 넘었다</title>
+      <link>https://www.sisajournal.com/news/articleView.html?idxno=396132</link>
+      <guid>https://www.sisajournal.com/news/articleView.html?idxno=396132</guid>
+      <pubDate>2026-12-03T00:34:00.000Z</pubDate>
+      <content:encoded>국회가 825조원 규모의 내년도 예산안을 법정 처리 기한 마지막 날인 2일 처리했다. 올해 예산안 대비 97조1000억원 증가했고, 당초 정부 예산안보다 4조1000억원 증액됐다. 여야는 최대 쟁점이던 미래대응기금을 신설하되 일부를 국채 상환 및 지방재정 지원에 투입하기로 했다. 또 정부의 자체 변경 한도를 30%에서 20%로 줄이기로 합의했다.국회는 이날 오후 본회의를 열고 이재명 정부 두 번째 본예산안과 예산 부수 법안을 여야 합의로 통과시켰다. 정부안 820조9000억원에서 6조2000억원을 감액하고 10조3000억원을 증액해</content:encoded>
     </item>
   </channel>
 </rss>
