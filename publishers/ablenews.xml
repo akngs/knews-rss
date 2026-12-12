@@ -1,9 +1,9 @@
 <rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>에이블뉴스 - 오피니언</title>
-    <link>https://www.ablenews.co.kr/rss/S1N2.xml</link>
-    <description>에이블뉴스 - 오피니언</description>
-    <lastBuildDate>2026-12-11T12:59:35.501Z</lastBuildDate>
+    <title>에이블뉴스 - 정치/정책</title>
+    <link>https://www.ablenews.co.kr/rss/S1N11.xml</link>
+    <description>에이블뉴스 - 정치/정책</description>
+    <lastBuildDate>2026-12-12T13:06:00.501Z</lastBuildDate>
     <item>
       <title>장애인공단, 지역사회 중증장애인 25명과 한국민속촌서 문화 체험활동 진행</title>
       <link>https://www.ablenews.co.kr/news/articleView.html?idxno=234362</link>
@@ -544,13 +544,6 @@
       <content:encoded>우리는 과연 지금 자유로운 사회에 살고 있는가? 누구나 인간으로서 존엄하며 자유롭고 평등한 권리를 가지고 있다고 말하는 이 사회에서, 장애인은 얼마나 자유로운 존재로 살아가고 있는 것인가? 누군가에게는 너무도 평범한 출근길이 장애인에게는 하루를 건 투쟁이 되고, 누군가에게는 당연한 주거의 선택이 장애인에게는 허락받아야 할 일이 되고 있다.누구를 만나고, 어디에서 살아가며, 어떤 일을 하고 싶은지 결정하는 인간의 기본적인 권리조차 장애인에게는 종종 보호와 안전이라는 이름 아래 제한되고 있다. 더욱 안타까운 것은 이러한 현실을 우리 사</content:encoded>
     </item>
     <item>
-      <title>장애계·유엔, &apos;AI 시대, 장애인의 권리는 누가 어떻게 보장할 것인가?&apos; 논의</title>
-      <link>https://www.ablenews.co.kr/news/articleView.html?idxno=235187</link>
-      <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=235187</guid>
-      <pubDate>2026-12-09T09:00:00.000Z</pubDate>
-      <content:encoded>【에이블뉴스 이슬기 기자】인공지능(AI)이 일상생활은 물론 교육과 고용, 의료와 돌봄 등 사회 전반을 빠르게 변화시키고 있다. AI는 장애인의 정보 접근과 의사소통을 돕고 자립생활과 사회참여를 확대할 수 있는 가능성을 열어 주지만, AI가 학습하는 데이터와 알고리즘에 장애인의 다양한 특성이 충분히 반영되지 않는다면 새로운 차별과 배제로 이어질 수 있다.AI가 장애인을 차별한다면 책임은 누구에게 있고 방지할 수 있는 방안은 없을까? AI 기술과 정책을 만드는 과정에 장애인의 목소리는 충분히 반영되고 있을까?한국장애인단체총연맹(한국장총</content:encoded>
-    </item>
-    <item>
       <title>소리샘청각장애인학습지원센터, 청각장애인 자격증 교육 취득률 75% 달성</title>
       <link>https://www.ablenews.co.kr/news/articleView.html?idxno=235190</link>
       <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=235190</guid>
@@ -563,6 +556,13 @@
       <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=235188</guid>
       <pubDate>2026-12-09T09:00:00.000Z</pubDate>
       <content:encoded>【에이블뉴스 이슬기 기자】밀알복지재단 브릿지온 아르떼·앙상블이 지난 3일 세계 장애인의 날을 기념해 SC제일은행 본점에서 장애인 문화예술 행사를 펼쳤다.밀알복지재단과 SC제일은행은 임직원과 고객이 발달장애 예술인의 작품과 음악을 접하고, 예술인에게 직접 작품 이야기를 들을 수 있도록 이번 행사를 마련했다. 이날 브릿지온 아르떼 소속 김성찬·최석원 작가는 도슨트로 나서 관람객에게 자신의 작품을 소개했다. 두 작가는 각자 어떤 과정을 거쳐 그림을 완성했는지 들려주고 작품에 담긴 메시지 전했다.브릿지온 앙상블 단원 정건희(키보드), 차지</content:encoded>
+    </item>
+    <item>
+      <title>장애계·유엔, &apos;AI 시대, 장애인의 권리는 누가 어떻게 보장할 것인가?&apos; 논의</title>
+      <link>https://www.ablenews.co.kr/news/articleView.html?idxno=235187</link>
+      <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=235187</guid>
+      <pubDate>2026-12-09T09:00:00.000Z</pubDate>
+      <content:encoded>【에이블뉴스 이슬기 기자】인공지능(AI)이 일상생활은 물론 교육과 고용, 의료와 돌봄 등 사회 전반을 빠르게 변화시키고 있다. AI는 장애인의 정보 접근과 의사소통을 돕고 자립생활과 사회참여를 확대할 수 있는 가능성을 열어 주지만, AI가 학습하는 데이터와 알고리즘에 장애인의 다양한 특성이 충분히 반영되지 않는다면 새로운 차별과 배제로 이어질 수 있다.AI가 장애인을 차별한다면 책임은 누구에게 있고 방지할 수 있는 방안은 없을까? AI 기술과 정책을 만드는 과정에 장애인의 목소리는 충분히 반영되고 있을까?한국장애인단체총연맹(한국장총</content:encoded>
     </item>
     <item>
       <title>대한장애인체육회, 국내 체육단체 최초 ISMS-P 인증 획득</title>
@@ -656,18 +656,18 @@
       <content:encoded>밀알복지재단이 최근 ‘제12회 일상 속의 장애인-스토리텔링 공모전’을 진행했다. 스토리텔링공모전은 ‘일상 속의 장애인’을 주제로 장애인과 비장애인이 일상 속에서 경험한 장애와 관련된 경험을 나누고, 장애에 대한 이해와 공감을 넓히기 위해 마련됐다. 올해 공모전은 지난 7월 1일부터 8월 21일까지 성인 부문과 아동·청소년 부문으로 나눠 진행됐다. 총 1022편의 작품이 접수됐으며, 심사를 거쳐 성인 부문 23편, 아동·청소년 부문 24편 등 총 47편이 수상작으로 선정됐다. 입상작 중 대상 2편, 최우수상 4편, 우수상 8편 등 총</content:encoded>
     </item>
     <item>
-      <title>연구소 &apos;2026 장애인 인권 디딤돌·걸림돌 판결 선정 보고회&apos; 18일 개최</title>
-      <link>https://www.ablenews.co.kr/news/articleView.html?idxno=235212</link>
-      <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=235212</guid>
-      <pubDate>2026-12-10T09:00:00.000Z</pubDate>
-      <content:encoded>【에이블뉴스 이슬기 기자】장애우권익문제연구소가 오는 18일 오후 2시부터 서울 여의도 이룸센터 누리홀에서 ‘2026 장애인 인권 디딤돌·걸림돌 판결 선정 보고회’를 개최한다.보고회는 보건복지부와 법무법인(유한) 태평양, 재단법인 동천, 대한변호사협회의 후원을 받아 진행된다.올해의 수집·분석 대상 판결은 2025년 1월부터 12월까지 선고된 장애 관련 판결로 총 3319건을 수집해 선별했고 장애⋅인권⋅법률 전문가로 구성된 선정위원 8인이 세 차례 회의를 거쳐 디딤돌 판결 9건, 걸림돌 판결 3건, 주목할 판결 6건 총 18개의 판결을</content:encoded>
-    </item>
-    <item>
       <title>‘제12회 일상 속의 장애인-스토리텔링 공모전’ 수상작 소개-1</title>
       <link>https://www.ablenews.co.kr/news/articleView.html?idxno=235210</link>
       <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=235210</guid>
       <pubDate>2026-12-10T09:00:00.000Z</pubDate>
       <content:encoded>밀알복지재단이 최근 ‘제12회 일상 속의 장애인-스토리텔링 공모전’을 진행했다. 스토리텔링공모전은 ‘일상 속의 장애인’을 주제로 장애인과 비장애인이 일상 속에서 경험한 장애와 관련된 경험을 나누고, 장애에 대한 이해와 공감을 넓히기 위해 마련됐다. 올해 공모전은 지난 7월 1일부터 8월 21일까지 성인 부문과 아동·청소년 부문으로 나눠 진행됐다. 총 1022편의 작품이 접수됐으며, 심사를 거쳐 성인 부문 23편, 아동·청소년 부문 24편 등 총 47편이 수상작으로 선정됐다. 입상작 중 대상 2편, 최우수상 4편, 우수상 8편 등 총</content:encoded>
+    </item>
+    <item>
+      <title>연구소 &apos;2026 장애인 인권 디딤돌·걸림돌 판결 선정 보고회&apos; 18일 개최</title>
+      <link>https://www.ablenews.co.kr/news/articleView.html?idxno=235212</link>
+      <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=235212</guid>
+      <pubDate>2026-12-10T09:00:00.000Z</pubDate>
+      <content:encoded>【에이블뉴스 이슬기 기자】장애우권익문제연구소가 오는 18일 오후 2시부터 서울 여의도 이룸센터 누리홀에서 ‘2026 장애인 인권 디딤돌·걸림돌 판결 선정 보고회’를 개최한다.보고회는 보건복지부와 법무법인(유한) 태평양, 재단법인 동천, 대한변호사협회의 후원을 받아 진행된다.올해의 수집·분석 대상 판결은 2025년 1월부터 12월까지 선고된 장애 관련 판결로 총 3319건을 수집해 선별했고 장애⋅인권⋅법률 전문가로 구성된 선정위원 8인이 세 차례 회의를 거쳐 디딤돌 판결 9건, 걸림돌 판결 3건, 주목할 판결 6건 총 18개의 판결을</content:encoded>
     </item>
     <item>
       <title>기업의 재고상품이 장애인 일자리로, ‘Beyond CSR 2027’ 세미나 성료</title>
@@ -1020,25 +1020,25 @@
       <content:encoded>【에이블뉴스 이슬기 기자】시각예술가 박미가 오는 14일부터 24일까지 서울스퀘어 별관 5층 모두미술공간에서 개인전 &apos;머물렀다가 흩어지는&apos;을 개최한다.이번 전시는 한국장애인문화예술원 창작활성화 지원사업에 선정돼 마련된 전시로, 작가가 경험하는 시각적 풍경을 점자와 다양한 재료의 물성을 통해 풀어낸다.박미는 시각의 변화 이후 ‘본다는 것’의 의미를 지속적으로 탐구해 왔다. 눈앞에 펼쳐지는 희미한 형상과 모호한 경계, 빛과 어둠 사이에서 변화하는 감각을 회화와 입체 작업으로 표현한다. 작가에게 시각의 변화는 세계를 인식하는 방식을 새롭게</content:encoded>
     </item>
     <item>
+      <title>실로암시각장복, 점자 문서 제작 프로그램 &apos;실로암브레일 Pro 3.0&apos; 출시</title>
+      <link>https://www.ablenews.co.kr/news/articleView.html?idxno=235252</link>
+      <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=235252</guid>
+      <pubDate>2026-12-11T12:55:00.000Z</pubDate>
+      <content:encoded>【에이블뉴스 이슬기 기자】실로암시각장애인복지관이 점자 문서 제작 프로그램 ‘실로암브레일 Pro 3.0’을 출시했다고 11일 밝혔다.2018년 ‘실로암브레일 Pro 2’ 출시 이후 꾸준한 업데이트를 거쳐 8년 만에 선보이는 전면 개편판으로, 이번 버전은 화면 구성과 사용 방식을 개선하고 점자 문서 제작 기능을 강화했다.‘실로암브레일’은 일반 글자로 작성된 문서를 점자로 변환하고 점자 문서의 편집과 인쇄를 지원하는 윈도우용 점역 프로그램이다. 점자 자료 제작자는 이 프로그램을 활용해 교육자료와 생활정보 등 다양한 문서를 점자로 제작할</content:encoded>
+    </item>
+    <item>
+      <title>실로암시각장복, 점자 문서 제작 프로그램 &apos;실로암브레일 Pro 3.0&apos; 출시</title>
+      <link>https://www.ablenews.co.kr/news/articleView.html?idxno=235252</link>
+      <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=235252</guid>
+      <pubDate>2026-12-11T12:55:00.000Z</pubDate>
+      <content:encoded>【에이블뉴스 이슬기 기자】실로암시각장애인복지관이 점자 문서 제작 프로그램 ‘실로암브레일 Pro 3.0’을 출시했다고 11일 밝혔다.2018년 ‘실로암브레일 Pro 2’ 출시 이후 꾸준한 업데이트를 거쳐 8년 만에 선보이는 전면 개편판으로, 이번 버전은 화면 구성과 사용 방식을 개선하고 점자 문서 제작 기능을 강화했다.‘실로암브레일’은 일반 글자로 작성된 문서를 점자로 변환하고 점자 문서의 편집과 인쇄를 지원하는 윈도우용 점역 프로그램이다. 점자 자료 제작자는 이 프로그램을 활용해 교육자료와 생활정보 등 다양한 문서를 점자로 제작할</content:encoded>
+    </item>
+    <item>
       <title>시각예술가 박미 개인전 &apos;머물렀다가 흩어지는&apos; 모두미술공간서 개최</title>
       <link>https://www.ablenews.co.kr/news/articleView.html?idxno=235253</link>
       <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=235253</guid>
       <pubDate>2026-12-11T12:55:00.000Z</pubDate>
       <content:encoded>【에이블뉴스 이슬기 기자】시각예술가 박미가 오는 14일부터 24일까지 서울스퀘어 별관 5층 모두미술공간에서 개인전 &apos;머물렀다가 흩어지는&apos;을 개최한다.이번 전시는 한국장애인문화예술원 창작활성화 지원사업에 선정돼 마련된 전시로, 작가가 경험하는 시각적 풍경을 점자와 다양한 재료의 물성을 통해 풀어낸다.박미는 시각의 변화 이후 ‘본다는 것’의 의미를 지속적으로 탐구해 왔다. 눈앞에 펼쳐지는 희미한 형상과 모호한 경계, 빛과 어둠 사이에서 변화하는 감각을 회화와 입체 작업으로 표현한다. 작가에게 시각의 변화는 세계를 인식하는 방식을 새롭게</content:encoded>
-    </item>
-    <item>
-      <title>실로암시각장복, 점자 문서 제작 프로그램 &apos;실로암브레일 Pro 3.0&apos; 출시</title>
-      <link>https://www.ablenews.co.kr/news/articleView.html?idxno=235252</link>
-      <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=235252</guid>
-      <pubDate>2026-12-11T12:55:00.000Z</pubDate>
-      <content:encoded>【에이블뉴스 이슬기 기자】실로암시각장애인복지관이 점자 문서 제작 프로그램 ‘실로암브레일 Pro 3.0’을 출시했다고 11일 밝혔다.2018년 ‘실로암브레일 Pro 2’ 출시 이후 꾸준한 업데이트를 거쳐 8년 만에 선보이는 전면 개편판으로, 이번 버전은 화면 구성과 사용 방식을 개선하고 점자 문서 제작 기능을 강화했다.‘실로암브레일’은 일반 글자로 작성된 문서를 점자로 변환하고 점자 문서의 편집과 인쇄를 지원하는 윈도우용 점역 프로그램이다. 점자 자료 제작자는 이 프로그램을 활용해 교육자료와 생활정보 등 다양한 문서를 점자로 제작할</content:encoded>
-    </item>
-    <item>
-      <title>실로암시각장복, 점자 문서 제작 프로그램 &apos;실로암브레일 Pro 3.0&apos; 출시</title>
-      <link>https://www.ablenews.co.kr/news/articleView.html?idxno=235252</link>
-      <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=235252</guid>
-      <pubDate>2026-12-11T12:55:00.000Z</pubDate>
-      <content:encoded>【에이블뉴스 이슬기 기자】실로암시각장애인복지관이 점자 문서 제작 프로그램 ‘실로암브레일 Pro 3.0’을 출시했다고 11일 밝혔다.2018년 ‘실로암브레일 Pro 2’ 출시 이후 꾸준한 업데이트를 거쳐 8년 만에 선보이는 전면 개편판으로, 이번 버전은 화면 구성과 사용 방식을 개선하고 점자 문서 제작 기능을 강화했다.‘실로암브레일’은 일반 글자로 작성된 문서를 점자로 변환하고 점자 문서의 편집과 인쇄를 지원하는 윈도우용 점역 프로그램이다. 점자 자료 제작자는 이 프로그램을 활용해 교육자료와 생활정보 등 다양한 문서를 점자로 제작할</content:encoded>
     </item>
     <item>
       <title>주유소 개방화장실 중 장애인 화장실이 거의 없어요</title>

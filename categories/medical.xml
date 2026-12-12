@@ -3,77 +3,7 @@
     <title>동아일보 - 의학과학</title>
     <link>https://rss.donga.com/science.xml</link>
     <description>동아일보 - 의학과학</description>
-    <lastBuildDate>2026-12-11T12:59:39.042Z</lastBuildDate>
-    <item>
-      <title>[단독]인터넷 노출 제어 시스템 6500개… ‘해킹 먹잇감’ 우려</title>
-      <link>https://www.donga.com/news/Economy/article/all/20261210/135179665/2</link>
-      <guid>https://www.donga.com/news/Economy/article/all/20261210/135179665/2</guid>
-      <pubDate>2026-12-11T00:30:00.000Z</pubDate>
-      <content:encoded>&lt;img src=&apos;https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/10/135181217.1.jpg&apos; align=&apos;left&apos; vspace=&apos;10&apos; hspace=&apos;10&apos;&gt;국내 기업들이 공장이나 발전소 제어·관리에 사용하는 서버와 통신장비 시스템 가운데 6500여 개가 외부 인터넷에 노출된 것으로 나타났다. 외부 노출 규모가 미국에 이어 세계에서 두 번째로 많다. 특히 외부에 노출된 시스템 중 절반 이상에서 실제로 해킹에 악용된 ‘취약점 신호’도 포착됐다. 최근 LG에너지솔루션이 사이버 공격으로 15개 공장 가동을 일시 중단하는 등 해킹 위협이 제조 현장으로 확산되는 가운데 산업시설 보안 관리가 시급하다는 지적이 나온다.● 외부로 노출된 한국 산업시스템10일 본보가 미국 사이버보안 기업 센시스로부터 확보한 자료에 따르면, 9일 기준 국내 산업설비 제어·관리 시스템 중 6587개가 외부 인터넷에 노출된 것으로 확인됐다. 미국(2만4215개)에 이은 세계 2위로, 중국(3361개)과 독일(3352개)의 약 2배, 일본(2595개)의 약 2.5배에 달한다. 전 세계 노출 시스템 8만3841개 중 약 8%가 한국에서 발견됐다. 공장이나 발전소의 기계와</content:encoded>
-    </item>
-    <item>
-      <title>메타 AI비서 ‘뮤즈’ 국내 출시… 쇼핑-배달-여행 예약 등 대행</title>
-      <link>https://www.donga.com/news/Physical AI/article/all/20261210/135179676/2</link>
-      <guid>https://www.donga.com/news/Physical AI/article/all/20261210/135179676/2</guid>
-      <pubDate>2026-12-11T00:30:00.000Z</pubDate>
-      <content:encoded>&lt;img src=&apos;https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/10/135176910.1.jpg&apos; align=&apos;left&apos; vspace=&apos;10&apos; hspace=&apos;10&apos;&gt;메타가 이용자 대신 쇼핑과 예약을 처리하는 개인 인공지능(AI) 비서 ‘뮤즈(Muse)’를 10일 국내에 출시했다. 11번가, 무신사, 요기요 등 국내외 기업 9곳과 제휴해 상품 주문부터 음식 배달, 여행 예약까지 대신 수행한다. 번거로운 검색과 예약 과정은 AI가 맡되, 돈이 빠져나가는 최종 결제 단계만 이용자가 직접 확인하고 승인하는 구조다. 뮤즈는 이날부터 스마트폰 앱과 웹사이트에서 기본 기능을 무료로 쓸 수 있다. 9월 미국에서 처음 나온 이 서비스는 질문에 답만 하는 챗봇과 달리, 맡긴 일을 계획부터 실행까지 대신하는 ‘AI 에이전트(대리인)’다. 국내에서는 제휴사 서비스와 연동해 상품 가격 비교부터 여행 상품, 배달 음식 추천까지 지원한다. 국내 AI 비서 시장에서는 한국인 창업팀이 10월 내놓은 ‘피클’이 먼저 돌풍을 일으켰다. 앱 분석 서비스 모바일인덱스에 따르면 피클의 월간 활성 이용자(한 달에 한 번 이상 앱을 쓴 사람)는 10월 3만4000여 명에서 지난달 5</content:encoded>
-    </item>
-    <item>
-      <title>전금업-P2P업체 40곳서 최근 2개월간 해킹 47건 발생</title>
-      <link>https://www.donga.com/news/Economy/article/all/20261210/135179678/2</link>
-      <guid>https://www.donga.com/news/Economy/article/all/20261210/135179678/2</guid>
-      <pubDate>2026-12-11T00:30:00.000Z</pubDate>
-      <content:encoded>&lt;img src=&apos;https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/10/135178168.1.jpg&apos; align=&apos;left&apos; vspace=&apos;10&apos; hspace=&apos;10&apos;&gt;간편결제 등 전자금융업체와 온라인투자연계금융(P2P)업체에서 최근 약 2개월간 해킹사고 47건이 발생했다. 이 중 8건은 관리자 계정 등이 탈취돼 회사 자금 60억 원이 무단 이체됐다. 보안 인력과 예산이 부족한 중소 금융사를 중심으로 해킹 공격이 이어지자 금융당국이 대책 마련에 나섰다. 금융위원회는 10일 신진창 부위원장 주재로 ‘중소 금융회사 보안 강화 간담회’를 열고 이 같은 피해 현황과 보안 강화 방안을 발표했다. 금융위에 따르면 9월 말 이후 10일까지 간편결제·전자지급결제대행(PG) 등 전자금융업체 35곳(42건)과 P2P업체 5곳(5건)에서 총 47건의 침해사고가 신고됐다.  전자금융업과 P2P업은 보안 인력과 인프라가 부족한데도 많은 가맹점·투자자의 거래를 중개하고 있어 피해가 잇따르고 있다. 여기에 해킹 수법도 진화하고 있다. 김태훈 금융위 금융안전과장은 “여러 인터넷주소(IP)를 바꿔 공격하거나 차단 임계치에 걸리지 않는 속도로만 접근하는 식으로 해커들의 공격</content:encoded>
-    </item>
-    <item>
-      <title>삼성-구글 협업 AI안경 한미서 정식 출시</title>
-      <link>https://www.donga.com/news/Physical AI/article/all/20261210/135179696/2</link>
-      <guid>https://www.donga.com/news/Physical AI/article/all/20261210/135179696/2</guid>
-      <pubDate>2026-12-11T00:30:00.000Z</pubDate>
-      <content:encoded>&lt;img src=&apos;https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/10/135179074.4.jpg&apos; align=&apos;left&apos; vspace=&apos;10&apos; hspace=&apos;10&apos;&gt;10일 서울 마포구 삼성스토어 홍대점을 찾은 외국인 관광객들이 스마트 글라스 ‘인텔리전트 아이웨어(Intelligent Eyewear)’를 체험하고 있다. 삼성전자와 구글·젠틀몬스터가 협업한 인공지능(AI) 안경인 이 제품은 이날 한국과 미국에서 정식 출시됐다. 국내 판매 가격은 모델에 따라 65만∼70만 원이다</content:encoded>
-    </item>
-    <item>
-      <title>같은 초가공식품인데… 요거트 먹으면 ‘느리게’ 늙고 소시지 먹으면 ‘빠르게’ 늙는다</title>
-      <link>https://www.donga.com/news/It/article/all/20261211/135180005/2</link>
-      <guid>https://www.donga.com/news/It/article/all/20261211/135180005/2</guid>
-      <pubDate>2026-12-11T04:30:00.000Z</pubDate>
-      <content:encoded>&lt;img src=&apos;https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/11/135181416.1.jpg&apos; align=&apos;left&apos; vspace=&apos;10&apos; hspace=&apos;10&apos;&gt;초가공식품이 건강에 해롭다는 사실은 널리 알려져 있지만, 그중에서 특히 노화를 빠르게 앞당기는 식품군이 있다는 사실이 연구를 통해 확인됐다. 햄, 소시지 같은 초가공 동물성 제품이 생체시계를 특히 빠르게 돌려 노화를 앞당기는 주범으로 지목됐다. 벤저민 카츠 미국 버지니아공대 인간발달·가족과학과 교수 연구팀은 초가공 육류, 짭짤한 과자, 당분이 첨가된 음료를 많이 먹을수록 ‘후성유전학적 노화’가 빠르게 진행된다는 점을 확인하고 연구 결과를 9일(현지 시간) 국제학술지 ‘영양·식이학회저널’에 발표했다.  초가공식품은 원재료를 여러 단계로 가공해 만든 식품이다. 보존 기간을 늘리고 맛과 식감을 좋게 만들기 위해 보존제, 감미료, 색소 등 각종 인공 첨가물을 넣는다. 연구팀은 미시간대 ‘건강과 은퇴 연구’에 참여한 중장년층과 노년층 1769명의 혈액 샘플과 식단 설문지를 분석했다. 연구 참여자들의 식단을 9개 초가공식품으로 나눈 뒤 5가지 ‘후성유전학 시계’를 적용해 식품군별 노화 속도</content:encoded>
-    </item>
-    <item>
-      <title>‘현대 개’ 숏다리 닥스훈트, 조상은 1600년부터 독일에 살았다</title>
-      <link>https://www.donga.com/news/It/article/all/20261211/135180027/2</link>
-      <guid>https://www.donga.com/news/It/article/all/20261211/135180027/2</guid>
-      <pubDate>2026-12-11T04:30:00.000Z</pubDate>
-      <content:encoded>&lt;img src=&apos;https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/11/135178525.4.jpeg&apos; align=&apos;left&apos; vspace=&apos;10&apos; hspace=&apos;10&apos;&gt;현대 개 품종 대다수는 19세기에 정립된 것으로 알려져 있었으나 과학자들이 닥스훈트, 휘핏 등과 유전적으로 유사한 개가 약 1000년 전부터 유럽에서 살았다는 사실을 확인했다. 개 일부 품종의 유전적 뿌리가 수백 년 더 앞섰다는 이야기다. 라우라 보티게 스페인 농업유전체연구센터(CRAG) 연구원 연구팀은 오늘날의 스페인·독일·헝가리에서 발견된 약 5800∼127년 전 개 51마리의 유전체를 분석하고 이미 공개된 옛 개 유전체, 현대 개 331개 품종의 유전체와 비교한 연구 결과를 9일(현지 시간) 국제학술지 ‘네이처’에 발표했다.● 닥스훈트 유전적 뿌리, 수백 년 앞서 약 5000∼7000년 전 유럽 개들은 시베리아 개 집단과 유전적으로 가까운 개부터 아프리카 개 집단과 가까운 개까지 다양했다. 반면 오늘날 유럽 개들은 생김새가 다양하지만 유전적 배경은 서로 비슷하다. 대부분의 현대 개 품종은 사람이 몸집이나 털 색깔, 성격을 기준으로 개를 선별해 번식시킨 19세기에 정립됐다.</content:encoded>
-    </item>
-    <item>
-      <title>롯데온 회원 714만명 공동현관 비번-계좌 등 유출</title>
-      <link>https://www.donga.com/news/Economy/article/all/20261211/135180787/2</link>
-      <guid>https://www.donga.com/news/Economy/article/all/20261211/135180787/2</guid>
-      <pubDate>2026-12-11T04:30:00.000Z</pubDate>
-      <content:encoded>&lt;img src=&apos;https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/10/135178446.1.jpg&apos; align=&apos;left&apos; vspace=&apos;10&apos; hspace=&apos;10&apos;&gt;롯데그룹의 이커머스 플랫폼 롯데온에서 700만 명 넘는 회원의 개인정보가 유출됐다. 휴대전화번호와 환불 계좌, 공동현관 비밀번호뿐 아니라 이른바 ‘온라인 주민등록번호’로 불리는 연계정보(CI)도 300만 건 이상 유출돼 우려를 낳고 있다. 롯데온은 외부의 불법적인 시스템 접근으로 개인회원 약 714만 명의 개인정보가 유출된 사실을 확인하고 고객들에게 개별 통지 중이라고 10일 밝혔다. 유출 대상 정보에는 회원번호와 이름, 휴대전화, 이메일, 아이디, 생년월일, 성별, 환불계좌, CI뿐 아니라 배송지 주소와 연락처, 공동현관 비밀번호, 주문 상품 내역 등도 포함됐다. 이 가운데 온라인 본인인증 과정에서 생성되는 고유 식별정보인 CI는 여러 서비스에서 동일인을 판별하는 수단으로, 유출되더라도 재발급이 어렵고 2차 피해를 낳을 수 있다. 롯데온은 CI만 유출된 고객은 336만 명, CI 이외의 회원정보가 유출된 고객은 378만 명이라고 밝혔다. 롯데온은 “외부의 비정상적 접근은 이달</content:encoded>
-    </item>
-    <item>
-      <title>34cm 눈 쌓인 대관령</title>
-      <link>https://www.donga.com/news/Society/article/all/20261211/135181185/2</link>
-      <guid>https://www.donga.com/news/Society/article/all/20261211/135181185/2</guid>
-      <pubDate>2026-12-11T04:30:00.000Z</pubDate>
-      <content:encoded>&lt;img src=&apos;https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/11/135178628.5.jpg&apos; align=&apos;left&apos; vspace=&apos;10&apos; hspace=&apos;10&apos;&gt;10일 대설특보가 내려진 강원 평창군 선자령에서 등산객들이 눈으로 뒤덮인 숲 사이를 걷고 있다. 인근 대관령에는 이날 오후 5시 기준 34cm의 눈이 쌓였다. 강원 산지에는 11일 아침까지 시간당 1cm 안팎의 눈이 내릴 것으로 전망된다.</content:encoded>
-    </item>
-    <item>
-      <title>[인하대병원 메디 스토리]전립선암 로봇수술, 요실금 후유증 줄여</title>
-      <link>https://www.donga.com/news/Society/article/all/20261210/135179475/2</link>
-      <guid>https://www.donga.com/news/Society/article/all/20261210/135179475/2</guid>
-      <pubDate>2026-12-11T04:30:00.000Z</pubDate>
-      <content:encoded>&lt;img src=&apos;https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/10/135178814.4.jpg&apos; align=&apos;left&apos; vspace=&apos;10&apos; hspace=&apos;10&apos;&gt;지난해 여름 박철진 씨(가명)는 소변을 볼 때마다 잔뇨감과 불편함을 느꼈다. 배뇨 증상이 계속되자 동네의 한 병원을 찾았고, 전립선암 가능성을 시사하는 전립선특이항원(PSA) 수치가 6.9ng/mL로 높게 나왔다. 이에 인하대병원을 찾은 박 씨는 초음파 검사에서 전립선 자기공명영상(MRI) 검사에서 암 의심 소견을 받았다. 조직검사를 통해 전립선암이 확진됐다. 김종원 인하대병원 비뇨의학과 교수는 인천지역 최초로 ‘레찌우스 보존 단일공 로봇수술(레찌우스 보존술)’을 선택해 시행했다. 이 수술은 기존 전립선 전방 접근 수술법과 달리 방광과 요도를 지지하는 전방 구조물을 절제하지 않고 방광 뒤쪽으로 접근해 전립선만 정밀하게 제거하는 수술법이다. 요실금 발생률을 현저히 줄이고 발기 기능 보존 가능성을 높여 수술한 뒤 환자의 삶의 질 향상에 유리하다. 전립선암 수술 뒤 가장 흔한 후유증인 요실금을 최소화할 수 있는 고난도 수술법이기도 하다. 김 교수의 수술은 성공적으로 마무리돼 수술 뒤</content:encoded>
-    </item>
-    <item>
-      <title>강의실서 녹음기 켜고 ‘쿨쿨’…AI에 생각마저 맡기는 학생들</title>
-      <link>https://www.donga.com/news/Society/article/all/20261211/135181620/1</link>
-      <guid>https://www.donga.com/news/Society/article/all/20261211/135181620/1</guid>
-      <pubDate>2026-12-11T07:12:11.000Z</pubDate>
-      <content:encoded>&lt;img src=&apos;https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/11/135181621.1.jpg&apos; align=&apos;left&apos; vspace=&apos;10&apos; hspace=&apos;10&apos;&gt;#. 서울의 한 사립대에서 심리학을 가르치는 A 교수는 최근 강의실에서 녹음기를 켜놓고 엎드려 자는 학생들을 어렵지 않게 볼 수 있다고 전했다. 강의 녹음 자료를 인공지능(AI)에 입력하면 수업 내용은 물론 교수가 어떤 부분을 강조했는지까지 분석해 주기 때문이다. A 교수는 “AI를 공격적으로 활용해 여러 데이터를 과제물에 반영한 학생이 수업만 열심히 들은 학생보다 더 높은 점수를 받는 상황도 비일비재하다”고 했다.#. 서울 소재 대학에 재학 중인 이 모 씨(24)는 요즘 대학생들의 학점 경쟁을 두고 “완전 아이템전”이라고 표현했다. 얼마나 열심히 공부했느냐보다 AI를 얼마나 잘 활용하느냐에 따라 학점이 달라진다는 것이다. 아이템전은 온라인 게임에서 상대의 움직임을 방해하거나 자신의 능력을 높여주는 도구(아이템)를 사용해 승부를 겨루는 방식을 의미한다.이 씨는 “시험 족보도 있고 AI가 있으니까 학생들이 공부를 안 하고 수업도 안 듣는다”며 “수업 교안을 AI에 넣고 설명해</content:encoded>
-    </item>
+    <lastBuildDate>2026-12-12T13:06:08.025Z</lastBuildDate>
     <item>
       <title>AI비서가 물었다 “대출 되나요?”…대리 상담 급증에 빗장 거는 은행들</title>
       <link>https://www.donga.com/news/Economy/article/all/20261211/135181626/1</link>
@@ -353,6 +283,76 @@
       <guid>https://www.donga.com/news/It/article/all/20261211/135187273/1</guid>
       <pubDate>2026-12-11T21:09:09.000Z</pubDate>
       <content:encoded>&lt;img src=&apos;https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/11/135187228.1.jpg&apos; align=&apos;left&apos; vspace=&apos;10&apos; hspace=&apos;10&apos;&gt;리얼월드데이터(RWD, 실사용데이터)는 병원의 전자의무기록이나 건강보험 청구자료, 질환별 환자 등록부처럼 일상 진료 과정에서 쌓이는 건강 정보다. 리얼월드근거(RWE, 실사용근거)는 이 자료를 과학적 방법으로 분석한 임상 근거다. 현장 데이터에 뿌리를 둔 만큼 가치가 높지만, 제약업계는 필요성을 알면서도 실행을 미뤄 왔다. 허가 기관과 급여 평가 기관이 어떤 잣대로 자료를 인정할지 가늠하기 어려웠기 때문이다. 연구의 윤리적 타당성을 심사하는 기관생명윤리위원회(IRB)와 데이터 활용의 적정성을 따지는 데이터심의위원회(DRB) 절차도 생소했다. 환자 이름이나 주민등록번호 같은 식별 정보를 지우거나 치환해 개인을 알아볼 수 없게 만드는 비식별 처리 과정 역시 높은 진입 장벽으로 작용했다.2026년을 기점으로 국내 제약·바이오 산업의 의료 데이터 근거 공식이 바뀌었다. 국내 보건당국이 실제 진료 기록을 규제와 급여 판단에 반영할 공식 기준을 잇달아 내놓으면서다.시작은 식품의약품안전처(</content:encoded>
+    </item>
+    <item>
+      <title>“괴사한 발 절단않고 미세 재건 수술로 살릴 수 있다”[베스트 닥터의 베스트 건강법]</title>
+      <link>https://www.donga.com/news/It/article/all/20261211/135186763/2</link>
+      <guid>https://www.donga.com/news/It/article/all/20261211/135186763/2</guid>
+      <pubDate>2026-12-12T01:40:00.000Z</pubDate>
+      <content:encoded>&lt;img src=&apos;https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/11/135185875.5.jpg&apos; align=&apos;left&apos; vspace=&apos;10&apos; hspace=&apos;10&apos;&gt;당뇨병 환자가 고혈당 상태로 오랫동안 방치되면 심각한 결과로 이어질 수 있다. 말초신경이 손상돼 발의 감각이 둔해진다. 혈관이 좁아지니 혈액순환도 나빠진다. 깊은 상처가 생겨도 인식하지 못할 수 있다. 감염은 악화하고 조직은 괴사한다.  너무 늦게 발견하면 발을 절단해야 할 수도 있다. 실제로 국내에서는 매년 당뇨병 환자 10만 명당 약 10명꼴로 발을 절단한다. 발가락 절단이 가장 많다. 다만 상태가 아주 좋지 않을 경우 허벅지 부위에서 절단하기도 한다.  최근에는 이런 상황이 조금씩 개선되고 있다. 문석호 서울성모병원 성형외과 교수는 “환자 상태에 따라 다르지만, 미세 재건 수술을 통해 발을 절단하지 않고도 치료할 수 있다”라고 말했다. 문 교수는 당뇨병 환자의 발 재건을 비롯해 거의 모든 신체 부위 미세 재건술을 시행하고 있다.● 뼈 온전하면 ‘당뇨발’ 절단 안 해 당뇨병 환자에게 발생하는 발의 궤양, 감염, 괴사를 통틀어 당뇨병성 족부 질환이라고 한다. 흔히 ‘당뇨발’</content:encoded>
+    </item>
+    <item>
+      <title>‘AI 개발-경고’ 아모데이, 美타임 올해의 인물에</title>
+      <link>https://www.donga.com/news/People/article/all/20261211/135187390/2</link>
+      <guid>https://www.donga.com/news/People/article/all/20261211/135187390/2</guid>
+      <pubDate>2026-12-12T01:40:00.000Z</pubDate>
+      <content:encoded>&lt;img src=&apos;https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/11/135185663.4.jpg&apos; align=&apos;left&apos; vspace=&apos;10&apos; hspace=&apos;10&apos;&gt;“새로운 시대의 가능성과 위험성에 목소리를 내고 시대를 규정할 경쟁을 이끌었다.” 미국 시사매체 타임이 10일(현지 시간) 2026년 ‘올해의 인물’로 선정한 다리오 아모데이 앤스로픽 공동 창업자 겸 최고경영자(CEO·43·사진)를 소개한 말이다. 타임은 지난해 마크 저커버그 메타 CEO, 일론 머스크 테슬라 CEO, 젠슨 황 엔비디아 CEO 등 AI 업계 주요 인사들을 ‘인공지능(AI)의 설계자들’이라는 이름으로 올해의 인물로 선정했다. 이어 2년 연속 AI 관련 인물을 ‘올해의 인물’로 발탁한 것이다. 샘 제이컵스 타임 편집장은 독자 서한에서 “올해의 가장 중요한 뉴스들은 번번이 AI의 폭발적인 발전으로 귀결됐고 놀라울 정도로 자주 아모데이와 연결됐다”며 선정 이유를 밝혔다. 타임은 AI가 인류를 멸종시킬 가능성을 경고하는 와중에 자신 또한 세계에서 가장 강력한 AI 개발을 이끈 아모데이의 행보에 주목했다. 아모데이는 지난달 30일 타임과의 인터뷰에서 “우리는 신중해야 할</content:encoded>
+    </item>
+    <item>
+      <title>AI 데이터센터 자금난 우려… 코스피 5%대 하락</title>
+      <link>https://www.donga.com/news/Economy/article/all/20261211/135187452/2</link>
+      <guid>https://www.donga.com/news/Economy/article/all/20261211/135187452/2</guid>
+      <pubDate>2026-12-12T01:40:00.000Z</pubDate>
+      <content:encoded>&lt;img src=&apos;https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/12/135187722.1.jpg&apos; align=&apos;left&apos; vspace=&apos;10&apos; hspace=&apos;10&apos;&gt;초대형 인공지능 데이터센터(AIDC) 건설이 중단되는 등 AI 인프라 신용 위기가 확산하면서 글로벌 증시가 얼어붙었다. 코스피가 5% 넘게 하락했고 아시아 주요 증시도 동반 하락했다. 11일 코스피는 전 거래일보다 5.36% 내린 5,064.32에 마감했다. 개장 후 7분 만에 매도 사이드카(프로그램 매도 호가 일시 효력 정지)가 발동되기도 했다. 올 들어 유가증권시장에 발동된 35번째 매도 사이드카다. 반도체 투톱인 삼성전자와 SK하이닉스가 각각 5.89%, 8.12% 급락했다. 외국인(―2조7000억 원)과 기관(―5000억 원)이 3조 원 넘게 순매도하며 지수를 끌어내렸다. 코스닥지수도 3.53% 하락한 707.88로 거래를 마쳤다. 10일(현지 시간) 엔비디아가 투자한 영국 네오클라우드 기업인 엔스케일이 미국 웨스트버지니아주 데이터센터 건설을 일시 중단한다고 밝혔다. 엔스케일은 이 데이터센터를 통해 450억 달러(약 59조7000억 원) 규모의 컴퓨팅 자원을 앤스로픽에 공</content:encoded>
+    </item>
+    <item>
+      <title>번지는 독감, 환자 7주째 증가-입원 7년새 최다</title>
+      <link>https://www.donga.com/news/Society/article/all/20261211/135187287/2</link>
+      <guid>https://www.donga.com/news/Society/article/all/20261211/135187287/2</guid>
+      <pubDate>2026-12-12T01:40:00.000Z</pubDate>
+      <content:encoded>&lt;img src=&apos;https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/11/135187588.1.jpg&apos; align=&apos;left&apos; vspace=&apos;10&apos; hspace=&apos;10&apos;&gt;⟪독감-노로바이러스 동시에 확산이달 첫째 주 독감 입원 환자가 1700명을 웃돌며 7년 만에 가장 많았다. 65세 이상 고령층이 입원 환자의 68%를 차지했고, 외래 환자는 소아·청소년이 많았다. 이들 고위험군은 지금이라도 예방접종을 하는 게 좋다.⟫겨울철 바이러스 감염병이 동시에 확산되고 있다. 이달 들어 독감 입원 환자는 7년 만에 가장 많았고, 노로바이러스 환자도 3주 새 2배 가까이 늘었다. 특히 독감 입원 환자 10명 중 7명이 65세 이상 고령층인 데다 사망자도 일주일 새 2배로 급증해 고위험군의 각별한 주의가 요구된다.11일 질병관리청에 따르면 12월 첫째 주(11월 29일∼12월 5일) 전국 병원급 표본감시 의료기관 223곳의 독감 입원 환자는 1738명으로 6주 연속 증가세를 이어갔다. 이는 ‘코로나 팬데믹’ 직전인 2020년 1월 둘째 주(1956명) 이후 약 7년 만에 가장 높은 수준이다. 지난해 독감 유행 정점이던 2025년 11월 마지막 주(708명)에</content:encoded>
+    </item>
+    <item>
+      <title>로봇이 잡초 제거, 트랙터는 자율주행… AI, 논밭 갈아엎다</title>
+      <link>https://www.donga.com/news/Physical AI/article/all/20261211/135186131/2</link>
+      <guid>https://www.donga.com/news/Physical AI/article/all/20261211/135186131/2</guid>
+      <pubDate>2026-12-12T01:40:00.000Z</pubDate>
+      <content:encoded>&lt;img src=&apos;https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/11/135187144.1.jpg&apos; align=&apos;left&apos; vspace=&apos;10&apos; hspace=&apos;10&apos;&gt;미국 농업용 로봇 업체 카본 로보틱스가 개발한 제초 로봇은 농지를 이동하면서 카메라로 작물과 잡초를 구별한다. 인공지능(AI)이 잡초로 판단한 식물에는 레이저를 쏴 제거한다. 1분 동안 식별하고 제거할 수 있는 잡초는 1만 개에 달한다. 제초제를 쓰지 않고도 잡초 제거 비용을 최대 80% 줄일 수 있다는 게 회사 측 설명이다. 이 로봇의 두뇌 역할을 하는 것은 엔비디아의 그래픽처리장치(GPU)다. 엔진의 마력과 견인력 등이 주요 경쟁 요소였던 농기계 시장에서 ‘AI 반도체’의 영향력이 확대되고 있다. 농기계가 주변 환경을 스스로 인식하고 판단해 농작업까지 수행하는 로봇으로 진화하면서다. 세계적으로 농업 인구의 고령화와 노동력 부족이 심화되는 가운데 농기계 업체들은 AI 반도체를 활용해 제품의 부가가치를 높이고, 반도체 업체들은 새로운 수요처를 확보할 수 있어 ‘윈윈’인 셈이다. 휴머노이드(인간형 로봇)와 자율주행차를 중심으로 펼쳐지던 글로벌 반도체 기업들의 피지컬 AI 전쟁의 새로</content:encoded>
+    </item>
+    <item>
+      <title>사람보다 생산성 높은 ‘무인 건설기계’, 현장 누빈다</title>
+      <link>https://www.donga.com/news/Physical AI/article/all/20261211/135186125/2</link>
+      <guid>https://www.donga.com/news/Physical AI/article/all/20261211/135186125/2</guid>
+      <pubDate>2026-12-12T01:40:00.000Z</pubDate>
+      <content:encoded>&lt;img src=&apos;https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/11/135185440.4.jpg&apos; align=&apos;left&apos; vspace=&apos;10&apos; hspace=&apos;10&apos;&gt;무인 자율주행은 승용차와 농기계 외에도 모든 탈것으로 확산 중이다. 특히 건설기계 업계에서는 최근 인공지능(AI)을 접목한 건설기계를 개발해 토목건설 현장의 무인 운전 건설기계 저변을 넓히고 있다. HD현대는 올 4월 HD현대사이트솔루션과 AI 기반 무인 자율화 전문 기업 ‘그라비스 로보틱스’가 함께 개발한 무인 자율 굴착기를 스위스의 건설 현장에 인도했다. HD건설기계의 22t급 중형 굴착기에 무인 자율화 체계인 ‘리얼 엑스(Real-X)’를 탑재한 장비로 깊이 3m, 폭 12m, 길이 1km 규모의 토목 공사를 운전자 없이 스스로 판단해 수행할 수 있다고 회사 측은 밝혔다. HD현대 측은 무인 건설기계가 사람이 직접 운전하는 작업과 비교할 때 효율성이 더 높다고 설명했다. HD현대 측은 “피로를 느끼지 않고 집중력도 떨어지지 않는 AI 특성상 설정된 목표에 따라 지속적인 작업이 가능해 유인 운전 대비 생산성이 120% 높다”고 설명했다. 실제 건설 현장에 무인 굴착기 투입을</content:encoded>
+    </item>
+    <item>
+      <title>“하아, 틀렸잖아요” 한숨 쉬고 따지는 AI 비서…콜센터·응급실 ‘진땀’</title>
+      <link>https://www.donga.com/news/Society/article/all/20261212/135187958/1</link>
+      <guid>https://www.donga.com/news/Society/article/all/20261212/135187958/1</guid>
+      <pubDate>2026-12-12T09:21:42.000Z</pubDate>
+      <content:encoded>&lt;img src=&apos;https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/12/135187959.1.jpg&apos; align=&apos;left&apos; vspace=&apos;10&apos; hspace=&apos;10&apos;&gt;“하아… 이준호가 아니라 이준오(가명)라고요.”지난달 대전에 있는 한 은행 콜센터. 상담 업무를 하던 8년 차 콜센터 직원 김모씨가 이름을 잘못 알아듣자 전화기 너머에서는 한숨과 함께 언성이 높아졌다. 사람을 대신해 전화를 건 인공지능(AI)이었다.김씨는 “시도 때도 없이 전화벨이 울리는데 10번 중 7번은 AI”라고 했다. 원하는 답을 얻지 못하면 같은 질문을 집요하게 반복했다고 한다.사람 대신 전화를 걸어주는 AI 서비스가 인기를 끌면서 전화로 고객을 응대하는 현장에 새로운 부담이 생기고 있다. 이용자가 스마트폰 앱에 병원 예약이나 고객센터 문의 등을 지시하면 AI 비서가 대신 전화를 걸어 업무를 해결하는 방식이다. 이 과정에서 AI가 사람처럼 한숨을 쉬거나 짜증을 내고 원하는 답변을 얻을 때까지 질문을 반복하면서 상담 직원들이 곤혹을 치르고 있다.김씨는 “상담이 불가능하다고 말하면 AI가 먼저 전화를 끊는다”며 “필요한 정보를 찾으면 고객센터에서 다시 회신하라고 하거나</content:encoded>
+    </item>
+    <item>
+      <title>뇌종양 일부를 남기고 수술실을 나오는 이유…30년 신경외과 의사의 철학</title>
+      <link>https://www.donga.com/news/It/article/all/20261211/135162877/2</link>
+      <guid>https://www.donga.com/news/It/article/all/20261211/135162877/2</guid>
+      <pubDate>2026-12-12T10:00:00.000Z</pubDate>
+      <content:encoded>&lt;img src=&apos;https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/11/135162867.3.jpg&apos; align=&apos;left&apos; vspace=&apos;10&apos; hspace=&apos;10&apos;&gt;뇌종양을 모두 제거하는 것이 환자에게 최선일까. 대한신경외과학회 차기 이사장으로 선출된 김재용 분당서울대병원 신경외과 교수가 30년간 쌓아온 진료 철학과 뇌종양 치료의 한계, 고난도 뇌수술 전문 인력 감소에 대한 우려를 이야기했다.</content:encoded>
+    </item>
+    <item>
+      <title>작가들이 뿔났다…‘사람은 읽고 AI는 못 읽는 글꼴’ 직접 써보니 [리뷰로그]</title>
+      <link>https://www.donga.com/news/It/article/all/20261211/135171525/2</link>
+      <guid>https://www.donga.com/news/It/article/all/20261211/135171525/2</guid>
+      <pubDate>2026-12-12T19:00:00.000Z</pubDate>
+      <content:encoded>&lt;img src=&apos;https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/11/135171509.3.png&apos; align=&apos;left&apos; vspace=&apos;10&apos; hspace=&apos;10&apos;&gt;사람은 읽고 AI는 못 읽는 글꼴 ‘산스 AI’가 나왔다. 작가들의 글을 AI가 허락 없이 학습용으로 긁어 가지 못하게 막으려는 것이다.</content:encoded>
+    </item>
+    <item>
+      <title>108kg까지 찐 조째즈 “숨 짧아지고 고음 힘들어”…살찌면 생기는 변화 [바디플랜]</title>
+      <link>https://www.donga.com/news/Culture/article/all/20261211/135183940/2</link>
+      <guid>https://www.donga.com/news/Culture/article/all/20261211/135183940/2</guid>
+      <pubDate>2026-12-12T20:30:00.000Z</pubDate>
+      <content:encoded>&lt;img src=&apos;https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/11/135183882.3.png&apos; align=&apos;left&apos; vspace=&apos;10&apos; hspace=&apos;10&apos;&gt;조째즈가 체중이 108kg까지 늘면서 노래할 때 호흡이 짧아지고 고음을 내기 어려웠다고 밝혔다. 의학 연구에 따르면 비만은 기능적 잔기량과 호기예비용적을 감소시키고 호흡 부담을 높일 수 있으며, 수면무호흡 위험과도 관련된다.</content:encoded>
     </item>
   </channel>
 </rss>
