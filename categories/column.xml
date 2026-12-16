@@ -1,9 +1,9 @@
 <rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>여성신문 - 오피니언</title>
-    <link>http://www.womennews.co.kr/rss/S1N12.xml</link>
-    <description>여성신문 - 오피니언</description>
-    <lastBuildDate>2026-12-15T17:48:32.172Z</lastBuildDate>
+    <title>동아일보 - 사설칼럼</title>
+    <link>https://rss.donga.com/editorials.xml</link>
+    <description>동아일보 - 사설칼럼</description>
+    <lastBuildDate>2026-12-16T10:47:36.703Z</lastBuildDate>
     <item>
       <title>한국 출산율은 어쩌다 0.78명이 되었을까 [편집국장의 편지]</title>
       <link>http://v1518.ndsoftnews.net/news/articleView.html?idxno=49842</link>
@@ -145,10 +145,626 @@
       <content:encoded>제14기 〈시사IN〉 독자위원회 마지막 모임에서 가장 오래 나눈 대화 주제는 ‘학폭’이었다. 야구선수 추신수가 학교폭력에 연루된 안우진 선수를 두둔한 내용을 담은 기사에 대해 이야기를 나누면서였다. 기사 자체보다 평소 학교폭력에 대한 각자의 생각으로 이야기가 흘러가는 바람에 지면에 담지는 못했지만 잇단 학폭 관련 뉴스를 보며 대화를 곱씹게 되었다.한 독자가 다양한 폭력 중에서도 사람들이 유독 학교폭력에 민감한 이유가 궁금하다고 하자 교사로 근무했던 또 다른 독자가 말했다. 감정이 해소되지 못했기 때문이라고. 피해자는 가해자에게 진정</content:encoded>
     </item>
     <item>
-      <title>[이대화의 함께 들어요] 가사가 아름다운 우리말 노래</title>
-      <link>https://www.chosun.com/opinion/specialist_column/2024/10/10/7CRKXJSMTFEP3H4NVQVLQKHLH4/</link>
-      <guid>https://www.chosun.com/opinion/specialist_column/2024/10/10/7CRKXJSMTFEP3H4NVQVLQKHLH4/</guid>
-      <pubDate>2024-10-09T15:10:23.000Z</pubDate>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [1] 누군가 나에게 물었다</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2024/01/01/CV23YW7JINGM3P7F3YSVVBGE6I/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2024/01/01/CV23YW7JINGM3P7F3YSVVBGE6I/</guid>
+      <pubDate>2023-12-31T18:00:00.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [2] 눈과 강아지</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2024/01/08/QM6APXZKERDKLAWTPLRW6CPJXU/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2024/01/08/QM6APXZKERDKLAWTPLRW6CPJXU/</guid>
+      <pubDate>2024-01-07T18:00:00.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [3] 오 따뜻함이여</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2024/01/15/2R7ZSLEZB5FYBL6C6GBCJM5CYY/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2024/01/15/2R7ZSLEZB5FYBL6C6GBCJM5CYY/</guid>
+      <pubDate>2024-01-14T18:00:00.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [4] 사랑</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2024/01/22/OSALV2F4MZHXLJOOV2RN4LGJZQ/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2024/01/22/OSALV2F4MZHXLJOOV2RN4LGJZQ/</guid>
+      <pubDate>2024-01-21T18:00:00.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [5] 매화를 찾아서</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2024/01/29/Y7LWYBD7URAZXBDCP3AD7QZIJA/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2024/01/29/Y7LWYBD7URAZXBDCP3AD7QZIJA/</guid>
+      <pubDate>2024-01-28T18:00:00.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [6] 내가 이렇게 외면하고</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2024/02/05/NK2TMBPDJFFTZCPB7EG6RAOZHI/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2024/02/05/NK2TMBPDJFFTZCPB7EG6RAOZHI/</guid>
+      <pubDate>2024-02-04T18:00:00.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [7] 성주(城主)</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2024/02/19/HOFVFYY6SZAPJHTDJCWNC4VT7I/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2024/02/19/HOFVFYY6SZAPJHTDJCWNC4VT7I/</guid>
+      <pubDate>2024-02-18T18:00:00.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [8] 장</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2024/02/26/KUMFSU4LQVDXLFRONXABODCI7E/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2024/02/26/KUMFSU4LQVDXLFRONXABODCI7E/</guid>
+      <pubDate>2024-02-25T18:00:00.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [9] 3월</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2024/03/04/LUTWXP4IO5CX5HY5G5YHLLJGQQ/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2024/03/04/LUTWXP4IO5CX5HY5G5YHLLJGQQ/</guid>
+      <pubDate>2024-03-03T18:00:00.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [10] 농담 한 송이</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2024/03/11/4PUJYFY7HRAI3M6RDHIKMMMEQE/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2024/03/11/4PUJYFY7HRAI3M6RDHIKMMMEQE/</guid>
+      <pubDate>2024-03-10T18:00:00.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [11] 꽃을 따르라</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2024/03/18/QDTRB3V4FVG65MNZ6ZJTSKJYJM/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2024/03/18/QDTRB3V4FVG65MNZ6ZJTSKJYJM/</guid>
+      <pubDate>2024-03-17T18:00:00.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [12] 극명(克明)</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2024/03/25/5UZ54KQG6FGN7LLNFSL3R3SWXY/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2024/03/25/5UZ54KQG6FGN7LLNFSL3R3SWXY/</guid>
+      <pubDate>2024-03-24T18:00:00.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [13] 돌멩이들</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2024/04/01/G7CVVBULFVFZTCOCQOZRNFSTPQ/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2024/04/01/G7CVVBULFVFZTCOCQOZRNFSTPQ/</guid>
+      <pubDate>2024-03-31T18:00:00.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [14] 봄비</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2024/04/08/P7HAW6FEHFAZHPUCWF4X4DFBFQ/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2024/04/08/P7HAW6FEHFAZHPUCWF4X4DFBFQ/</guid>
+      <pubDate>2024-04-07T18:00:00.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [15] 종소리 안에 네가 서 있다</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2024/04/15/K2D3HNM3TZAKNFMVAEGMR35WFQ/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2024/04/15/K2D3HNM3TZAKNFMVAEGMR35WFQ/</guid>
+      <pubDate>2024-04-14T18:00:00.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [16] 둘레</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2024/04/22/YGTFR7EHW5DWFKMFZZD7VXPS2A/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2024/04/22/YGTFR7EHW5DWFKMFZZD7VXPS2A/</guid>
+      <pubDate>2024-04-21T18:00:00.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [17] 공연</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2024/04/29/AZBHB6GSKBGJLMZZ37VSQ7ULFE/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2024/04/29/AZBHB6GSKBGJLMZZ37VSQ7ULFE/</guid>
+      <pubDate>2024-04-28T15:11:18.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [18] 아침에 인사</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2024/05/06/2UWRNAG6TJC4BKWAQMQLDOAMW4/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2024/05/06/2UWRNAG6TJC4BKWAQMQLDOAMW4/</guid>
+      <pubDate>2024-05-05T15:13:00.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [19] 나 홀로 집에</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2024/05/12/SLY3OXNNSVAS3JSMQUSLQZHSN4/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2024/05/12/SLY3OXNNSVAS3JSMQUSLQZHSN4/</guid>
+      <pubDate>2024-05-12T14:52:00.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [20] 누에</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2024/05/19/NM6JL5LUYVATBIDKYOT3KRHWXE/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2024/05/19/NM6JL5LUYVATBIDKYOT3KRHWXE/</guid>
+      <pubDate>2024-05-19T14:53:25.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [21] 버들피리</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2024/05/26/KVB4NH75O5HPPCH5UHRJOZULBI/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2024/05/26/KVB4NH75O5HPPCH5UHRJOZULBI/</guid>
+      <pubDate>2024-05-26T14:52:00.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [22] 바다 옆에 집을 짓고</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2024/06/03/PKW6TEHNPBBCVMS5M7SNQLDNAM/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2024/06/03/PKW6TEHNPBBCVMS5M7SNQLDNAM/</guid>
+      <pubDate>2024-06-02T15:01:24.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [23] 연애의 법칙</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2024/06/09/WR2ILZRWIFFNXKA3NSTEXLDJIE/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2024/06/09/WR2ILZRWIFFNXKA3NSTEXLDJIE/</guid>
+      <pubDate>2024-06-09T14:52:00.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [24] 청송</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2024/06/16/VHE77AS3LVBXTIGBKK3FCKRNVU/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2024/06/16/VHE77AS3LVBXTIGBKK3FCKRNVU/</guid>
+      <pubDate>2024-06-16T14:52:00.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [25] 누군가를 이토록 사랑한 적</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2024/06/23/4W7RAOG265AUTFTBPLFI3OBC6M/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2024/06/23/4W7RAOG265AUTFTBPLFI3OBC6M/</guid>
+      <pubDate>2024-06-23T14:52:00.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [26] 둥둥 걷어붙이고</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2024/06/30/PN76FULBKBCBHGPPZXHM3RWOAI/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2024/06/30/PN76FULBKBCBHGPPZXHM3RWOAI/</guid>
+      <pubDate>2024-06-30T14:52:00.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [27] 호수</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2024/07/07/7TITQTWH55HJFGP6BPLCU7EX7Q/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2024/07/07/7TITQTWH55HJFGP6BPLCU7EX7Q/</guid>
+      <pubDate>2024-07-07T14:52:00.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [28] 남해 가는 길</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2024/07/14/7GJDBJMJ7RGVFBXUOPZZHBRFLI/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2024/07/14/7GJDBJMJ7RGVFBXUOPZZHBRFLI/</guid>
+      <pubDate>2024-07-14T14:52:00.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [29] 모래는 뭐래?</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2024/07/21/YN6AN2IR6BCZ7O2CRLG3AU522Q/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2024/07/21/YN6AN2IR6BCZ7O2CRLG3AU522Q/</guid>
+      <pubDate>2024-07-21T14:57:10.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [30] 풀잎 하나</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2024/07/28/3USDF6B56ZAIPLXEFQ6UVCBNOQ/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2024/07/28/3USDF6B56ZAIPLXEFQ6UVCBNOQ/</guid>
+      <pubDate>2024-07-28T14:52:00.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [31] 매우 중요한 참견</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2024/08/04/3G6P5ASP65DLDI3A6YHC646T4Y/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2024/08/04/3G6P5ASP65DLDI3A6YHC646T4Y/</guid>
+      <pubDate>2024-08-04T14:52:00.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [32] 아침</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2024/08/12/BEKAXR3MIFE3XGVELUZVJIBWPQ/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2024/08/12/BEKAXR3MIFE3XGVELUZVJIBWPQ/</guid>
+      <pubDate>2024-08-11T15:04:36.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [33] 소나기</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2024/08/18/TX5LKGIUVNE4FDB74PRQ6B534M/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2024/08/18/TX5LKGIUVNE4FDB74PRQ6B534M/</guid>
+      <pubDate>2024-08-18T14:52:00.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [34] 내 삶의 예쁜 종아리</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2024/08/25/2Z5RXHXOEFGRNCBUTTLBUHIZUI/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2024/08/25/2Z5RXHXOEFGRNCBUTTLBUHIZUI/</guid>
+      <pubDate>2024-08-25T14:52:00.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [35] 베개</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2024/09/01/CIR3YPWLXBBQRL2ILCLWJ26CUY/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2024/09/01/CIR3YPWLXBBQRL2ILCLWJ26CUY/</guid>
+      <pubDate>2024-09-01T14:52:00.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [36] 산그늘</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2024/09/08/NLSVBXJG6FF4XP4YJ5FUQRL4SM/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2024/09/08/NLSVBXJG6FF4XP4YJ5FUQRL4SM/</guid>
+      <pubDate>2024-09-08T14:52:00.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [37] 의자</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2024/09/22/GVQOBV6PZZDZ3FA4D7UFDX2H3A/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2024/09/22/GVQOBV6PZZDZ3FA4D7UFDX2H3A/</guid>
+      <pubDate>2024-09-22T14:52:00.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [38] 도착</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2024/09/29/FPMBNHCDH5HQZFQLIEOLPV7XWU/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2024/09/29/FPMBNHCDH5HQZFQLIEOLPV7XWU/</guid>
+      <pubDate>2024-09-29T14:52:00.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [39] 작은 샘</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2024/10/07/JS56A5LP2VCOPKMEBIJPJLD6KU/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2024/10/07/JS56A5LP2VCOPKMEBIJPJLD6KU/</guid>
+      <pubDate>2024-10-06T15:18:57.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [40] 가을</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2024/10/14/CGFA77DXFJCMRCNIMDJYZTN62U/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2024/10/14/CGFA77DXFJCMRCNIMDJYZTN62U/</guid>
+      <pubDate>2024-10-13T15:08:36.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [41] 뒤척이다</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2024/10/20/ENF375N4ZBDWVMCCMVW5M5YPKY/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2024/10/20/ENF375N4ZBDWVMCCMVW5M5YPKY/</guid>
+      <pubDate>2024-10-20T14:52:00.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [42] 감을 따 내리며</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2024/10/28/Y4LRFHHPPBHKLEJXORI7CB3CF4/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2024/10/28/Y4LRFHHPPBHKLEJXORI7CB3CF4/</guid>
+      <pubDate>2024-10-27T15:29:40.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [43] 가을날</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2024/11/03/MSVIACN34JFBZJTEJK7WYMAH6I/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2024/11/03/MSVIACN34JFBZJTEJK7WYMAH6I/</guid>
+      <pubDate>2024-11-03T14:52:00.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [44] 무지개</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2024/11/10/F2TO2QEXI5GR7E5W7WXPBCO52U/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2024/11/10/F2TO2QEXI5GR7E5W7WXPBCO52U/</guid>
+      <pubDate>2024-11-10T14:52:00.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [45] 가을</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2024/11/17/2GBDJYZQSZHUJGA3IEPKLS4QFU/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2024/11/17/2GBDJYZQSZHUJGA3IEPKLS4QFU/</guid>
+      <pubDate>2024-11-17T14:52:00.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [46] 오디 먹어 푸른 입</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2024/11/25/TDCFBRKKYRGVZAH7L6UEHTSHTQ/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2024/11/25/TDCFBRKKYRGVZAH7L6UEHTSHTQ/</guid>
+      <pubDate>2024-11-24T15:09:20.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [47] 미역 한 타래</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2024/12/01/QIC2LZFZVNDH5NDECVZXTPMTFQ/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2024/12/01/QIC2LZFZVNDH5NDECVZXTPMTFQ/</guid>
+      <pubDate>2024-12-01T14:52:00.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [48] 대설</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2024/12/09/TASAHK7BPNDHHLZ4F6R4RBYDZE/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2024/12/09/TASAHK7BPNDHHLZ4F6R4RBYDZE/</guid>
+      <pubDate>2024-12-08T15:07:46.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [49] 봉평</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2024/12/15/KIUO4DQTSFH7FNRFQ2JKWB35KE/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2024/12/15/KIUO4DQTSFH7FNRFQ2JKWB35KE/</guid>
+      <pubDate>2024-12-15T14:52:00.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [50] 거울 속의 거울</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2024/12/22/BDBFFK2GFBFORFWOFAROLXGC3I/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2024/12/22/BDBFFK2GFBFORFWOFAROLXGC3I/</guid>
+      <pubDate>2024-12-22T14:54:40.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [51] 어느 늦은 저녁 나는</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2024/12/29/L22LBXJFZRAW3OBFTUCDQJCYPM/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2024/12/29/L22LBXJFZRAW3OBFTUCDQJCYPM/</guid>
+      <pubDate>2024-12-29T14:52:00.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [52] 사족</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2025/01/05/DI36IWTCJNDFXMMQR2JNYXZLHM/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2025/01/05/DI36IWTCJNDFXMMQR2JNYXZLHM/</guid>
+      <pubDate>2025-01-05T14:51:06.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [53] 겨울 강가에서</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2025/01/12/DRNKWBN4EJFXHAB5G7CF6CWJFU/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2025/01/12/DRNKWBN4EJFXHAB5G7CF6CWJFU/</guid>
+      <pubDate>2025-01-12T14:52:00.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [54] 먹기러기</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2025/01/20/ZUU66F6P2BCRVOY6G4DWBWPDFA/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2025/01/20/ZUU66F6P2BCRVOY6G4DWBWPDFA/</guid>
+      <pubDate>2025-01-19T15:20:28.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [55] 종암동</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2025/01/26/TH3FFRIOINC3VDMNC4BTGW5H2A/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2025/01/26/TH3FFRIOINC3VDMNC4BTGW5H2A/</guid>
+      <pubDate>2025-01-26T14:56:24.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [56] 어두운 등불 아래서</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2025/02/02/NE7THKVS3ZABFC4V3MS2DZ7LUQ/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2025/02/02/NE7THKVS3ZABFC4V3MS2DZ7LUQ/</guid>
+      <pubDate>2025-02-02T14:52:00.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [57] 꽃집 -종수에게</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2025/02/10/HW5QXSOBRJFJBFJZWNBUM7ZL3U/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2025/02/10/HW5QXSOBRJFJBFJZWNBUM7ZL3U/</guid>
+      <pubDate>2025-02-09T15:07:44.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [58] 티끌이 티끌에게</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2025/02/16/K47CEECRUZDQTI2BXZMKHJ4PRA/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2025/02/16/K47CEECRUZDQTI2BXZMKHJ4PRA/</guid>
+      <pubDate>2025-02-16T14:52:00.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [59] 인면조의 자부심에 답함</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2025/02/23/ZFNIC7IUN5F5TC36PQ3SO5NDEE/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2025/02/23/ZFNIC7IUN5F5TC36PQ3SO5NDEE/</guid>
+      <pubDate>2025-02-23T14:57:42.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [60] 봄날과 돌</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2025/03/02/WQNRMGMVT5FXBMTBPKMQO4OFUM/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2025/03/02/WQNRMGMVT5FXBMTBPKMQO4OFUM/</guid>
+      <pubDate>2025-03-02T14:50:00.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [61] 실루엣</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2025/03/09/YLH4XEF6X5ATTP2KNH6T64S2VU/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2025/03/09/YLH4XEF6X5ATTP2KNH6T64S2VU/</guid>
+      <pubDate>2025-03-09T14:56:51.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [62] 지팡이</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2025/03/16/KPXANUYKUNB5LDJZ7YFRU6G46Q/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2025/03/16/KPXANUYKUNB5LDJZ7YFRU6G46Q/</guid>
+      <pubDate>2025-03-16T14:52:00.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [63] 대련(對聯)</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2025/03/24/5SGPN5XYXZGLPDAMONWG23G43Y/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2025/03/24/5SGPN5XYXZGLPDAMONWG23G43Y/</guid>
+      <pubDate>2025-03-23T15:18:59.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [64] 모두부를 시켜놓고</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2025/03/30/VATU7YJEKJAJVHKS7CQJFXTEOE/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2025/03/30/VATU7YJEKJAJVHKS7CQJFXTEOE/</guid>
+      <pubDate>2025-03-30T14:52:00.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [65] 봄비 소리</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2025/04/07/Y5RN5XZXYJCOHOVCWVE6JMENQU/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2025/04/07/Y5RN5XZXYJCOHOVCWVE6JMENQU/</guid>
+      <pubDate>2025-04-06T15:28:16.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [66] 이슬 세상</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2025/04/13/DTCOADQ3UBAW7AE3PI7SZDAGTM/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2025/04/13/DTCOADQ3UBAW7AE3PI7SZDAGTM/</guid>
+      <pubDate>2025-04-13T14:52:00.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [67] 꽃도 아픈 사월에</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2025/04/21/IS63DQ5Z7BDILBSKVCPGASADQQ/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2025/04/21/IS63DQ5Z7BDILBSKVCPGASADQQ/</guid>
+      <pubDate>2025-04-20T15:02:47.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [68] 소란한 마음 고요해지도록</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2025/04/27/YEGQDGLTF5BLTDF4LUX4WZIGEI/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2025/04/27/YEGQDGLTF5BLTDF4LUX4WZIGEI/</guid>
+      <pubDate>2025-04-27T14:52:00.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [69] 마음 하나</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2025/05/04/5OOGB7QQJJFCVKEXTYLM66DGGI/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2025/05/04/5OOGB7QQJJFCVKEXTYLM66DGGI/</guid>
+      <pubDate>2025-05-04T14:50:00.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [70] 대관령 13</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2025/05/11/CV6W5EJJYFBSVPKYJCAMR2VUFM/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2025/05/11/CV6W5EJJYFBSVPKYJCAMR2VUFM/</guid>
+      <pubDate>2025-05-11T14:52:00.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [71] 꽃 피는 것 기특해라</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2025/05/19/MBQ2K6Q27FFPZOJBAGYDNYH4AA/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2025/05/19/MBQ2K6Q27FFPZOJBAGYDNYH4AA/</guid>
+      <pubDate>2025-05-18T15:23:37.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [72] 달에 간 손</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2025/05/25/S2Q7XRZEZFCF3OY5NJFF6FRQLY/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2025/05/25/S2Q7XRZEZFCF3OY5NJFF6FRQLY/</guid>
+      <pubDate>2025-05-25T14:52:00.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [73] 여우비</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2025/06/01/PKDRT3TZ3RCDDCGFBZYAU7GYRM/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2025/06/01/PKDRT3TZ3RCDDCGFBZYAU7GYRM/</guid>
+      <pubDate>2025-06-01T14:32:00.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [74] 나무늘보</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2025/06/08/EIQ4MT2XQFDJHOSYLFOTEUXPK4/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2025/06/08/EIQ4MT2XQFDJHOSYLFOTEUXPK4/</guid>
+      <pubDate>2025-06-08T14:51:00.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [75] 그러거나 말거나</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2025/06/16/EG37VGP5JVDYDBC5FFBZ4HHCZE/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2025/06/16/EG37VGP5JVDYDBC5FFBZ4HHCZE/</guid>
+      <pubDate>2025-06-15T15:16:41.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [76] 마당이 없는 집을 지날 때면</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2025/06/22/R7BHDVTOUZGGFHUFIRF2AZQ76E/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2025/06/22/R7BHDVTOUZGGFHUFIRF2AZQ76E/</guid>
+      <pubDate>2025-06-22T14:51:00.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [77] 백동전 네 잎</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2025/06/29/FOGCLTZIORHAVM7VMF4GTVUUAM/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2025/06/29/FOGCLTZIORHAVM7VMF4GTVUUAM/</guid>
+      <pubDate>2025-06-29T14:42:00.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [78] 옛 사진</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2025/07/06/LD3TSKC7YFB5JKDNYLT2DP52WY/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2025/07/06/LD3TSKC7YFB5JKDNYLT2DP52WY/</guid>
+      <pubDate>2025-07-06T14:46:00.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [79] 가족정원</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2025/07/13/C2WUKCYURFBX5BPG554CX75OCE/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2025/07/13/C2WUKCYURFBX5BPG554CX75OCE/</guid>
+      <pubDate>2025-07-13T14:36:00.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [80] 달항아리</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2025/07/20/ACV2NIBLEZEOXAHG5RL2OIMNHQ/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2025/07/20/ACV2NIBLEZEOXAHG5RL2OIMNHQ/</guid>
+      <pubDate>2025-07-20T14:38:00.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [81] 어제보다 조금 더</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2025/07/27/ZQXL4LLCW5DBTH47JHYX5DBVD4/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2025/07/27/ZQXL4LLCW5DBTH47JHYX5DBVD4/</guid>
+      <pubDate>2025-07-27T14:35:00.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [82] 염소</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2025/08/03/AKDX6VT76JG2XP4P7IDWBG63LM/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2025/08/03/AKDX6VT76JG2XP4P7IDWBG63LM/</guid>
+      <pubDate>2025-08-03T14:37:00.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [83] 나의 꿈</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2025/08/10/AP73E7MC2ZHX7E2QFCH6JHCMWQ/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2025/08/10/AP73E7MC2ZHX7E2QFCH6JHCMWQ/</guid>
+      <pubDate>2025-08-10T14:38:00.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [84] 모국어</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2025/08/17/A44EXC4EWBCPZON42WXV2OLK5I/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2025/08/17/A44EXC4EWBCPZON42WXV2OLK5I/</guid>
+      <pubDate>2025-08-17T14:37:00.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [85] 매미가 운다</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2025/08/24/XXY6WXCT2ZAHTHFHOESDOIAPBI/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2025/08/24/XXY6WXCT2ZAHTHFHOESDOIAPBI/</guid>
+      <pubDate>2025-08-24T14:37:00.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [86] 담쟁이넝쿨의 생존법</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2025/08/31/KCEMKPT7PJEVHI6Q5IPX4MVWXQ/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2025/08/31/KCEMKPT7PJEVHI6Q5IPX4MVWXQ/</guid>
+      <pubDate>2025-08-31T14:37:00.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
+      <title>[유재덕의 공유주방] [8] 식탁과 가장 가까운 것</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2026/03/03/FPGOAQORY5BKTPJ5FM3MIQ7ZBU/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2026/03/03/FPGOAQORY5BKTPJ5FM3MIQ7ZBU/</guid>
+      <pubDate>2026-03-03T14:40:00.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
+      <title>[유재덕의 공유주방] [25]  生死를 함께 품은 예술</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2026/06/30/Y4OP6LNK5NCBNPISYV33MLD2AM/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2026/06/30/Y4OP6LNK5NCBNPISYV33MLD2AM/</guid>
+      <pubDate>2026-06-30T14:41:00.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
+      <title>[유재덕의 공유주방] [26] 어린 새의 ‘첫 비행’처럼</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2026/07/07/7UMWRDAPGVBSPG52U3HOHVCBIM/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2026/07/07/7UMWRDAPGVBSPG52U3HOHVCBIM/</guid>
+      <pubDate>2026-07-07T14:40:00.000Z</pubDate>
       <content:encoded></content:encoded>
     </item>
     <item>
@@ -483,6 +1099,13 @@
       <content:encoded>“대통령의 성남시장 재임 시절 비서실장과 대변인, 김현지 부속실장의 주례 선생님, 대통령과 김현지 실장이 활동했던 성남 시민단체의 공동대표 출신 등 성남·경기 라인 인사들이 공공기관 구석구석에 낙하산으로 투입됐다. 이러니까 이재명 정권의 성골은 성남·경기 라인, 진골은 대통령 변호인단, 육두품은 민주당 출신, 나머지는 불가촉천민이라는 말이 나오는 것이다.”국민의힘 원내대표 정점식이 최근 한 말이다. 과장된 주장일망정 이재명 대통령의 인사에 좋은 점수를 주긴 어렵다는 사람이 많다. 물론 지지자들의 생각은 다르다. 대통령의 인사에 대해</content:encoded>
     </item>
     <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [147] 군고구마</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2026/11/15/2GSILB33J5DZNAFUJ2CCCD3NUE/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2026/11/15/2GSILB33J5DZNAFUJ2CCCD3NUE/</guid>
+      <pubDate>2026-11-15T14:36:00.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
       <title>욕설, 성희롱, 협박 견디는 언론인들</title>
       <link>https://www.mediatoday.co.kr/news/articleView.html?idxno=338563</link>
       <guid>https://www.mediatoday.co.kr/news/articleView.html?idxno=338563</guid>
@@ -523,6 +1146,13 @@
       <guid>https://www.womennews.co.kr/news/articleView.html?idxno=284485</guid>
       <pubDate>2026-11-22T08:41:32.000Z</pubDate>
       <content:encoded>생명을 앗아가는 범죄를 막는 길은 결코 용납하지 않는다는 원칙을 끝까지 지키는 것이다. 그러나 2022년 교제폭력·가정폭력·성폭력·스토킹 가해자의 구속 비율은 모두 4%에 못 미쳤다(한국여성정책연구원). 가해자가 격리되지 않으니 피해자가 숨는다.11월 5일 서울 은평구에서 70대 여성이 과거 교제했던 60대 남성의 집에서 숨진 채 발견됐다. 피해자는 2024년부터 네 차례 스토킹을 신고했다. 7월에는 남성이 접근금지를 어기고 찾아와 목을 졸랐다. 경찰은 구속영장을 신청했지만 공소청은 폐암 4기로 건강이 나쁘다는 이유 등을 들어 법원</content:encoded>
+    </item>
+    <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [148] 말없는 다정</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2026/11/22/V6K5FJE5ERFVHD2ZZSEUUP2BMY/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2026/11/22/V6K5FJE5ERFVHD2ZZSEUUP2BMY/</guid>
+      <pubDate>2026-11-22T14:36:00.000Z</pubDate>
+      <content:encoded></content:encoded>
     </item>
     <item>
       <title>대한적십자사는 조선적십자회에 남북 이산가족 생사확인 회담 제안하라!</title>
@@ -644,6 +1274,13 @@
       <content:encoded>정해랑 / 전국시국회의 공동대표, 21세기 민족주의포럼 대표 ‘노동자 신돌석씨의 하루’가 어느덧 병오년을 맞이하면서 100화가 되었습니다. 이것을 ‘온째 이야기’라고 표현했습니다. ‘온’은 100의 순우리말입니다.내란의 완전 종식과 내란 세력의 청산은 민주주의운동의 확고한 진전입니다. 그것을 바탕으로 오랜 질곡이었던 외세, 특히 미국에 대해 자주화를 확실하게 이루어야 합니다. 우리에게 이 문제가 대두되는 것은, 국제정세의 변화나 미국의 변화도 있지만, 이제 우리 사회가 이 문제를 정면에서 거론할 시기에 이르렀다는 것을 뜻하기도 합니</content:encoded>
     </item>
     <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [149] 눈빛</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2026/11/29/QAB32PA3BRCPVHOSCKJVEMGA5Q/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2026/11/29/QAB32PA3BRCPVHOSCKJVEMGA5Q/</guid>
+      <pubDate>2026-11-29T14:38:00.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
       <title>[이인호 시론] 반도체 호황의 역설…멀어지는 구조 개혁</title>
       <link>https://www.sisajournal.com/news/articleView.html?idxno=395390</link>
       <guid>https://www.sisajournal.com/news/articleView.html?idxno=395390</guid>
@@ -756,18 +1393,18 @@
       <content:encoded>처음에는 조금 느닷없다 싶었다. 그래서 한번 던져보는 말이겠지라고 여겼다. 그런데 지난 몇 달 동안 작가 유시민씨의 대통령 직격은 점점 강도를 더해 왔다. 이번에는 충분한 근거도 없이 이재명 대통령을 향해 “윤석열 전 대통령을 닮아가고 있다”고 발언했다. 적어도 자칭 민주진영 사이에는 금기어라 할 수 있는 이런 말을 내뱉었다. 이 순간 노무현 전 대통령의 발언, “이쯤 되면 막가자는 거지요?”라는 말까지 떠올랐다. 이에 그간 반응을 자제했던 이 대통령도 “광인의 행태”라며 유씨를 사실상 직격했다.일단 대통령이 끝까지 무시했어야 할</content:encoded>
     </item>
     <item>
+      <title>[문태준의 가슴이 따뜻해지는 詩] [150] 천초(茜草)</title>
+      <link>https://www.chosun.com/opinion/specialist_column/2026/12/06/3KTWA4RBIZG73BCEGAUX3F77HU/</link>
+      <guid>https://www.chosun.com/opinion/specialist_column/2026/12/06/3KTWA4RBIZG73BCEGAUX3F77HU/</guid>
+      <pubDate>2026-12-06T14:36:00.000Z</pubDate>
+      <content:encoded></content:encoded>
+    </item>
+    <item>
       <title>[여성논단] 경찰개혁은 개방성과 성평등으로 완성된다</title>
       <link>https://www.womennews.co.kr/news/articleView.html?idxno=285346</link>
       <guid>https://www.womennews.co.kr/news/articleView.html?idxno=285346</guid>
       <pubDate>2026-12-07T11:14:21.000Z</pubDate>
       <content:encoded>“성폭력, 가정폭력, 스토킹, 교제폭력 피해자 중 여성의 비율이 높다. 특히 성폭력 피해자의 경우 여성 비율이 압도적으로 높다. 이 압도적인 현실을 어떻게 설명할 수 있을까?”현장 경찰관들과 간담회를 하면 약 30분을 여성폭력의 원인 등에 관한 교육에 할애하곤 한다. 매일 쏟아지는 사건 대응으로 눈코 뜰 새 없는 일선 직원들에게는 처음에 다소 낯선 질문이었을 것이다. 하지만 이제는 구조적 성차별의 역사와 여성에 대한 지배·통제라는 개념 역시 큰 거부감 없이 받아들여지고 있다.현장의 인식이 달라지기까지 우리 사회의 젠더폭력 대응 과정</content:encoded>
-    </item>
-    <item>
-      <title>[윤희영의 News English] 해양대국 영국 “한국 이지스함 사자”</title>
-      <link>https://www.chosun.com/opinion/specialist_column/2026/12/07/JT7UFXO7WFCZBBE6O5K6E7XSUE/</link>
-      <guid>https://www.chosun.com/opinion/specialist_column/2026/12/07/JT7UFXO7WFCZBBE6O5K6E7XSUE/</guid>
-      <pubDate>2026-12-07T14:44:00.000Z</pubDate>
-      <content:encoded></content:encoded>
     </item>
     <item>
       <title>[여성논단] 5.18 성폭력 피해 여성들의 법정 증언, 그 자체가 민주화 운동이다</title>
@@ -777,83 +1414,6 @@
       <content:encoded>지난 11월 27일 서울중앙지방법원에서 1980년 5·18민주화운동 과정에서 성폭력 피해를 입은 여성 17명이 대한민국을 상대로 제기한 손해배상청구 소송의 1심 마지막 변론기일이 열렸다. 이날 피해 여성 4명은 증인으로 나서 성폭력 피해 사실과 그로 인해 지난 46년 동안 겪어온 고통을 꺼냈다. 이들의 증언이 이어지는 동안 방청석의 수많은 여성이 눈물을 훔쳤다. 피해 여성들이 법정에서 증언하는 역사적 장면은 예술가들에 의해 그림으로 남겨졌다. 1980년 5·18민주화운동 당시 계엄군에 의해 성폭력 피해를 입은 여성들은 기나긴 세월</content:encoded>
     </item>
     <item>
-      <title>[이현정의 커튼 업] 다시 오지 않을 찰나를 위하여</title>
-      <link>https://www.chosun.com/opinion/specialist_column/2026/12/08/VEAQB7Y3JZCWNLGGZKTOZZ46TU/</link>
-      <guid>https://www.chosun.com/opinion/specialist_column/2026/12/08/VEAQB7Y3JZCWNLGGZKTOZZ46TU/</guid>
-      <pubDate>2026-12-08T14:38:00.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
-      <title>[김도훈의 엑스레이] [150] 실패한 자의 자기계발</title>
-      <link>https://www.chosun.com/opinion/specialist_column/2026/12/08/HHUA7YY25JF7ZJWNMEOZ3ZQPCE/</link>
-      <guid>https://www.chosun.com/opinion/specialist_column/2026/12/08/HHUA7YY25JF7ZJWNMEOZ3ZQPCE/</guid>
-      <pubDate>2026-12-08T14:40:00.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
-      <title>[유재덕의 공유주방] [48] 새벽밥 함께한 기억의 온기</title>
-      <link>https://www.chosun.com/opinion/specialist_column/2026/12/08/OWPPZKKGRZHCJMFPMJ7DAUUCPE/</link>
-      <guid>https://www.chosun.com/opinion/specialist_column/2026/12/08/OWPPZKKGRZHCJMFPMJ7DAUUCPE/</guid>
-      <pubDate>2026-12-08T14:42:00.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
-      <title>[남성욱의 한반도 워치] 세상에 공짜는 없다, 돈이든 미인이든</title>
-      <link>https://www.chosun.com/opinion/specialist_column/2026/12/08/TBJGTDPY3RDKZLT27H7ODSIBRI/</link>
-      <guid>https://www.chosun.com/opinion/specialist_column/2026/12/08/TBJGTDPY3RDKZLT27H7ODSIBRI/</guid>
-      <pubDate>2026-12-08T14:44:00.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
-      <title>[특파원 리포트] 김정은 ‘불신 외교’의 노림수</title>
-      <link>https://www.chosun.com/opinion/correspondent_column/2026/12/08/WRPFGHNXFZBZDINIMEGX7PGWC4/</link>
-      <guid>https://www.chosun.com/opinion/correspondent_column/2026/12/08/WRPFGHNXFZBZDINIMEGX7PGWC4/</guid>
-      <pubDate>2026-12-08T14:48:00.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
-      <title>[태평로] 李 대통령이 유독 사람 구하기 힘든 이유</title>
-      <link>https://www.chosun.com/opinion/taepyeongro/2026/12/08/X3ISAEMOPNFXJIIND65VBAPEOA/</link>
-      <guid>https://www.chosun.com/opinion/taepyeongro/2026/12/08/X3ISAEMOPNFXJIIND65VBAPEOA/</guid>
-      <pubDate>2026-12-08T14:50:00.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
-      <title>[朝鮮칼럼] 부동산과 주식 망친 정부, 남은 카드는 무엇인가</title>
-      <link>https://www.chosun.com/opinion/chosun_column/2026/12/09/AE72GW7BCJDL7HS4VI5TRNQBXE/</link>
-      <guid>https://www.chosun.com/opinion/chosun_column/2026/12/09/AE72GW7BCJDL7HS4VI5TRNQBXE/</guid>
-      <pubDate>2026-12-08T14:55:00.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
-      <title>[사설] 일자리 지키려 ‘더 일하고 덜 받겠다’는  獨 벤츠 노조</title>
-      <link>https://www.chosun.com/opinion/editorial/2026/12/09/GPTJHZ7ANJECTEQ6FA7P4UR3VA/</link>
-      <guid>https://www.chosun.com/opinion/editorial/2026/12/09/GPTJHZ7ANJECTEQ6FA7P4UR3VA/</guid>
-      <pubDate>2026-12-08T15:00:00.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
-      <title>[팔면봉] 한준호 쓴 책에서 “아들 가지려면 남편 새끼발가락에 힘 꽉” 주장. 외</title>
-      <link>https://www.chosun.com/opinion/palmyeonbong/2026/12/09/CGY3ONFYRBFGJB22UVFARUTG34/</link>
-      <guid>https://www.chosun.com/opinion/palmyeonbong/2026/12/09/CGY3ONFYRBFGJB22UVFARUTG34/</guid>
-      <pubDate>2026-12-08T15:10:00.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
-      <title>[사설] 이화영 변호인이 먼저 ‘거래’ 제안, 이래도 대북송금이 조작인가</title>
-      <link>https://www.chosun.com/opinion/editorial/2026/12/09/6IA5XCWOTZFK5OBKUPGBYCSH7Q/</link>
-      <guid>https://www.chosun.com/opinion/editorial/2026/12/09/6IA5XCWOTZFK5OBKUPGBYCSH7Q/</guid>
-      <pubDate>2026-12-08T15:10:00.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
-      <title>[사설] “죽었다 깨어나도 기각 못한다”던 탄핵안, 너절한 잡동사니뿐</title>
-      <link>https://www.chosun.com/opinion/editorial/2026/12/09/UDNDYDLGLVF3RAOZZB4J2Q6RAU/</link>
-      <guid>https://www.chosun.com/opinion/editorial/2026/12/09/UDNDYDLGLVF3RAOZZB4J2Q6RAU/</guid>
-      <pubDate>2026-12-08T15:20:00.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
       <title>미국 중간선거, APEC 정상회의, 조.중 정상회담과 한반도 안팎 정세 변화</title>
       <link>http://www.tongilnews.com/news/articleView.html?idxno=218496</link>
       <guid>http://www.tongilnews.com/news/articleView.html?idxno=218496</guid>
@@ -861,130 +1421,11 @@
       <content:encoded>이재봉 (원광대학교 정치외교학.평화학 명예교수)1) 2026년 미국 중간선거 결과2026년 11월 미국 중간선거가 트럼프와 공화당의 참패로 끝났다. 민주당의 상징색인 파란색에 물결이나 파도를 덧붙인 ‘블루 웨이브 (Blue Wave)’라는 말로는 부족해 해일을 덧붙인 ‘블루 쓰나미 (Blue Tsunami)’라는 표현을 쓸 정도다. 일반적 대승을 넘어 공화당의 전통적 텃밭까지 무너뜨린 파괴적 압승이라는 뜻이다.11월 3일 투표일이 한 달이나 지난 12월 3일까지도 하원 3석 당선자가 결정되지 않았지만, 민주당은 상원과 하원의 다수당</content:encoded>
     </item>
     <item>
-      <title>[만물상] 스크린 도어와 지하철 악당</title>
-      <link>https://www.chosun.com/opinion/manmulsang/2026/12/09/JPPQVEK7XJBT5BBYEL3Z4KPCTE/</link>
-      <guid>https://www.chosun.com/opinion/manmulsang/2026/12/09/JPPQVEK7XJBT5BBYEL3Z4KPCTE/</guid>
-      <pubDate>2026-12-09T12:12:50.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
-      <title>[기고] 증안펀드로 주가 떠받치려다 코리아 디스카운트 키울 판</title>
-      <link>https://www.chosun.com/opinion/contribution/2026/12/09/6X6UT2KV5FFBNEONGQV5LI7CHM/</link>
-      <guid>https://www.chosun.com/opinion/contribution/2026/12/09/6X6UT2KV5FFBNEONGQV5LI7CHM/</guid>
-      <pubDate>2026-12-09T14:34:00.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
-      <title>[서아람의 법스타그램] [15] 딱딱한 법조타운을 사르르 녹인 찹쌀떡</title>
-      <link>https://www.chosun.com/opinion/specialist_column/2026/12/09/EV5LRTPCQNGT7IYEMCQ4YFQ7LM/</link>
-      <guid>https://www.chosun.com/opinion/specialist_column/2026/12/09/EV5LRTPCQNGT7IYEMCQ4YFQ7LM/</guid>
-      <pubDate>2026-12-09T14:36:00.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
-      <title>[이응준의 과거에서 보내는 엽서] [96] 역사가 쓰고 버린 바웬사</title>
-      <link>https://www.chosun.com/opinion/specialist_column/2026/12/09/BSY5LKXANJGKDFT5E433GGTQLQ/</link>
-      <guid>https://www.chosun.com/opinion/specialist_column/2026/12/09/BSY5LKXANJGKDFT5E433GGTQLQ/</guid>
-      <pubDate>2026-12-09T14:38:00.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
-      <title>[윤주의 이제는 국가유산] [68] 전통 연 만드는 ‘지연장’</title>
-      <link>https://www.chosun.com/opinion/specialist_column/2026/12/09/XYD5DCRGKVE7HLNWPX5KYQG3IE/</link>
-      <guid>https://www.chosun.com/opinion/specialist_column/2026/12/09/XYD5DCRGKVE7HLNWPX5KYQG3IE/</guid>
-      <pubDate>2026-12-09T14:40:00.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
-      <title>[천현우의 세상 땜질] 글쓰기·독서 강연은 AI 시대에 왜 늘어날까</title>
-      <link>https://www.chosun.com/opinion/specialist_column/2026/12/10/3BYOSET23VAEFJYDVQUE66EGOA/</link>
-      <guid>https://www.chosun.com/opinion/specialist_column/2026/12/10/3BYOSET23VAEFJYDVQUE66EGOA/</guid>
-      <pubDate>2026-12-09T14:42:00.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
-      <title>[윤희영의 News English] ‘치킨=겁쟁이’는 닭의 명예 훼손?</title>
-      <link>https://www.chosun.com/opinion/specialist_column/2026/12/09/7O72IRNJWFGRLLRDTKXLT4V2YE/</link>
-      <guid>https://www.chosun.com/opinion/specialist_column/2026/12/09/7O72IRNJWFGRLLRDTKXLT4V2YE/</guid>
-      <pubDate>2026-12-09T14:44:00.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
-      <title>[기자의 시각] 내 집 앞까지 오는 ‘유령 라이더’</title>
-      <link>https://www.chosun.com/opinion/journalist_view/2026/12/09/VDN23CHILJDADLP4UKM6JUCPJE/</link>
-      <guid>https://www.chosun.com/opinion/journalist_view/2026/12/09/VDN23CHILJDADLP4UKM6JUCPJE/</guid>
-      <pubDate>2026-12-09T14:48:00.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
-      <title>[경제포커스] ‘잠깐’이라던 非常이 日常, 그 독이 든 청구서</title>
-      <link>https://www.chosun.com/opinion/economic_focus/2026/12/09/BV2TFB3DKVHGVC367SOWRRIUEA/</link>
-      <guid>https://www.chosun.com/opinion/economic_focus/2026/12/09/BV2TFB3DKVHGVC367SOWRRIUEA/</guid>
-      <pubDate>2026-12-09T14:50:00.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
-      <title>[김창균 칼럼] 盧였다면 재판받기 싫다고 이 난리 쳤겠나</title>
-      <link>https://www.chosun.com/opinion/column/2026/12/09/U6XA3D2B4JGRZHH7PKYVFDSJWY/</link>
-      <guid>https://www.chosun.com/opinion/column/2026/12/09/U6XA3D2B4JGRZHH7PKYVFDSJWY/</guid>
-      <pubDate>2026-12-09T14:55:00.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
-      <title>[사설] 말따로 행동따로 ‘김성환 리스크’에 발목 잡힌 한국 경제</title>
-      <link>https://www.chosun.com/opinion/editorial/2026/12/10/CLCEXWKPZBFAXLGM2XHVOR2PUM/</link>
-      <guid>https://www.chosun.com/opinion/editorial/2026/12/10/CLCEXWKPZBFAXLGM2XHVOR2PUM/</guid>
-      <pubDate>2026-12-09T15:00:00.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
-      <title>[사설] K 프리미엄 시대에 ‘K사법’만 南美 수준 만든 이재명 정권</title>
-      <link>https://www.chosun.com/opinion/editorial/2026/12/10/SRUAIRGUDZHUPBJRYVWRUEH5RA/</link>
-      <guid>https://www.chosun.com/opinion/editorial/2026/12/10/SRUAIRGUDZHUPBJRYVWRUEH5RA/</guid>
-      <pubDate>2026-12-09T15:10:00.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
-      <title>[팔면봉] 前 정부 땐 수십 번도 왔는데, 올해 美 전략 자산 한반도 출현 ‘0’. 외</title>
-      <link>https://www.chosun.com/opinion/palmyeonbong/2026/12/10/H5X2W32GWFEYTCACX6DBGEJI5U/</link>
-      <guid>https://www.chosun.com/opinion/palmyeonbong/2026/12/10/H5X2W32GWFEYTCACX6DBGEJI5U/</guid>
-      <pubDate>2026-12-09T15:17:48.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
-      <title>[사설] 공무원 해고사유인 허위 학력 기재, 장관이면 괜찮은 건가</title>
-      <link>https://www.chosun.com/opinion/editorial/2026/12/10/BM3MGI4TKJDT7MPK5X6IURR2WI/</link>
-      <guid>https://www.chosun.com/opinion/editorial/2026/12/10/BM3MGI4TKJDT7MPK5X6IURR2WI/</guid>
-      <pubDate>2026-12-09T15:20:00.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
-      <title>[논설실의 뉴스 읽기] 脫석탄 선언에 17조 손실 예상인데… 올해 석탄 수입은 10% 늘어</title>
-      <link>https://www.chosun.com/opinion/2026/12/10/JMLQXX2ZRNFNBAWLXXXZU2B5KM/</link>
-      <guid>https://www.chosun.com/opinion/2026/12/10/JMLQXX2ZRNFNBAWLXXXZU2B5KM/</guid>
-      <pubDate>2026-12-09T15:46:00.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
-      <title>[바로잡습니다] 12월 3일 자 A33면 [윤희영의 News English] ’30년 만에 주인 찾은 검정 코트’에서 외</title>
-      <link>https://www.chosun.com/opinion/specialist_column/2026/12/10/LGLFRYMCDVBZFDSV2PUBNRPVTE/</link>
-      <guid>https://www.chosun.com/opinion/specialist_column/2026/12/10/LGLFRYMCDVBZFDSV2PUBNRPVTE/</guid>
-      <pubDate>2026-12-09T15:52:00.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
       <title>세계 다극화 추세와 중도보수정권 시기</title>
       <link>http://www.tongilnews.com/news/articleView.html?idxno=218505</link>
       <guid>http://www.tongilnews.com/news/articleView.html?idxno=218505</guid>
       <pubDate>2026-12-09T16:58:05.000Z</pubDate>
       <content:encoded>정성희 / 소통과혁신연구소 소장세상 만물이 그렇듯이, 사회변혁운동의 조직노선도 고정불변한 것이 아니라 국제 정세와 국내 정치경제적 조건, 민중의 사회심리적 상태, 대중운동의 발전 정도에 따라 변화해 왔다.한국의 자주민주변혁운동사를 크게 구분하면, 미소 냉전과 독재의 시대, 미국 일극 패권과 신자유주의 세계화 시대, 그리고 오늘날 세계 다극화가 진행되는 시대로 나누어 살펴볼 수 있다. 각 시대에 따라 연대연합운동과 노동운동, 진보정당운동의 위상과 상호 관계도 달라졌다.국제질서의 다극화, 한미동맹의 성격 변화, 경제적 불평등의 심화,</content:encoded>
-    </item>
-    <item>
-      <title>읽을 권리에서 AI의 해석을 바로잡을 권리까지 &apos;문해력 변화와 장애인 정보 접근&apos;</title>
-      <link>https://www.ablenews.co.kr/news/articleView.html?idxno=235006</link>
-      <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=235006</guid>
-      <pubDate>2026-12-09T17:36:00.000Z</pubDate>
-      <content:encoded>【에이블뉴스 김경식 칼럼니스트】“낯선 곳에 갈 때는 동행이 필요합니다.” 복지서비스 신청인이 이렇게 설명했는데 AI가 상담 기록에 “혼자 외출할 수 없음”이라고 요약했다고 가정해 보자. 두 문장은 언뜻 비슷하지만, 첫 문장에는 당사자가 혼자 할 수 있는 일과 도움이 필요한 조건이 함께 담겨 있다. 두 번째 문장에서는 그 구분이 사라진다. 신청인에게 중요한 것은 AI에 자신의 상황을 설명하는 능력만이 아니다. 기관에 어떤 내용이 전달되었는지 알고, 뜻이 달라졌다면 기록을 바로잡을 수 있어야 한다.이 장면에는 문자 문해력에서 디지털 리</content:encoded>
     </item>
     <item>
       <title>페미니스트와 함께하는 군대 썰 [미스터 페미니즘]</title>
@@ -1001,125 +1442,6 @@
       <content:encoded>[편집자주] 법에 따라 국가와 사회조직이 운영되고 인간관계가 규율되는 법치국가에서 법령과 그에 따른 판례의 형성과 변화는 성별에 따른 사회적 지위와 삶에 상당한 영향을 미친다. 여성신문은 법을 여성과 젠더의 관점에서 이해하고 성평등의 실현을 위해 활용할 수 있도록 [젠더법 강좌]를 연재한다. 1부는 법과 젠더 및 성평등의 관계, 2부는 한국젠더법제사, 3부는 젠더법의 현황, 4부는 젠더판례를 주제로 한다.‘국가공무원 복무규정’(대통령령)이 규정한 모성보호는 국가·지방·교육공무원 중 여성에게 적용되고 있다. &lt;“여성보건휴가 규정”은?</content:encoded>
     </item>
     <item>
-      <title>[만물상] AI번역과 ‘유령 인간’</title>
-      <link>https://www.chosun.com/opinion/manmulsang/2026/12/10/XDSFL6RII5ELVFMDCIOW2OAUTA/</link>
-      <guid>https://www.chosun.com/opinion/manmulsang/2026/12/10/XDSFL6RII5ELVFMDCIOW2OAUTA/</guid>
-      <pubDate>2026-12-10T11:43:12.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
-      <title>[기고] 미래대응기금, 원금은 지키고 수익은 국민에게 배당하자</title>
-      <link>https://www.chosun.com/opinion/contribution/2026/12/10/I2C2NNKN3VFTREZXWWRKVIGOR4/</link>
-      <guid>https://www.chosun.com/opinion/contribution/2026/12/10/I2C2NNKN3VFTREZXWWRKVIGOR4/</guid>
-      <pubDate>2026-12-10T14:32:00.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
-      <title>[황유원의 어쩌다 마주친 문장] [106] 등대의 빛</title>
-      <link>https://www.chosun.com/opinion/specialist_column/2026/12/10/7FKSV7IEBRF23DEGSVGPHPGIFM/</link>
-      <guid>https://www.chosun.com/opinion/specialist_column/2026/12/10/7FKSV7IEBRF23DEGSVGPHPGIFM/</guid>
-      <pubDate>2026-12-10T14:34:00.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
-      <title>[팀 알퍼의 런던 Eye] [65] 영국 어학연수의 쇠퇴</title>
-      <link>https://www.chosun.com/opinion/specialist_column/2026/12/10/EJGQOHJPX5HKXM7KRDLWBW6IIE/</link>
-      <guid>https://www.chosun.com/opinion/specialist_column/2026/12/10/EJGQOHJPX5HKXM7KRDLWBW6IIE/</guid>
-      <pubDate>2026-12-10T14:36:00.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
-      <title>[유광종의 漢字로 보는 중국] [48] 숙청의 효과와 부작용</title>
-      <link>https://www.chosun.com/opinion/specialist_column/2026/12/10/R3LNJ5IIG5GDVPXQDII6HSSPJE/</link>
-      <guid>https://www.chosun.com/opinion/specialist_column/2026/12/10/R3LNJ5IIG5GDVPXQDII6HSSPJE/</guid>
-      <pubDate>2026-12-10T14:38:00.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
-      <title>[이대화의 함께 들어요] [54] 멜로디 대신 근육과 포효로 듣는 록</title>
-      <link>https://www.chosun.com/opinion/specialist_column/2026/12/10/4KEJSYGTCJDGXGGZFTVESTUM2Q/</link>
-      <guid>https://www.chosun.com/opinion/specialist_column/2026/12/10/4KEJSYGTCJDGXGGZFTVESTUM2Q/</guid>
-      <pubDate>2026-12-10T14:40:00.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
-      <title>[박현모의 역사 속 반면교사] 백제 의자왕에 준 굴욕… 김춘추는 ‘통합의 기회’ 걷어찼다</title>
-      <link>https://www.chosun.com/opinion/specialist_column/2026/12/10/HPXFPDX6FJHFJCU32WR77PZE34/</link>
-      <guid>https://www.chosun.com/opinion/specialist_column/2026/12/10/HPXFPDX6FJHFJCU32WR77PZE34/</guid>
-      <pubDate>2026-12-10T14:42:00.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
-      <title>[박성민의 정치 포커스] 국민 무서운 줄 모르는 권력은 다 몰락했다</title>
-      <link>https://www.chosun.com/opinion/specialist_column/2026/12/11/JJQX5SALK5BVNLNCJEHWP35FCY/</link>
-      <guid>https://www.chosun.com/opinion/specialist_column/2026/12/11/JJQX5SALK5BVNLNCJEHWP35FCY/</guid>
-      <pubDate>2026-12-10T14:44:00.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
-      <title>[카페 2030] 불행의 값어치</title>
-      <link>https://www.chosun.com/opinion/cafe_2040/2026/12/10/M7GPO4G2HRCZPGFVCBECRA4WHU/</link>
-      <guid>https://www.chosun.com/opinion/cafe_2040/2026/12/10/M7GPO4G2HRCZPGFVCBECRA4WHU/</guid>
-      <pubDate>2026-12-10T14:46:00.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
-      <title>[특파원 리포트] 日 수첩이 보여준 경찰의 본분</title>
-      <link>https://www.chosun.com/opinion/correspondent_column/2026/12/10/VOIGAFRNDFCJXFYSBJZF3IJSAU/</link>
-      <guid>https://www.chosun.com/opinion/correspondent_column/2026/12/10/VOIGAFRNDFCJXFYSBJZF3IJSAU/</guid>
-      <pubDate>2026-12-10T14:48:00.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
-      <title>[동서남북] 북한의 최선희, 남한의 강금실</title>
-      <link>https://www.chosun.com/opinion/dongseonambuk/2026/12/10/2GQGGSMAAJHLTNTFLHTPMUEED4/</link>
-      <guid>https://www.chosun.com/opinion/dongseonambuk/2026/12/10/2GQGGSMAAJHLTNTFLHTPMUEED4/</guid>
-      <pubDate>2026-12-10T14:50:00.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
-      <title>[朝鮮칼럼] 선출된 권력도 헌법 위에 설 수는 없다</title>
-      <link>https://www.chosun.com/opinion/chosun_column/2026/12/10/BQXF372MNJB4LKGF2YKREPSAC4/</link>
-      <guid>https://www.chosun.com/opinion/chosun_column/2026/12/10/BQXF372MNJB4LKGF2YKREPSAC4/</guid>
-      <pubDate>2026-12-10T14:55:00.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
-      <title>[사설] 中 자동차 수출 1000만 대 돌파, 韓 제조업 생존을 묻는 경고</title>
-      <link>https://www.chosun.com/opinion/editorial/2026/12/11/G6OTSVXL2RDMLI5MHDJ7WBZEXY/</link>
-      <guid>https://www.chosun.com/opinion/editorial/2026/12/11/G6OTSVXL2RDMLI5MHDJ7WBZEXY/</guid>
-      <pubDate>2026-12-10T15:00:00.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
-      <title>[팔면봉] 유엔 특별보고관, “판결 마음에 안 든다고 대법원장 쫓아내나”. 외</title>
-      <link>https://www.chosun.com/opinion/palmyeonbong/2026/12/11/PS25LZKXGVFQJLUOARZ7F2C4UA/</link>
-      <guid>https://www.chosun.com/opinion/palmyeonbong/2026/12/11/PS25LZKXGVFQJLUOARZ7F2C4UA/</guid>
-      <pubDate>2026-12-10T15:10:00.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
-      <title>[사설] 이런 청문회 지켜보는 것 자체가 고통이다</title>
-      <link>https://www.chosun.com/opinion/editorial/2026/12/11/N3CG47SXI5GLFBJNC37Q6F3D5E/</link>
-      <guid>https://www.chosun.com/opinion/editorial/2026/12/11/N3CG47SXI5GLFBJNC37Q6F3D5E/</guid>
-      <pubDate>2026-12-10T15:10:00.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
-      <title>[사설] 대법원장 탄핵 방조한 대통령, 헌법수호 의무 위반 아닌가</title>
-      <link>https://www.chosun.com/opinion/editorial/2026/12/11/ELGTGIBPXBEMHP72CG33JIPFMU/</link>
-      <guid>https://www.chosun.com/opinion/editorial/2026/12/11/ELGTGIBPXBEMHP72CG33JIPFMU/</guid>
-      <pubDate>2026-12-10T15:20:00.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
-      <title>화가이자 SF 성장 웹툰 작가 손제형, 출간과 동시에 전시회 열어</title>
-      <link>https://www.ablenews.co.kr/news/articleView.html?idxno=235209</link>
-      <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=235209</guid>
-      <pubDate>2026-12-10T16:09:00.000Z</pubDate>
-      <content:encoded>【에이블뉴스 서인환 칼럼니스트】 손제형 작가는 화가이기도 하지만 SF 성장 웹툰 작가이다. 2024년 &lt;몬스터 코맷1&gt;을 출간하고 2년 만에 &lt;몬스터 코멧2&gt;를 출간했다.몬스터는 과거에는 괴물로서 장애인이었다. 요즘은 몬스터를 다른 모양을 하고 있지만 특별한 능력을 가진 자로 인식한다. 용깨비 행성에서 변방으로 밀려나 살던 종족 중에서 주인공 알로는 다른 모습으로 태어난다. 종족에게서도 쫓겨나 광야에서 공룡들과 대결하며 자기 수련을 쌓는다.우주여행을 하고 싶어하는 지구의 불시착 소녀 소영과 우주여행을 떠나려 하지만 우주는 너무나 위</content:encoded>
-    </item>
-    <item>
       <title>KBS 사장 국회 청문회 유지해야 할까</title>
       <link>https://www.mediatoday.co.kr/news/articleView.html?idxno=339046</link>
       <guid>https://www.mediatoday.co.kr/news/articleView.html?idxno=339046</guid>
@@ -1134,46 +1456,11 @@
       <content:encoded>영국 옥스퍼드대가 AI로 제작해 유포된 저품질 선전물을 뜻하는 ‘슬로파간다’(Slopaganda)를 2026년 올해의 단어로 선정했다. 슬로파간다의 전방위적 침투 속에 사실과 거짓을 구별하는 언론의 역할이 더욱 중요해졌지만, 언론계 역시 AX 전환(AI Transformation)이란 흐름 속에 ‘제로 클릭’이란 현실을 마주하며 혼란스러운 현실이다. AI 시대 언론인들의 우려는 적지 않다. 전국언론노동조합이 조합원 1412명을 상대로 실시한 여론조사에서 ‘AI가 직무를 대체할 것’(79.6%), ‘신규 채용이 감소할 것’(75.6%</content:encoded>
     </item>
     <item>
-      <title>영유아 검진에서 노년의 돌봄까지, 장애인 정책은 삶의 전환을 잇고 있는가</title>
-      <link>https://www.ablenews.co.kr/news/articleView.html?idxno=235128</link>
-      <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=235128</guid>
-      <pubDate>2026-12-10T17:25:00.000Z</pubDate>
-      <content:encoded>【에이블뉴스 김경식 칼럼니스트】영유아 건강검진에서 ‘심화평가 권고’를 받은 보호자에게 당장 필요한 것은 아이가 어디에서, 언제 정밀검사를 받을 수 있는지에 대한 답이다. 척수손상을 입고 퇴원하는 사람에게는 병원에서 익힌 동작을 자기 집 현관에서도 쓸 수 있는지가 중요하다. 발달장애 청소년과 가족에게는 졸업 후 첫 월요일을 어디서 누구와 보낼지가, 오랫동안 활동지원을 이용한 장애인에게는 예순다섯 살이 된 뒤에도 익숙한 도움을 받아 출근할 수 있을지가 절실하다. 이 장면들을 관통하는 질문이 있다. 지원이 필요하다는 사실을 확인한 뒤,</content:encoded>
-    </item>
-    <item>
       <title>장애인 콜택시를 기다리며 “미안함과 고단함 견디기”</title>
       <link>https://www.ablenews.co.kr/news/articleView.html?idxno=235222</link>
       <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=235222</guid>
       <pubDate>2026-12-10T17:26:00.000Z</pubDate>
       <content:encoded>저녁 9시 30분. “거기 말고요. 혜화역이라면서요. 4번 출구로 나오세요.”기사님의 목소리에 예민함이 느껴져 아무 말도 못 하고 4번 출구로 향한다. 덜컹거리는 전동휠체어 소리가 오늘따라 더 요란하고 미웠다. 택시와 버스를 타고 내리는 사람들을 지나치며 나도 드디어 택시를 타고 집에 갈 수 있겠구나라는 생각에. 기사님의 말투마저도 반가웠다. 2시간 동안 기다린 보람과 고단함. 두 감정 중 보람을 택했다.“아이고.. 허리야.. 퇴근하려다가 콜센터에서 하도 부탁하길래 왔어요.”라는 기사님의 말에 잠시나마 보람을 느꼈던 내 감정이 움츠</content:encoded>
-    </item>
-    <item>
-      <title>[기고]국군사관학교, 시대 변화 대응하되 3군 정신 계승해야</title>
-      <link>https://www.khan.co.kr/article/202612102005005/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=opinion_news</link>
-      <guid>https://www.khan.co.kr/article/202612102005005/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=opinion_news</guid>
-      <pubDate>2026-12-10T20:05:00.000Z</pubDate>
-      <content:encoded>1944년 7월, 연합군의 폭격으로 파리 근교 생시르 사관학교 교정이 무너졌다. 나폴레옹이 세운 지 140여년 만에 프랑스 장교의 요람이 잿더미가 된 것이다. 이듬해 프랑스는 장교 양성기관을 브르타뉴의 군 훈련장인 코에트키당으로 옮기기로 했다. 반발이 거셌다. 적지 않은 장교와 동문이 옛 생시르 교정으로 돌아가야 한다고 주장했다. 그러나 이전을 주도한 드 ···</content:encoded>
-    </item>
-    <item>
-      <title>[사유와 성찰]행복의 조건</title>
-      <link>https://www.khan.co.kr/article/202612102005015/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=opinion_news</link>
-      <guid>https://www.khan.co.kr/article/202612102005015/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=opinion_news</guid>
-      <pubDate>2026-12-10T20:05:01.000Z</pubDate>
-      <content:encoded>사람이 행복해지려면 무엇이 필요하냐고 물으면 열이면 열 모두 ‘돈’이라고 답할 것이다. 그런데 돈이 아무리 중요해도 인생의 목표가 돈이라면 과연 인생에 어떤 영향을 줄지 생각해봐야 한다. 우선 지금보다 많은 돈을 벌면 더 행복해질지 점검해볼 필요가 있다.미국의 억만장자 마흔아홉명을 대상으로 행복도를 조사했다. 조사 결과 이들이 느끼는 행복의 정도는 가난한 ···</content:encoded>
-    </item>
-    <item>
-      <title>[정지아의 선물]못난이 모과차</title>
-      <link>https://www.khan.co.kr/article/202612102006005/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=opinion_news</link>
-      <guid>https://www.khan.co.kr/article/202612102006005/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=opinion_news</guid>
-      <pubDate>2026-12-10T20:06:00.000Z</pubDate>
-      <content:encoded>오래전 한 친구가 모과차를 줬다. 못난이 모과지만 자기 농장에서 딴 걸 직접 담갔다며 자랑이 이만저만 아니었다. 꿀에 재어 몸에도 좋을 거라나. 자기가 좋아서 주고는 뭘 저리 생색을 내나, 받으면서도 기분이 썩 유쾌하지 않았다. 원래 말이 많고 나서기 좋아하는 친구라 그리 가까운 사이가 아니기도 했다. 가깝지 않은 사람에게 받은 선물을 어지간히 불편해하던,···</content:encoded>
-    </item>
-    <item>
-      <title>[김태일의 좋은 정부 만들기]미래대응기금과 국가채무의 기회비용</title>
-      <link>https://www.khan.co.kr/article/202612102009005/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=opinion_news</link>
-      <guid>https://www.khan.co.kr/article/202612102009005/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=opinion_news</guid>
-      <pubDate>2026-12-10T20:09:00.000Z</pubDate>
-      <content:encoded>어쩌다보니 내년도 예산안이 발표된 9월 이후 세 번 내리 이 칼럼의 주제는 미래대응기금이었다. 미래대응기금은 목적, 재원 조달, 운영 방식 등 여러 면에서, 긍정적이든 부정적이든, 대한민국 재정 역사상 처음 경험하는 기금이다. 기대가 크지만, 우려는 그보다 더욱 크다. 그래서 출범 전에 제대로 만들라는 뜻에서 반복해서 문제점을 지적했다. 다수 전문가가 지난···</content:encoded>
     </item>
     <item>
       <title>[김경의 별잇기 예술여행]앤 카슨의 ‘여우’로부터 이창동의 ‘바다’로</title>
@@ -1204,13 +1491,6 @@
       <content:encoded>【에이블뉴스 김양희 칼럼니스트】 한국에서 장애인의 노동은 여전히 불안정성 위에 놓여 있다. 고용의 대부분이 단기 계약, 사업 단위 운영, 낮은 임금, 불명확한 업무 기준의 영향을 크게 받기 때문이다.겉으로는 고용의무제와 공공일자리 확대 등 제도가 정착해 가는 것처럼 보이지만, 안정적인 노동환경과는 여전히 거리가 있다. 장애인 노동시장은 구조적으로 변동성이 크고, 이는 곧 노동자 개인에게 “언제든 잘릴 수 있는 일자리”라는 압박으로 이어진다.특히 장애 당사자가 많이 종사하는 복지기관·시설·상담·활동지원·행정 분야는 예산과 사업의 지속</content:encoded>
     </item>
     <item>
-      <title>[만물상] 민노총 3선의 배경</title>
-      <link>https://www.chosun.com/opinion/manmulsang/2026/12/11/JR4O555BERB6PG62MPFMZJ2GNM/</link>
-      <guid>https://www.chosun.com/opinion/manmulsang/2026/12/11/JR4O555BERB6PG62MPFMZJ2GNM/</guid>
-      <pubDate>2026-12-11T10:52:04.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
       <title>국가의 자격심사, 국민의 생존심사 Part 3. TF에 관한 그럴듯한 소설</title>
       <link>https://www.ablenews.co.kr/news/articleView.html?idxno=235185</link>
       <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=235185</guid>
@@ -1223,69 +1503,6 @@
       <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=235134</guid>
       <pubDate>2026-12-11T12:58:00.000Z</pubDate>
       <content:encoded>【에이블뉴스 조주희 칼럼니스트】오는 12월 13일은 유엔 장애인권리협약(Convention on the Rights of Persons with Disabilities, CRPD)이 채택된 지 20주년이 되는 날이다. 유엔 공식 조약 자료와 국가인권위원회의 국제인권규범 자료에 따르면, 이 협약은 지난 2006년 12월 13일 유엔총회에서 채택되어 2008년 5월 3일 국제적으로 발효되었다. 우리나라는 2008년 12월 11일 비준서를 기탁하였으며, 2009년 1월 10일부터 국내에서 효력이 발생하였다.장애인권리협약은 장애인의 존엄성</content:encoded>
-    </item>
-    <item>
-      <title>[기자의 시각] 학력 콤플렉스 나도 겪었다</title>
-      <link>https://www.chosun.com/opinion/journalist_view/2026/12/11/CIJLC24INJGRLHHTN77O4YXILA/</link>
-      <guid>https://www.chosun.com/opinion/journalist_view/2026/12/11/CIJLC24INJGRLHHTN77O4YXILA/</guid>
-      <pubDate>2026-12-11T14:35:00.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
-      <title>[정수윤의 길을 걸으며] [58] 고독은 마을에 있다</title>
-      <link>https://www.chosun.com/opinion/specialist_column/2026/12/11/VD5SZYJKTRB4LN23UWDNPDRBTQ/</link>
-      <guid>https://www.chosun.com/opinion/specialist_column/2026/12/11/VD5SZYJKTRB4LN23UWDNPDRBTQ/</guid>
-      <pubDate>2026-12-11T14:36:00.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
-      <title>[에스프레소] 너무 매워서 죽을 맛</title>
-      <link>https://www.chosun.com/opinion/espresso/2026/12/11/QYHF7GRE2JGFRAT5GRJQJ74JWM/</link>
-      <guid>https://www.chosun.com/opinion/espresso/2026/12/11/QYHF7GRE2JGFRAT5GRJQJ74JWM/</guid>
-      <pubDate>2026-12-11T14:37:00.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
-      <title>[박진배의 공간과 스타일] [369] 상자에 담는다는 것</title>
-      <link>https://www.chosun.com/opinion/specialist_column/2026/12/11/WN66WLU24BGVPAQVAH3GVPDKPQ/</link>
-      <guid>https://www.chosun.com/opinion/specialist_column/2026/12/11/WN66WLU24BGVPAQVAH3GVPDKPQ/</guid>
-      <pubDate>2026-12-11T14:38:00.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
-      <title>[박정훈 칼럼] ‘친형 강제입원’이 모범 행정이란 말입니까</title>
-      <link>https://www.chosun.com/opinion/column/2026/12/11/VYNG4BRHPRGI5GLQA24SQR2MFQ/</link>
-      <guid>https://www.chosun.com/opinion/column/2026/12/11/VYNG4BRHPRGI5GLQA24SQR2MFQ/</guid>
-      <pubDate>2026-12-11T14:55:00.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
-      <title>[사설] 결국 새로 뽑은 적십자 회장, ‘포용’ 말도 꺼내지 마라</title>
-      <link>https://www.chosun.com/opinion/editorial/2026/12/12/GO2FVCYS75C5ZH3MH6ALZ7A3TM/</link>
-      <guid>https://www.chosun.com/opinion/editorial/2026/12/12/GO2FVCYS75C5ZH3MH6ALZ7A3TM/</guid>
-      <pubDate>2026-12-11T15:00:00.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
-      <title>[팔면봉] “정치에서 가장 나쁜 건 거짓말, 주권자가 골라내야 한다”던 대통령. 외</title>
-      <link>https://www.chosun.com/opinion/palmyeonbong/2026/12/12/TOOUHYDXTZFYFKCC2GK6XPHSGU/</link>
-      <guid>https://www.chosun.com/opinion/palmyeonbong/2026/12/12/TOOUHYDXTZFYFKCC2GK6XPHSGU/</guid>
-      <pubDate>2026-12-11T15:10:00.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
-      <title>[사설] “무엇이 내란인가” 묻는 대학가 시국선언 봇물</title>
-      <link>https://www.chosun.com/opinion/editorial/2026/12/12/EMWTUVO3RZB2HFV7RQSN6H5Z34/</link>
-      <guid>https://www.chosun.com/opinion/editorial/2026/12/12/EMWTUVO3RZB2HFV7RQSN6H5Z34/</guid>
-      <pubDate>2026-12-11T15:10:00.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
-      <title>[사설] 헌재, 대법원장 탄핵 심판을 최단시일 내에 결론 내야 한다</title>
-      <link>https://www.chosun.com/opinion/editorial/2026/12/12/7LXDLVHYPNDEJDDMB6QENPBMFE/</link>
-      <guid>https://www.chosun.com/opinion/editorial/2026/12/12/7LXDLVHYPNDEJDDMB6QENPBMFE/</guid>
-      <pubDate>2026-12-11T15:20:00.000Z</pubDate>
-      <content:encoded></content:encoded>
     </item>
     <item>
       <title>방문재활 서비스를 받을 자격과 이용 방법</title>
@@ -1393,13 +1610,6 @@
       <content:encoded>곽태환 박사 (전 통일연구원 원장) 요약본고는 북한 핵능력이 고도화된 상황에서 한반도 평화공존의 조건을 재조명한다. 핵억제와 전략적 안정성, 위기관리 개념을 바탕으로 미국–소련, 미국–중국, 인도–파키스탄 비교사례를 분석했다. 그 결과, 핵보유국 간 억제 구조는 전면전 억제에 기여하지만 제한적 위기와 국지 충돌의 위험은 여전히 남음을 확인했다. 따라서 핵보유 현실을 전제로 평화관리(Peace Management)의 필요성이 강조된다. 본고는 이러한 관점에서 핵억제–평화관리 모형(NDPM)과 한반도평화관리 모형(KPPM)을 제안하였다</content:encoded>
     </item>
     <item>
-      <title>[만물상] 크리스마스 휴전</title>
-      <link>https://www.chosun.com/opinion/manmulsang/2026/12/13/NUJ3SOCBZJE43PRUW5D5RVGAFM/</link>
-      <guid>https://www.chosun.com/opinion/manmulsang/2026/12/13/NUJ3SOCBZJE43PRUW5D5RVGAFM/</guid>
-      <pubDate>2026-12-13T10:48:58.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
       <title>[강준만 시론] 이 대통령, 지자체장 시절의 낡은 습관에서 탈출해야</title>
       <link>https://www.sisajournal.com/news/articleView.html?idxno=397043</link>
       <guid>https://www.sisajournal.com/news/articleView.html?idxno=397043</guid>
@@ -1407,178 +1617,11 @@
       <content:encoded>“‘석기시대’라는 비유까지 들 정도로 충격은 컸다. 공중전화에 줄이 서는 진풍경이 벌어지는가 하면, 가게에서는 현금을 내야 했다.” 2018년 11월24일 일어난 서울 KT 아현지사 화재의 충격을 다룬 중앙일보 사설이다. 그 작은 화재 하나가 세계 최고의 초연결 사회라며 뻐기던 한국의 기본적인 사회 인프라 작동을 중지시킨 사태의 충격은 컸다. 초연결은 ‘연결과잉’이라는 인식과 공포가 확산되었지만, 그건 인공지능처럼 가공할 폐해를 알았다고 해서 멈출 수 있는 건 아니었다. 연결과잉은 단지 기술 분야에서만 일어나는 건 아니다. 정치가</content:encoded>
     </item>
     <item>
-      <title>평화쇼만 하다 ‘비핵화 골든 타임’ 놓쳐… 北, 핵 군축 협상 나설 것</title>
-      <link>https://www.chosun.com/opinion/2026/12/13/SKDN66JR6FG7LHJ7MKNEXIIDOY/</link>
-      <guid>https://www.chosun.com/opinion/2026/12/13/SKDN66JR6FG7LHJ7MKNEXIIDOY/</guid>
-      <pubDate>2026-12-13T14:31:00.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
-      <title>[강양구의 블랙박스] AI가 끝장낸 시험, 이제 ‘평판’이 사람을 고른다</title>
-      <link>https://www.chosun.com/opinion/specialist_column/2026/12/13/ZIPZZCNTEBDP5PFEMX4HKEZCN4/</link>
-      <guid>https://www.chosun.com/opinion/specialist_column/2026/12/13/ZIPZZCNTEBDP5PFEMX4HKEZCN4/</guid>
-      <pubDate>2026-12-13T14:32:00.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
-      <title>[조용헌 살롱] [1556] 젠슨 황의 財多身弱</title>
-      <link>https://www.chosun.com/opinion/specialist_column/2026/12/13/ZHORYAK4FNELDDB4DTHMDMOUXE/</link>
-      <guid>https://www.chosun.com/opinion/specialist_column/2026/12/13/ZHORYAK4FNELDDB4DTHMDMOUXE/</guid>
-      <pubDate>2026-12-13T14:33:00.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
-      <title>[기고] 세계유산 보존·개발 갈등, 지자체 도시계획에 원칙 담아 풀어야</title>
-      <link>https://www.chosun.com/opinion/contribution/2026/12/13/OUJBB4TLLVDDHJUO6ERJG67IOE/</link>
-      <guid>https://www.chosun.com/opinion/contribution/2026/12/13/OUJBB4TLLVDDHJUO6ERJG67IOE/</guid>
-      <pubDate>2026-12-13T14:34:00.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
-      <title>[특파원 리포트] 美 민주당, 韓 민주당서 배울까</title>
-      <link>https://www.chosun.com/opinion/correspondent_column/2026/12/13/K4KBPDXBA5BB3DGDGERKIJMS4U/</link>
-      <guid>https://www.chosun.com/opinion/correspondent_column/2026/12/13/K4KBPDXBA5BB3DGDGERKIJMS4U/</guid>
-      <pubDate>2026-12-13T14:35:00.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
       <title>[문태준의 가슴이 따뜻해지는 詩] [151] 할머니가 쓰던 말</title>
       <link>https://www.chosun.com/opinion/specialist_column/2026/12/13/GKWCU2TEMJDETI7FSOUJDN6X24/</link>
       <guid>https://www.chosun.com/opinion/specialist_column/2026/12/13/GKWCU2TEMJDETI7FSOUJDN6X24/</guid>
       <pubDate>2026-12-13T14:36:00.000Z</pubDate>
       <content:encoded></content:encoded>
-    </item>
-    <item>
-      <title>[광화문·뷰] 민주당은 조희대 탄핵버튼 잘못 눌렀다</title>
-      <link>https://www.chosun.com/opinion/column/2026/12/14/BMBMIDFE5JFWVPWIWVLQ5EFMSY/</link>
-      <guid>https://www.chosun.com/opinion/column/2026/12/14/BMBMIDFE5JFWVPWIWVLQ5EFMSY/</guid>
-      <pubDate>2026-12-13T14:37:00.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
-      <title>[임희윤의 一日一板] [8] 전쟁보다 위대한, 천사의 깃털</title>
-      <link>https://www.chosun.com/opinion/specialist_column/2026/12/13/YTJVMO3F25D6VKRDPY3CFSIJGU/</link>
-      <guid>https://www.chosun.com/opinion/specialist_column/2026/12/13/YTJVMO3F25D6VKRDPY3CFSIJGU/</guid>
-      <pubDate>2026-12-13T14:38:00.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
-      <title>[朝鮮칼럼] 북·중·러에 잠식되는 대한민국 땅·바다·하늘</title>
-      <link>https://www.chosun.com/opinion/chosun_column/2026/12/13/FOVRI5DDGRGNXLFYJDZXRJH4P4/</link>
-      <guid>https://www.chosun.com/opinion/chosun_column/2026/12/13/FOVRI5DDGRGNXLFYJDZXRJH4P4/</guid>
-      <pubDate>2026-12-13T14:55:00.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
-      <title>[사설] 국민이 걱정하는 건 ‘강남 종부세’ 아닌 ‘전월세 대란’</title>
-      <link>https://www.chosun.com/opinion/editorial/2026/12/14/ADCJYUTMIFFYZAPQUG5C3WKU7Y/</link>
-      <guid>https://www.chosun.com/opinion/editorial/2026/12/14/ADCJYUTMIFFYZAPQUG5C3WKU7Y/</guid>
-      <pubDate>2026-12-13T15:00:00.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
-      <title>[팔면봉] 李 “투기 전수 조사” 어르고, 비서실장 “설에 돈 풀 것” 달래고. 외</title>
-      <link>https://www.chosun.com/opinion/palmyeonbong/2026/12/14/FMCWBOZVNNEMBGGWAOHYMFKGEE/</link>
-      <guid>https://www.chosun.com/opinion/palmyeonbong/2026/12/14/FMCWBOZVNNEMBGGWAOHYMFKGEE/</guid>
-      <pubDate>2026-12-13T15:10:00.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
-      <title>[사설] ‘거짓말’ 장관 후보, 與엔 “형님 송구” 국민엔 “책임 묻겠다”니</title>
-      <link>https://www.chosun.com/opinion/editorial/2026/12/14/BDMBY4GNLBB5JJB37RWY45ZUJE/</link>
-      <guid>https://www.chosun.com/opinion/editorial/2026/12/14/BDMBY4GNLBB5JJB37RWY45ZUJE/</guid>
-      <pubDate>2026-12-13T15:10:00.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
-      <title>[사설] 대학가 시국선언에 “탄핵 취지 잘 몰라서”라는 권력의 오만</title>
-      <link>https://www.chosun.com/opinion/editorial/2026/12/14/SZKHXDGQ3ZAOTOTZIGCXMVNLO4/</link>
-      <guid>https://www.chosun.com/opinion/editorial/2026/12/14/SZKHXDGQ3ZAOTOTZIGCXMVNLO4/</guid>
-      <pubDate>2026-12-13T15:20:00.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
-      <title>[정치평론] AI 시대 전쟁, 워 머신이 다가온다</title>
-      <link>https://www.newscj.com/news/articleView.html?idxno=3457130</link>
-      <guid>https://www.newscj.com/news/articleView.html?idxno=3457130</guid>
-      <pubDate>2026-12-13T17:51:28.000Z</pubDate>
-      <content:encoded>
-        박상병 시사평론가
-        
-        &lt;img alt=&quot;&quot; src=&quot;https://www.newscj.com/news/photo/202612/3457130_3587814_4913.jpg&quot; /&gt;
-        
-        
-        
-        지난 7일 중국 광둥성 주하이(珠海)에서 개막한 제16회 중국국제항공우주박람회(주하이 에어쇼)는 전 세계에 적잖은 충격을 안겼다. 이번 주하이 에어쇼는 AI 시대의 &amp;lsquo;미래 전쟁&amp;rsquo;이 어떻게 진화하고 있는지를 생생하게 보여줬기 때문이다. 미래 전쟁의 핵심은 &amp;lsquo;무인화와 지능화&amp;rsquo;에 달렸다.
-        
-        중국은 이번에 자체 개발한 고속 드론 시스템 두 가지 모델(CS-200, CS-500)을 처음으로 공개했다. 터보제트 엔진을 탑재해 마하 0.5 속도로 비행할 수 있으며, 중국은 연간 10만대를 생산할 수 있다고 밝혔다. 속도와 생산량만 엄청난 게 아니다. 지능형 자동 전투 관리 기능이 탑재돼 전장 상황에 맞춰 전술적 대응이 가능하며, 군 지휘 체계와도 호환할 수 있다. 목표물에 대규모로 이동해 직접 타격을 가할 수 있는 저비용&amp;middot;고가치의 지능형 전술 무기인 셈이다.
-        
-        주하이 에어쇼의 충격은 드론만이 아니다. 실제 인간 병사와 같은 체격의 이족 보행 전투 로봇 &amp;lsquo;다성(大聖)&amp;rsquo;도 선보였다. 말로만 듣던 군용 휴머노이드의 출현이다. 인간 병사와 함께 작전에 나설 수 있도록 설계됐다. 다성은 방탄복과 헬멧을 착용하고 전투는 물론 정찰과 포복, 폭발물 설치도 수행할 수 있다. 그리고 휘하에 &amp;lsquo;로봇늑대(机器狼)&amp;rsquo;를 지휘해 정보 수집, 정찰, 타격, 폭파 임무를 더 효율적으로 수행할 수 있다. 중화기로 무장한 &amp;lsquo;로봇호랑이(机器虎)&amp;rsquo;도 함께했다.
-        
-        중국은 지금 미래 전쟁에 대비해 군사용 피지컬 AI 포트폴리오를 계속 확대하고 있는 것이다. 물론 실전에 투입시켜 전투력을 과시하기엔 시기상조다. 하지만 앞으로 5년 뒤쯤에는 전혀 다른 피지컬 AI 전투부대로 탈바꿈할 수도 있는 일이다. 이건 상상이 아니라 현실이다.
-        
-        중국이 군사용 피지컬 AI에 집중하고 있다면, 미국은 AI 무인 전투기 개발에 집중하고 있다. 이를 F-35 전투기, 차세대 스텔스 전투기 등과 원팀으로 운용하겠다는 &amp;lsquo;유&amp;middot;무인 복합체계(MUM-T)&amp;rsquo;가 핵심이다. 더 나아가 MUM-T의 범위를 육상과 해상까지 전 영역으로 연결하겠다는 것이다. 이를 위해 미 국방부는 오픈AI, 구글, 엔비디아, 스페이스X 등과 협력해 미래 전쟁의 주도권을 확실히 장악하겠다는 계획이다.
-        
-        미국은 이미 &amp;lsquo;우주군(USSF)&amp;rsquo;을 창설해 육&amp;middot;해&amp;middot;공 연합 군사작전의 핵심 기능을 맡고 있다. 게다가 글로벌 미사일 경보 및 추적 시스템을 갖추고 있으며, 글로벌 GPS 위성망까지 통제하고 있다. 이에 맞서 중국도 중앙군사위 직속으로 &amp;lsquo;군사우주부대(ASF)&amp;rsquo;를 신설해 운용하고 있지만 주로 인도&amp;middot;태평양 지역에 국한돼 있다. 최근엔 위성까지 타격할 수 있는 미사일 개발에 나서 미국을 긴장시키고 있지만 아직은 미국에 미치지 못하고 있다.
-        
-        지난 10일 밀러(David N. Miller Jr.) 미 우주사령부우주군 사령관 지명자는 상원 군사위 답변에서 미국의 우주 패권을 중국이 위협하고 있다며 경고 메시지를 냈다.
-        
-        밀러는 &amp;ldquo;중국이 미국의 궤도상 시스템과 감시&amp;middot;표적 설정 능력을 손상하거나 파괴하기 위한 지상 및 우주 무기를 확대, 고도화하고 있다&amp;rdquo;고 밝혔다. 중국이 미국의 우주 자산을 공격할 무기 체계를 빠르게 구축하고 있다는 얘기다. 여기에는 사이버 공격 무기를 비롯해 대위성 미사일, 통신, 레이저, 위성 등이 포함돼 있다고 설명했다. 우주도 거대한 전장으로 바뀌고 있음을 단적으로 보여주는 대목이다. 미국의 우주 패권에 대한 중국의 도전은 예상보다 훨씬 빠르다. 중국은 지구에서 발사된 미사일을 우주에서 요격하는 기술까지 선보였다. 옛날 만화영화에서나 보던 그 광경이 이젠 우리 눈앞에서 펼쳐지고 있는 것이다.
-        
-        이런 현실에서 &amp;lsquo;AI 시대&amp;rsquo;엔 대한민국도 그 중심이 되겠다며 &amp;lsquo;글로벌 AI 3대 강국&amp;rsquo;을 천명한 이재명 대통령의 통찰력과 의지는 높게 평가할 대목이다. 선언만이 아니라 올해에만 10조원 규모의 재정을 편성했고 대통령 직속의 컨트롤타워까지 구축했다. 이미 호남 등 주요 지역을 중심으로 &amp;lsquo;3대 메가프로젝트&amp;rsquo;도 추진되고 있다.
-        
-        여기에 삼성, SK 등 주요 기업이 투자하는 비용까지 합치면 천문학적 규모다. 우리나라도 최근 사이버 공격으로 정부와 기업 할 것 없이 피해가 속출하고 있지만, 미국 메릴랜드주는 AI 기반의 사이버 공격으로 첫 비상사태까지 선포했다. 하지만 사후약방문식으론 AI를 막을 수 없다. 지난 10일 이 대통령이 직접 국가 차원의 사이버보안 현안을 챙기고 나선 것도 이런 배경이다. 경제와 안보를 위협하는 사이버 공격을 민&amp;middot;관&amp;middot;군이 입체적으로 방어 체계를 구축하겠다는 것이다. 글로벌 AI 3대 강국을 지향하면서 사이버보안이 뻥뻥 뚫린다면 그건 모욕적인 것이다.
-        
-        AI 기술은 빅테크 기업도 놀랄 만큼 충격적으로 발전하고 있다. 얼마 전까지 주류였던 생성형 AI와 검색 증강 생성(RAG)도 구식이 돼버렸다. 이젠 AI 에이전트(AI Agent)가 관련 데이터를 이해하고 스스로 판단해서 실제 업무까지 수행하는 &amp;lsquo;에이전틱 AI(Agentic AI) 기술&amp;rsquo;로 나아가고 있다. 정부와 기업만이 아니라 전쟁도 그렇게 패러다임이 바뀌고 있음을 직시해야 한다.
-        
-        올 초 개봉한 패트릭 휴즈(Patrick Hughes) 감독의 &amp;lt;워 머신: 전쟁 기계&amp;gt;이란 영화를 보면, 인간을 사냥하는 괴물 기계가 등장한다. 옛날 같으면 그냥 한 편의 SF 영화 정도로 넘겼을 것이다. 마치 터미네이터처럼 말이다. 그러나 그 옛날은 진짜 옛날일 뿐이다. 워 머신이나 터미네이터가 인간을 사냥하는 날이 점점 다가오고 있다는 생각을 지울 수 없다. 전 세계가 공동으로 행동에 나서지 않으면 그날은 더 빨라질 것이다. 영화 대사에도 나오지만 인간은 AI를 이길 수 없다.
-      </content:encoded>
-    </item>
-    <item>
-      <title>[천지만평] 2026년 12월 14일자</title>
-      <link>https://www.newscj.com/news/articleView.html?idxno=3457132</link>
-      <guid>https://www.newscj.com/news/articleView.html?idxno=3457132</guid>
-      <pubDate>2026-12-13T17:52:53.000Z</pubDate>
-      <content:encoded>
-        VOL. 2413
-        
-        
-        &lt;img alt=&quot;ⓒ천지일보 2026.12.13.&quot; src=&quot;https://www.newscj.com/news/photo/202612/3457132_3587817_5231.jpg&quot; /&gt;
-        ⓒ천지일보 2026.12.13.
-        
-        
-        
-        김진호 화백
-      </content:encoded>
-    </item>
-    <item>
-      <title>[통일논단] 북한군의 동계훈련, 굶주림과 사투의 시간</title>
-      <link>https://www.newscj.com/news/articleView.html?idxno=3457131</link>
-      <guid>https://www.newscj.com/news/articleView.html?idxno=3457131</guid>
-      <pubDate>2026-12-13T17:55:19.000Z</pubDate>
-      <content:encoded>
-        안찬일 ㈔세계북한연구센터 이사장
-        
-        &lt;img alt=&quot;&quot; src=&quot;https://www.newscj.com/news/photo/202612/3457131_3587815_5048.jpg&quot; /&gt;
-        
-        
-        
-        북한군의 동계훈련은 새 학기 전투정치훈련으로 12월 1일 시작된다. 벌써 시작된 지 14일째다. 북한의 현지 소식통은 겨울 훈련을 앞둔 지난달 말, 친척집 방문이나 개인 일로 병영과 관사를 비운 북한 군인 및 가족들에게 즉시 돌아오라는 통보가 내려졌다고 전했다. 사실 공식 훈련기간이 아닐 때 북한군은 사실상 노동자&amp;middot;농민군이다. 각종 건설공사와 농촌지원 등으로 군복 입은 노동자와 농민으로 전락하는 것이다. 대표적 통보지역을 사례로 들어보면 평안북도 곽산군의 부대들이다.
-        
-        지난 겨울 북한군 훈련장에서는 험한 일이 벌어졌다고 한다. 올해 1월 강원도 평강군의 5군단 병사들은 무기를 포함해 20㎏을 메고 산길 10㎞를 걸었다. 완전무장 행군은 매주 토요일 반복됐다. 버티지 못한 병사가 매주 나왔고 병원에도 대거 입원했다. 양강도 갑산군 10군단에서는 장교들이 쓰러진 병사를 치료하는 대신 꾀병이라며 발로 차고 욕설을 퍼부었다는 전언까지 나왔다. 작업 기간에는 그럭저럭 후방공급이 좀 되지만 병영에만 머물면 공급이 안 돼 병사들이 더 굶주리게 된다.
-        
-        10군단 병사들은 방독면을 착용하고 행군하는 구간에서 많이 쓰러졌다. 지휘관들은 &amp;ldquo;이 정도 훈련도 못 견디면 실제 전쟁에선 열 번은 죽었다&amp;rdquo; &amp;ldquo;전쟁이라 생각하고 속도를 내라&amp;rdquo;고 다그쳤다고 한다. 양강도 소식통은 지난 겨울 쓰러지는 병사가 유난히 많았다고 전했다. 제대로 먹지 못해 체력이 떨어진 데다 각종 건설 동원 작업으로 피로까지 누적된 것을 원인으로 꼽았다. 병사들은 전국의 아파트 건설과 온실농장 등 건설 현장에 불려 다녔다. 작업을 마쳐도 쉬지 못하고 곧바로 고강도 훈련에 들어갔다. 소식통은 병사들이 자신들을 군대보다 노동 돌격대 처럼 느낀다고 전했다.
-        
-        평소 배고픔에 시달리는 병사들도 훈련 기간에는 더 양이 많고 영양가 있는 식사를 해야만 한다. 2025년 11월 훈련을 앞두고 2군단에는 병사들에게 영양가 높은 음식을 먹이라는 지시가 내려졌다. 원래 식당 근무자가 있지만 균형 있는 배식이 안 되다 보니 장교들이 조를 짜 날마다 돌아가며 식사를 준비하게 됐다. 당국은 부대가 소를 기르고 농사를 지어 자급자족하라고 했다. 하지만 황해북도 소식통은 물자가 부족해 사실상 불가능하다고 말했다.
-        
-        황해북도 평산군에 사령부를 두고 있는 2군단의 한 부대는 일주일에 한 번 고기 식사를 계획했다. 모자라는 비용은 군관 부인들이 사비로 메워야 했고, 이 부담에 가정불화도 상당하다고 한다. 군관 가족들은 식량과 생필품 일부를 배급받지만 월급이 적어 손에 쥔 현금은 거의 없다. 병사들의 밥값을 마련해야 하는 부인들은 물물교환을 하거나 집안 살림까지 장마당에 내다 팔았다고 한다.
-        
-        10군단에도 영양식을 마련하라는 같은 지시가 내려가 장교 부인들이 불만을 터뜨렸다. 양강도 소식통은 여유 없는 가족들이 병사 100명분의 음식을 준비하기란 사실상 불가능하다고 말했다. 곽산군 가족들이 불려온 가족소대는 부대의 정치부와 후방부 아래에 꾸려진다. 정치부는 사상 통제와 당 사업을, 후방부는 식량&amp;middot;연료&amp;middot;주택을 맡는 부서다. 가족소대는 행사 준비와 보급을 돕는다. 예전에는 동계&amp;middot;하계 정기훈련 첫 주와 명절에 활동이 몰렸다.
-        
-        올해는 훈련 일정에 맞춰 세부 계획을 짜고 소대를 작은 조로 나눠 임무를 맡겼다. 그만큼 할 일이 훨씬 많아졌다고 한다. 돌아오라는 지시는 현역 군인 가족에게만 내려진 것이 아니다. 전역 후 곽산비행장에서 항공기 조립&amp;middot;정비 등 군 관련 일을 하는 사람의 가족도 대상이다. 주변 공군 관사에는 이런 가족이 많이 산다. 곽산군에서 불려온 가족 상당수는 장사로 먹고산다. 이들 사이에서는 겨울훈련 지원에 매달리느라 최소 한 달은 정상적인 돈벌이를 하지 못할 것이라는 걱정이 나온다.
-        
-        북한은 핵무기를 가진 나라라고 걱정들 하지만 북한군은 사실상 전쟁 수행 능력이 상실된 집단이다. 이제 우리는 적을 제대로 알고 거기에 대비해야 한다. 김일성광장의 열병식 대오만 보고 북한군을 판단하면 곤란하다. 또 러시아 전선에 나간 북한군은 최정예 특수작전군이란 점도 고려해야만 북한군의 참모습을 알 수 있다.
-      </content:encoded>
     </item>
     <item>
       <title>[사설]반도체 호황에 국민부담률도 착시, 세입 기반 확충 노력해야</title>
@@ -1796,159 +1839,6 @@
       <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=235131</guid>
       <pubDate>2026-12-14T11:42:41.000Z</pubDate>
       <content:encoded>【에이블뉴스 김경식 칼럼니스트】오전 9시 재활진료를 예약한 휠체어 이용자에게 병원까지 걸리는 시간은 언제부터일까. 자동차가 움직인 순간부터 계산하면, 배차를 기다린 시간도 병원 앞에서 경사로를 펼칠 자리를 찾은 시간도 빠진다. 진료가 늦게 끝나 돌아갈 차를 다시 기다리는 사정 역시 지도에 표시된 주행시간에는 잡히지 않는다. 같은 병원에 같은 시각으로 예약한 두 사람 중 한 사람은 진료 전후에 다른 일정을 잡을 수 있고, 다른 사람은 오전 전체를 비워야 할 수 있다. 장애인 이동정책과 운전자재활이 함께 다루어야 할 문제는 이처럼 이동</content:encoded>
-    </item>
-    <item>
-      <title>[만물상] 우파 집회의 아쉬움</title>
-      <link>https://www.chosun.com/opinion/manmulsang/2026/12/14/GWKDHWPONFHUDLHN3OTGFOAKCY/</link>
-      <guid>https://www.chosun.com/opinion/manmulsang/2026/12/14/GWKDHWPONFHUDLHN3OTGFOAKCY/</guid>
-      <pubDate>2026-12-14T11:57:41.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
-      <title>[기자수첩] 청년의 표는 탐나지만 청년의 삶은 뒷전인가</title>
-      <link>https://www.newscj.com/news/articleView.html?idxno=3457272</link>
-      <guid>https://www.newscj.com/news/articleView.html?idxno=3457272</guid>
-      <pubDate>2026-12-14T12:31:15.000Z</pubDate>
-      <content:encoded>
-        &lt;img alt=&quot;&quot; src=&quot;https://www.newscj.com/news/photo/202612/3457272_3588020_2956.jpg&quot; /&gt;
-        
-        
-        
-        [천지일보=원민음 기자] &amp;ldquo;정년을 늘려준다고 해도 신입들한테는 문을 좀 더 열어줘야 되지 않나, 그렇게 생각하고 있습니다.&amp;rdquo;
-        
-        취재차 들렸던 청년 채용박람회 현장에서 한 구직자가 전한 말이다. 또 다른 취업준비생은 정년 연장으로 자신의 취업이 늦어질 수 있다는 우려를 내비치면서도 &amp;ldquo;더 열심히 해야 되지 않겠나라는 생각이 든다&amp;rdquo;고 했다. 대학 졸업을 앞둔 한 학생은 입사지원서를 50개가량 냈지만 서류전형을 통과한 곳은 한두 곳에 그쳤다고 털어놨다.
-        
-        이들의 말 중에 유독 &amp;lsquo;더 열심히 해야 한다&amp;rsquo;는 말이 마음에 걸렸다. 좋은 대학에 들어가기 위해 학창 시절을 입시에 매달리고 대학에 들어가서는 학점과 자격증, 어학점수에 인턴 경력까지 쌓아야 하는 청년들이다. 인공지능(AI)의 등장에 이젠 부모 세대의 정년 연장까지 걱정해야 하는 이들에게 도대체 얼마나 더 열심히 하라는 것인가.
-        
-        최근 여의도 정치권의 풍경은 사뭇 다르다. 지난달 25일 국회 본청 앞에는 한국노총과 민주노총이 나란히 섰다. 법정 정년 65세 연장 연내 입법을 촉구하기 위해서다. 지난 3일에는 더불어민주당 정년연장특별위원회가 오는 2037년까지 법정 정년을 단계적으로 65세까지 늘리는 법안을 발의했다.
-        
-        청년층의 반발이 거세지자 여당의 발걸음도 분주해졌다. 법안 발의 이튿날 청년고용 확대를 위한 당정협의회를 열더니 지난 9일에는 정례 최고위원회의를 대신해 서울 마포구 청년당사에서 청년기구 연석회의를 열고 청년 일자리 특별위원회 신설을 공식화했다. 국민의힘도 재고용을 골자로 한 대안 입법을 예고하며 청년 민심 잡기에 가세했다.
-        
-        일련의 과정을 지켜보며 의문이 들었다. 정년 연장을 놓고 1년 8개월간 논의를 이어온 정치권이 청년 일자리 특위는 왜 이제야 꾸리겠다는 것일까. 청년들의 일자리가 그토록 중요했다면 두 특위가 처음부터 함께 머리를 맞댔어야 하지 않았을까.
-        
-        물론 정년 연장을 요구하는 이들의 사정도 절박하다. 자녀의 대학 등록금과 결혼 자금, 주택 대출금을 감당하느라 정작 자신의 노후를 준비할 여력이 없었던 세대다. 국민연금을 받기까지 수년간의 소득 공백을 감내하라는 것도 무책임한 얘기다.
-        
-        아이러니한 건 취업하지 못한 자녀를 부양하기 위해 부모는 더 오래 일해야 하고 자녀는 부모가 더 오래 일하면서 자신의 취업이 늦어질까 걱정해야 한다는 점이다.
-        
-        청년들의 불안은 기우로만 치부하기 어렵다. 국가데이터처에 따르면 지난 10월 청년층(15~29세) 취업자는 전년 동월 대비 19만 6000명 줄었다. 고용률도 42.9%로 1.7%p 하락했다. 30~50대 고용률이 나란히 10월 기준 역대 최고치를 기록한 것과 대조적이다.
-        
-        여기에 AI의 확산까지 겹쳤다. 기성세대는 수십년간 쌓아온 경력에 AI를 활용해 업무 효율을 높일 수 있지만 청년들은 그 경력을 쌓을 기회부터 AI와 경쟁해야 할 처지다. 어렵게 취업하고도 직장에선 임시직의 &amp;lsquo;임&amp;rsquo; 자를 떼기 위해 발버둥치고, 주거에선 임대주택의 &amp;lsquo;임&amp;rsquo; 자를 떼기 위해 젊은 날의 상당 부분을 보내야 한다.
-        
-        더 큰 문제는 이 같은 불합리함을 해소할 정치적 힘마저 청년들에게서 멀어지고 있다는 점이다. 저출생과 고령화로 청년 유권자의 비중은 줄고 고령 유권자의 영향력은 커지고 있다. 당장 다음 선거를 걱정해야 하는 정치인들에게 어느 쪽의 목소리가 더 크게 들릴지는 짐작하기 어렵지 않다.
-        
-        국회에는 노동계의 요구를 전달할 양대 노총이 있고 경영계의 이해를 대변할 경제단체도 있다. 그렇다면 아직 어느 기업에도 소속되지 못한 취업준비생들을 대신해 협상 테이블에 앉을 사람은 누구인가.
-        
-        선거철마다 청년을 찾아 허리를 숙이고 청년층 지지율에 빨간불이 켜질 때마다 특위를 꾸리는 여의도의 풍경은 이제 익숙하다. 정작 청년들의 미래를 좌우할 정책을 결정하는 자리에 이들을 앉히는 데는 왜 그리 인색한가. 주요 입법이 청년세대에 미칠 영향을 사전에 평가하고 당사자들에게 실질적인 결정권을 부여해야 한다.
-        
-        정년 연장 법안에는 기성세대가 몇 년도에 몇 살까지 일할 수 있는지 구체적인 시간표가 담겼다. 반면 청년들의 첫 출근을 위한 정치권의 시간표는 여전히 막연하다.
-        
-        표가 많은 세대의 요구는 법안에 담고 표가 적은 세대의 불만은 간담회로 달래는 게 여의도식 세대 상생인가. 선거 때마다 청년을 대한민국의 미래라고 치켜세우던 정치권은 고민해봐야 한다. 청년의 표는 탐나지만 정작 청년의 삶은 뒷전인지 말이다.
-      </content:encoded>
-    </item>
-    <item>
-      <title>[박길성의 소셜노트] AI 시대, 인간다움을 다시 묻다</title>
-      <link>https://www.chosun.com/opinion/specialist_column/2026/12/14/UYFAADSE4JGYDMTXUJODX4FGVY/</link>
-      <guid>https://www.chosun.com/opinion/specialist_column/2026/12/14/UYFAADSE4JGYDMTXUJODX4FGVY/</guid>
-      <pubDate>2026-12-14T14:32:00.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
-      <title>[이지혜의 심심할 틈이 없다] 챗GPT와의 기싸움</title>
-      <link>https://www.chosun.com/opinion/specialist_column/2026/12/14/VJ6XU2KMABHWHLBNXDS2B3KGRU/</link>
-      <guid>https://www.chosun.com/opinion/specialist_column/2026/12/14/VJ6XU2KMABHWHLBNXDS2B3KGRU/</guid>
-      <pubDate>2026-12-14T14:33:00.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
-      <title>[박건형의 닥터 사이언스] 수학은 왜 인공지능의 먹잇감이 됐을까</title>
-      <link>https://www.chosun.com/opinion/2026/12/14/OAR2E7VGXNDS3CHJFIVVWYUNVE/</link>
-      <guid>https://www.chosun.com/opinion/2026/12/14/OAR2E7VGXNDS3CHJFIVVWYUNVE/</guid>
-      <pubDate>2026-12-14T14:34:00.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
-      <title>[윤희영의 News English] 감기엔 비타민C라는 주장은 틀렸다</title>
-      <link>https://www.chosun.com/opinion/specialist_column/2026/12/14/YB3PT7XZ45BDLFUONDB44WUEHI/</link>
-      <guid>https://www.chosun.com/opinion/specialist_column/2026/12/14/YB3PT7XZ45BDLFUONDB44WUEHI/</guid>
-      <pubDate>2026-12-14T14:35:00.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
-      <title>[류호정의 톱밥 먹는 중입니다] [36] 실수 수습에도 때가 있다</title>
-      <link>https://www.chosun.com/opinion/specialist_column/2026/12/14/F7VKE6XTOBAJNESQTE7CTNLT4E/</link>
-      <guid>https://www.chosun.com/opinion/specialist_column/2026/12/14/F7VKE6XTOBAJNESQTE7CTNLT4E/</guid>
-      <pubDate>2026-12-14T14:36:00.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
-      <title>[기고] 정년 연장 서두르기 전에 청년 채용 계획부터 내놔야</title>
-      <link>https://www.chosun.com/opinion/contribution/2026/12/14/B6LAFS377RB2TKRFJ76G3XKGIM/</link>
-      <guid>https://www.chosun.com/opinion/contribution/2026/12/14/B6LAFS377RB2TKRFJ76G3XKGIM/</guid>
-      <pubDate>2026-12-14T14:37:00.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
-      <title>[기자의 시각] 법 어기며 “법 지키라”는 노동부</title>
-      <link>https://www.chosun.com/opinion/journalist_view/2026/12/14/SRZL4DCXRVBDLINAU52AVY5KFU/</link>
-      <guid>https://www.chosun.com/opinion/journalist_view/2026/12/14/SRZL4DCXRVBDLINAU52AVY5KFU/</guid>
-      <pubDate>2026-12-14T14:38:00.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
-      <title>[김국현의 과학기술 유행어 도감] [25] 책도 스트리밍 시대로</title>
-      <link>https://www.chosun.com/opinion/specialist_column/2026/12/14/FO65IRJ5GFDJTHHR2NV35PGR2A/</link>
-      <guid>https://www.chosun.com/opinion/specialist_column/2026/12/14/FO65IRJ5GFDJTHHR2NV35PGR2A/</guid>
-      <pubDate>2026-12-14T14:39:00.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
-      <title>[태평로] 北 ‘대동강의 기적’, 南 ‘고난의 행군’</title>
-      <link>https://www.chosun.com/opinion/taepyeongro/2026/12/14/YFIMCOV3YFARXFZLFES7E2GKNE/</link>
-      <guid>https://www.chosun.com/opinion/taepyeongro/2026/12/14/YFIMCOV3YFARXFZLFES7E2GKNE/</guid>
-      <pubDate>2026-12-14T14:40:00.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
-      <title>[우정아의 아트 스토리] [662] ‘방황’으로의 초대</title>
-      <link>https://www.chosun.com/opinion/specialist_column/2026/12/14/7PUD5KDFJVAZJMOHKQJXTK6BNU/</link>
-      <guid>https://www.chosun.com/opinion/specialist_column/2026/12/14/7PUD5KDFJVAZJMOHKQJXTK6BNU/</guid>
-      <pubDate>2026-12-14T14:41:00.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
-      <title>[한삼희의 환경칼럼] 파산한 독일 ‘에네르기벤데’ 추종하는 사람들</title>
-      <link>https://www.chosun.com/opinion/specialist_column/2026/12/14/DGIECJRM2ZGZ7JRGGQTMYWQW54/</link>
-      <guid>https://www.chosun.com/opinion/specialist_column/2026/12/14/DGIECJRM2ZGZ7JRGGQTMYWQW54/</guid>
-      <pubDate>2026-12-14T14:55:00.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
-      <title>[사설] 해외 언론에 “한국 주식 싸게 살 수 있다”고 홍보한 대통령</title>
-      <link>https://www.chosun.com/opinion/editorial/2026/12/15/GSGREEM37RDVPADJYOWV6QUKMA/</link>
-      <guid>https://www.chosun.com/opinion/editorial/2026/12/15/GSGREEM37RDVPADJYOWV6QUKMA/</guid>
-      <pubDate>2026-12-14T15:00:00.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
-      <title>[팔면봉] 與 대법원장 탄핵추진단장, 친여 유튜브서 “후원 계좌 찬 적 없다”. 외</title>
-      <link>https://www.chosun.com/opinion/palmyeonbong/2026/12/15/KDYIPBTIAJH2JKDWNVX6Y3J67Y/</link>
-      <guid>https://www.chosun.com/opinion/palmyeonbong/2026/12/15/KDYIPBTIAJH2JKDWNVX6Y3J67Y/</guid>
-      <pubDate>2026-12-14T15:10:00.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
-      <title>[사설] 국민 놀림감 된 장관, 임명한 정권도 같은 수모 겪을 것</title>
-      <link>https://www.chosun.com/opinion/editorial/2026/12/15/V2TX3UGKOBHKVKH7SSEYRDNMDI/</link>
-      <guid>https://www.chosun.com/opinion/editorial/2026/12/15/V2TX3UGKOBHKVKH7SSEYRDNMDI/</guid>
-      <pubDate>2026-12-14T15:10:00.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
-      <title>[사설] 들불처럼 번지는 탄핵 반대, 국민들도 “잘 모른다” 가르칠 건가</title>
-      <link>https://www.chosun.com/opinion/editorial/2026/12/15/OPMUDHYVXVCQ5FPS3JBS5RTERA/</link>
-      <guid>https://www.chosun.com/opinion/editorial/2026/12/15/OPMUDHYVXVCQ5FPS3JBS5RTERA/</guid>
-      <pubDate>2026-12-14T15:20:00.000Z</pubDate>
-      <content:encoded></content:encoded>
     </item>
     <item>
       <title>[기고] 사법권이 무너지면 그 다음은?</title>
@@ -2602,20 +2492,6 @@
       </content:encoded>
     </item>
     <item>
-      <title>[김도훈의 엑스레이] [151] 몰래 우는 남자들</title>
-      <link>https://www.chosun.com/opinion/specialist_column/2026/12/15/NHLAWVWN6NAVRFIAZON2SGJO4E/</link>
-      <guid>https://www.chosun.com/opinion/specialist_column/2026/12/15/NHLAWVWN6NAVRFIAZON2SGJO4E/</guid>
-      <pubDate>2026-12-15T08:00:00.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
-      <title>[만물상] 아시아나 색동 날개, 수고했습니다</title>
-      <link>https://www.chosun.com/opinion/manmulsang/2026/12/15/7FXCBMMIHBBQTFT6BMOZXQIZ4I/</link>
-      <guid>https://www.chosun.com/opinion/manmulsang/2026/12/15/7FXCBMMIHBBQTFT6BMOZXQIZ4I/</guid>
-      <pubDate>2026-12-15T11:08:18.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
       <title>성희롱 징계 때 변호사 동석, 피해자 보호는 어떻게 [박선영의 행간과 질문]</title>
       <link>https://www.womennews.co.kr/news/articleView.html?idxno=285702</link>
       <guid>https://www.womennews.co.kr/news/articleView.html?idxno=285702</guid>
@@ -2628,27 +2504,6 @@
       <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=235261</guid>
       <pubDate>2026-12-15T13:37:00.000Z</pubDate>
       <content:encoded>【에이블뉴스 이디다 칼럼니스트】운동을 지도하는 강사에게 전문성이란 무엇일까. 해부학과 운동생리학에 대한 지식, 다양한 운동 동작을 수행하고 지도하는 능력, 회원의 신체적 특성에 맞는 프로그램을 구성하는 역량 등이 먼저 떠오른다.물론 이러한 지식과 기술은 운동지도에 반드시 필요하다. 하지만 현장에서 다양한 사람의 몸을 마주하다 보면 한 가지 질문을 더하게 된다. 내가 알고 있는 운동 방법과 지도 기준은 과연 모든 사람에게 적용할 수 있는 것일까.같은 동작을 모든 사람이 같은 방식으로 수행할 수 있을까. 관절의 가동범위가 다르다면 어떤</content:encoded>
-    </item>
-    <item>
-      <title>[장일영의 세월에 장사 있다] 내 질병을 AI와 상담해도 될까?</title>
-      <link>https://www.chosun.com/opinion/specialist_column/2026/12/15/3XWNVNFMS5EGJHCN5O76M3EYSE/</link>
-      <guid>https://www.chosun.com/opinion/specialist_column/2026/12/15/3XWNVNFMS5EGJHCN5O76M3EYSE/</guid>
-      <pubDate>2026-12-15T14:32:00.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
-      <title>[채승우의 카메라 타임머신] 시청 앞 크리스마스트리</title>
-      <link>https://www.chosun.com/opinion/specialist_column/2026/12/15/CFZKT4V7K5BAHNEBGXBYHLL6AU/</link>
-      <guid>https://www.chosun.com/opinion/specialist_column/2026/12/15/CFZKT4V7K5BAHNEBGXBYHLL6AU/</guid>
-      <pubDate>2026-12-15T14:33:00.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
-      <title>[기고] 전력은 국가 안보… 원전 확대 위해 정부와 정치권 결단해야</title>
-      <link>https://www.chosun.com/opinion/contribution/2026/12/15/K35KZFHZHZC3NP2DGRBAZA7WKM/</link>
-      <guid>https://www.chosun.com/opinion/contribution/2026/12/15/K35KZFHZHZC3NP2DGRBAZA7WKM/</guid>
-      <pubDate>2026-12-15T14:34:00.000Z</pubDate>
-      <content:encoded></content:encoded>
     </item>
     <item>
       <title>[데스크에서] 주식 투자자 위로금 주자는 발상</title>
@@ -2672,27 +2527,6 @@
       <content:encoded></content:encoded>
     </item>
     <item>
-      <title>[뉴스 저격] 6조원 돈잔치 LIV 골프 파산… PGA 투어, 더 치열한 경쟁 속으로</title>
-      <link>https://www.chosun.com/sports/golf/2026/12/16/CMF42KCPHZCRJIPKJNEZXE6LKI/</link>
-      <guid>https://www.chosun.com/sports/golf/2026/12/16/CMF42KCPHZCRJIPKJNEZXE6LKI/</guid>
-      <pubDate>2026-12-15T14:50:00.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
-      <title>[정우상 칼럼] 한총련 단죄한 검사, 30년 뒤 그들의 ‘법 기술자’로</title>
-      <link>https://www.chosun.com/opinion/column/2026/12/15/A3MHQTK4F5EBFEECA73HY7BJVQ/</link>
-      <guid>https://www.chosun.com/opinion/column/2026/12/15/A3MHQTK4F5EBFEECA73HY7BJVQ/</guid>
-      <pubDate>2026-12-15T14:55:00.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
-      <title>[사설] 문형배 전 헌재소장 권한대행의 부적절한 처신</title>
-      <link>https://www.chosun.com/opinion/editorial/2026/12/16/6L3RTVWQVNGGZFDTQWOMINQ5ZA/</link>
-      <guid>https://www.chosun.com/opinion/editorial/2026/12/16/6L3RTVWQVNGGZFDTQWOMINQ5ZA/</guid>
-      <pubDate>2026-12-15T15:00:00.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
       <title>[팔면봉] 친여 유튜버 “靑, 비서관 제안하며 유시민·김어준과 거리 두라 요구”. 외</title>
       <link>https://www.chosun.com/opinion/palmyeonbong/2026/12/16/YOMNFPJQN5GOXLWTTGKKUTQFWA/</link>
       <guid>https://www.chosun.com/opinion/palmyeonbong/2026/12/16/YOMNFPJQN5GOXLWTTGKKUTQFWA/</guid>
@@ -2704,13 +2538,6 @@
       <link>https://www.chosun.com/opinion/editorial/2026/12/16/LCMGHXCQX5APNGV6WITQUYDW3U/</link>
       <guid>https://www.chosun.com/opinion/editorial/2026/12/16/LCMGHXCQX5APNGV6WITQUYDW3U/</guid>
       <pubDate>2026-12-15T15:10:00.000Z</pubDate>
-      <content:encoded></content:encoded>
-    </item>
-    <item>
-      <title>[사설] ‘탄핵 반대’ 민심에 음모론과 홍보로 맞선다는 말기적 징후</title>
-      <link>https://www.chosun.com/opinion/editorial/2026/12/16/B2JYTDWXBNBKHPV5OE6B2PGH3A/</link>
-      <guid>https://www.chosun.com/opinion/editorial/2026/12/16/B2JYTDWXBNBKHPV5OE6B2PGH3A/</guid>
-      <pubDate>2026-12-15T15:20:00.000Z</pubDate>
       <content:encoded></content:encoded>
     </item>
     <item>
@@ -2898,7 +2725,7 @@
       <link>https://www.khan.co.kr/article/202612151821001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=opinion_news</link>
       <guid>https://www.khan.co.kr/article/202612151821001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=opinion_news</guid>
       <pubDate>2026-12-15T18:21:00.000Z</pubDate>
-      <content:encoded>인간이 AI 챗봇과 대화를 나누고 있는 일러스트. 픽사베이 제공  청소년 10명 중 8명(77.3%)이 인공지능(AI) 챗봇 캐릭터와 성적·폭력적 묘사나 자해·자살 및 불법행위를 조장하는 대화를 나눈 적이 있는 것으로 나타났다. 정보기술(IT) 에이전시 ‘도토리랩스’가 최근 6개월 내 챗봇 서비스 제타나 크랙을 써본 만 14~49세 이용자 551명을 조사한···</content:encoded>
+      <content:encoded>인간이 AI 챗봇과 대화를 나누고 있는 일러스트. 픽사베이 제공청소년 10명 중 8명(77.3%)이 인공지능(AI) 챗봇 캐릭터와 성적·폭력적 묘사나 자해·자살 및 불법행위를 조장하는 대화를 나눈 적이 있는 것으로 나타났다. 정보기술(IT) 에이전시 ‘도토리랩스’가 최근 6개월 내 챗봇 서비스 제타나 크랙을 써본 만 14~49세 이용자 551명을 조사한 결···</content:encoded>
     </item>
     <item>
       <title>[여적]퇴직연금 500조 시대</title>
@@ -3013,7 +2840,7 @@
       <content:encoded>&lt;img src=&apos;https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/15/135207707.1.jpg&apos; align=&apos;left&apos; vspace=&apos;10&apos; hspace=&apos;10&apos;&gt;“끊임없이 외연을 확장하면서 구조적 다수를 만들기 위해 노력해야 한다.”  올해 7월 1일 이재명 대통령은 청와대 상춘재에서 문재인 전 대통령에게 이렇게 말했다. ‘내부 단합’을 당부한 문 전 대통령에게 구조적 다수를 위한 외연 확장을 강조한 것이다. 이 대통령은 10월 19일 기자간담회에선 “개혁·진보·민주 진영은 기본적으로 소수파”라며 “중도와 합리적 보수가 동의하는 판으로 가야 한다. 그 동의를 받는 상태가 구조적 다수”라고 했다. 진영 결집만으로는 선거에서 이길 수 없으니, 다수를 차지하려면 외연을 넓혀야 한다는 얘기다.위기를 자초한 민주당 구조적 다수론은 선거 구도에 대한 민주당의 오래된 인식과 맞닿아 있다. 민주당은 한국 사회를 보수 야권으로 ‘기울어진 운동장’으로 본다. 김대중·노무현·문재인·이재명 정부까지 4차례 정권을 차지하고, 2016년 20대 총선부터 내리 국회 다수당을 차지하고도 민주당이 끊임없이 ‘주류 교체’를 목표로 하는 배경이다. 이재명 정부의 출범</content:encoded>
     </item>
     <item>
-      <title>[동아광장/유재동]효율성보다 차별성… 양상추 한 장의 교훈</title>
+      <title>효율성보다 차별성… 양상추 한 장의 교훈[동아광장/유재동]</title>
       <link>https://www.donga.com/news/Opinion/article/all/20261215/135207357/2</link>
       <guid>https://www.donga.com/news/Opinion/article/all/20261215/135207357/2</guid>
       <pubDate>2026-12-15T23:15:00.000Z</pubDate>
@@ -3031,7 +2858,7 @@
       <link>https://www.donga.com/news/Opinion/article/all/20261215/135207461/2</link>
       <guid>https://www.donga.com/news/Opinion/article/all/20261215/135207461/2</guid>
       <pubDate>2026-12-15T23:24:00.000Z</pubDate>
-      <content:encoded>&lt;img src=&apos;https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/15/135207732.1.jpg&apos; align=&apos;left&apos; vspace=&apos;10&apos; hspace=&apos;10&apos;&gt;이재명 정부가 최근 발표한 ‘2026 국가 사이버 안보 전략’에서 ‘북한’ 관련 표현이 전면 삭제됐다고 한다. 2024년 2월에 나온 같은 지침서에는 ‘북한’ 9회, ‘對北(대북)’ 1회, ‘北 사이버위협’ 1회 등 총 11회가 명시됐는데, 이것들이 모두 사라졌다. 국가 사이버 안보 분야의 최상위 지침서를 가장 위협적인 공격 주체도 적시하지 않은 채 내놓은 것이다. 청와대 국가안보실이 주도해 만드는 이 전략은 국가 차원에서 사이버 위협 대응 방향을 설정하는 데 목적을 두고 있다. 2019년 첫 공개 때도 북한은 언급되지 않았다. 하지만 북한 해킹 피해가 갈수록 커지면서 2024년 두 번째 발간 때 북한을 대표적인 ‘사이버 위협 행위자’로 규정했다. 그러다가 2년여 만에 이를 다시 되돌린 것이다. 북한이란 타깃을 지정하지 않다 보니 가상자산 탈취가 북핵과 미사일 자금 조달과 연관성을 가진다는 기존 내용도 빠졌다. 상위 지침서가 바뀌면 하위 전략, 전술에 당연히 영향을 미치게 된다.</content:encoded>
+      <content:encoded>&lt;img src=&apos;https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/16/135208165.1.jpg&apos; align=&apos;left&apos; vspace=&apos;10&apos; hspace=&apos;10&apos;&gt;이재명 정부가 최근 발표한 ‘2026 국가 사이버 안보 전략’에서 ‘북한’ 관련 표현이 전면 삭제됐다고 한다. 2024년 2월에 나온 같은 지침서에는 ‘북한’ 9회, ‘對北(대북)’ 1회, ‘北 사이버위협’ 1회 등 총 11회가 명시됐는데, 이것들이 모두 사라졌다. 국가 사이버 안보 분야의 최상위 지침서를 가장 위협적인 공격 주체도 적시하지 않은 채 내놓은 것이다. 청와대 국가안보실이 주도해 만드는 이 전략은 국가 차원에서 사이버 위협 대응 방향을 설정하는 데 목적을 두고 있다. 2019년 첫 공개 때도 북한은 언급되지 않았다. 하지만 북한 해킹 피해가 갈수록 커지면서 2024년 두 번째 발간 때 북한을 대표적인 ‘사이버 위협 행위자’로 규정했다. 그러다가 2년여 만에 이를 다시 되돌린 것이다. 북한이란 타깃을 지정하지 않다 보니 가상자산 탈취가 북핵과 미사일 자금 조달과 연관성을 가진다는 기존 내용도 빠졌다. 상위 지침서가 바뀌면 하위 전략, 전술에 당연히 영향을 미치게 된다.</content:encoded>
     </item>
     <item>
       <title>[사설]38년간 신뢰 자산 쌓아온 헌재, 흔들지 말고 기다려야</title>
@@ -3046,6 +2873,167 @@
       <guid>https://www.donga.com/news/Opinion/article/all/20261215/135207459/2</guid>
       <pubDate>2026-12-15T23:30:00.000Z</pubDate>
       <content:encoded>&lt;img src=&apos;https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/15/135207767.1.jpg&apos; align=&apos;left&apos; vspace=&apos;10&apos; hspace=&apos;10&apos;&gt;14일 미국 마이애미에서 열린 주요 20개국(G20) 정상회의는 무역과 전쟁 등 각종 현안을 둘러싼 국제사회의 분열상을 여과 없이 드러냈다. 도널드 트럼프 미국 대통령은 자신이 세계 각국에 던진 관세 폭탄을 대놓고 자찬했지만, 시진핑 중국 국가주석을 비롯한 정상들은 자유무역을 주창하며 ‘미국 우선주의’를 비판했다. 나아가 블라디미르 푸틴 러시아 대통령과 유럽 정상들은 우크라이나 전쟁을 놓고 정면으로 맞섰다. 그간 원탁회의와 단체사진, 공동성명 정도만 보이던 다자 정상회의에서 거친 설전과 날 선 대결이 고스란히 노출된 것은 트럼프 대통령이 주최국 정상의 개회사까지만 공개하던 관례를 깨고 이례적으로 정상들의 전체회의 발언을 생중계했기 때문이다. 트럼프 대통령으로선 각국 정상을 불러놓고 자신이 주도적으로 회의를 이끄는 모습을 부각하려는 의도였겠지만, 당장 자신의 발언이 잇단 반박에 부딪치는 등 요란한 불협화음이 3시간 넘게 공개됐다. 트럼프 대통령은 미국의 관세정책을 정당화하며 “미국</content:encoded>
+    </item>
+    <item>
+      <title>[최상현의 세상보기] 닭들의 ‘서열싸움(Pecking Order)’-정치에 묻는다</title>
+      <link>https://www.newscj.com/news/articleView.html?idxno=3458035</link>
+      <guid>https://www.newscj.com/news/articleView.html?idxno=3458035</guid>
+      <pubDate>2026-12-16T14:50:34.000Z</pubDate>
+      <content:encoded>
+        최상현 언론인
+        
+        &lt;img alt=&quot;&quot; src=&quot;https://www.newscj.com/news/photo/202612/3458035_3589138_4646.jpg&quot; /&gt;
+        
+        
+        
+        좀 심한 말 같기도 하지만 하등 심할 것도 없을 것 같다. 한국의 정치 수준은 영락없이 닭들의 서열 싸움 차원을 벗어나지 않고 있다는 얘기를 하려는 것이다.
+        
+        닭들은 &amp;lsquo;모이 쪼는 순서(Pecking Order)&amp;rsquo;를 가리는 것으로 서열을 정리한다. 닭장 속에 모이를 흩뿌려 보라. 가장 센 놈이 먼저 모이를 쪼기 전에는 다른 놈들은 얼씬도 못 한다. 만약 그 순서를 어겼다가는 서열 1위에 사정없이 쪼여, 쪼인 놈의 대가리는 멀쩡할 수가 없다. 뭔가 하면, 지금 우리 눈앞에서 벌어지는 한국의 핵심 3개 헌법기관인 청와대와 국회, 사법부 사이의 아옹다옹이 바로 닭들의 서열 싸움 같지 않은가, 그 말이다. 거기에 소수 야당은 다수 여당에 일방적으로 쪼임을 당하는 불쌍한 신세이고-.
+        
+        물리적으로 국회의 다수 의석이 청와대를 뒷받침할 때 대통령 권력을 맞상대할 다른 권력은 대한민국엔 없다. 더구나 공공연히 &amp;lsquo;권력&amp;rsquo;이라 해서 다 같은 것이 아니라 &amp;lsquo;국민이 선출한 권력이 우위&amp;rsquo;라며 스스로 권력의 서열 매김을 하는 유아독존(唯我獨尊)적 위엄(?)을 드러내고 있는 상황 아닌가. 이렇게 되니까, 졸지에 비선출 권력인 대법원장이 열등하고 왜소한 권력이 되고 말았다. 그를 만만하게 보고 여기저기서 쪼고 모욕하고 난리 아닌가. 그래봤자 명색으로는 민주주의 철칙으로서 어느 권력이나 헌법 위에 존재하는 권력은 없는데 말이다.
+        
+        그렇지만 유독이도 권력의 &amp;lsquo;야성(野性)&amp;rsquo;이 강한 한국의 권력은 헌법은커녕 심지어 하늘도 눈 아래로 내려다보는 것처럼 보인다. 정말 난폭하다. 검찰조작기소특검이니 뭐니 하는 것들도 다 그런 류(類) 아닌가. 과연 &amp;lsquo;이 권력&amp;rsquo;은 어디를 지향해 그렇게 폭주에 폭주를 거듭하는가. 굳이 속셈을 명확히 드러내려 하진 않지만 국민은 심증만으로도 훤히 꿰뚫어 보고 있다. 그런데 왜 세계가 부러워하는 이 나라에서 누가 정권을 잡든 항상 그 나물에 그 밥인 권력의 행태를 보이는가. 왜 닭 늑대 사자 호랑이 같은 사나운 야성을 보이는가 말이다.
+        
+        올해 우리의 수출은 세계적으로 슈퍼(Super) 호황을 맞은 AI 반도체 덕분에 무려 1조 달러를 돌파, 수출 세계 4강에 안착하는 기염을 토했다. 1인당 국민소득도 작년 3만 6000여 달러에서 4만 5000여 달러로 폭증할 것으로 전망돼 명실상부한 경제선진국 반열의 자리를 굳힐 태세다. 탄탄한 산업기반과 첨단 기술력을 토대로 생산하는 항공기 미사일 탱크 군용차량 군함 등 K-방산 제품의 수출도 비약적으로 신장돼 일약 유수 방산 수출국으로 발돋움했다. 참으로 금석지감(今昔之感)을 느낄 수밖에 없는 것은 소총과 총알도 제대로 만들지 못했던 때가 그리 먼 과거가 아니기 때문이다.
+        
+        그뿐인가. K-컬처는 세계무대를 훨훨 날며 휩쓸고 있다. 이처럼 각 분야가 비약적 발전을 이루어 나감에도 정치만이 유독 구태의연한 것이 정말 수수께끼 같다. 왜 그런지 맨날 와류(渦流) 상태와 닭싸움 수준을 벗어나지 못하고 있지 않은가. 그 부끄러운 민낯을 결정적으로 보여 준 것이 12월 10일 조희대 대법원장에 대한 다수 여당의 일방적인 탄핵 의결이다. 이는 우리 정치가 &amp;lsquo;일신우일신(日新又日新)&amp;rsquo;하는 다른 분야의 발전에 비해 형편없이 부조화를 빚으며 어깃장 내는 모습을 여과 없이 보여주었다. 그렇다면 우리 정치, 무엇이 문제인가. 정치인에 문제가 있는 것인가, 풍토와 토양의 문제인가. 우리 정치에 환골탈태(換骨奪胎)는 불가능한가.
+        
+        잔소리 같지만 민주주의는 단순히 다수결로 모든 것을 결정하고 밀어붙이는 체제가 아니다. 다수 권력도 법도를 따라 행사돼야 하며 소수의 권력이라 해서 다수가 함부로 박탈하거나 짓밟지 못하게 하는 원칙과 함께하는 것이 민주주의다. 선거에서 한 번 이겼다고 국가의 모든 권력을 &amp;lsquo;독점(Winner-take-all)&amp;rsquo;할 수 있는 시스템도 아니다.
+        
+        그러니까 민주주의는 동물의 서열싸움과 같은 것이 허용되는 제도가 아니다. 미국 &amp;lsquo;건국의 아버지들(Founding Fathers)&amp;rsquo;이 헌법을 설계할 때 권력분립과 권력 간 견제와 균형을 그토록 중시했던 이유가 거기에 있다. 이들은 권력의 집중을 특히 경계했다. 인간이 천사라면 정부도, 권력에 대한 견제도, 필요 없겠지만 그렇지 않기 때문에 권력을 통제할 장치가 필요하다고 그들은 생각했다. 권력은 선의로만은 관리되지 않으며 권력 자체를 견제할 제도가 있어야 한다는 취지였다.
+        
+        하지만 나쁜 권력을 길들이고 개과천선하게 하는 것은 거의 불가능한 일처럼 보인다. 그들에게 법도를 말하고 절제를 설파해봐야 귓등으로도 듣지 않기 때문이다. 그들이 무서워하는 것은 단 하나 바로 민주주의의 생명인 선거, 바로 국민의 심판이다. 선거를 통한 국민의 심판만이 구태의연한 정치와 나쁜 권력을 바꿀 수 있다.
+        
+        그러려면 국민이 비상하게 깨어 있어야 한다. 수준 높은 국민이 수준 높은 정치와 좋은 권력을 창출할 수 있는 것이다. 목하 많은 사람이 시국을 걱정한다. 권력의 무절제적 행사와 몰염치가 꼭 무슨 일을 저지르고야 말&amp;nbsp;것 같다고 말한다. 그러나 그런 일은 절대 일어나선 안 된다고 못을 박고 싶다. 그래서 큰 정치를 기다리며 하늘을 우러른다. Quo. Va&amp;middot;dis.?
+      </content:encoded>
+    </item>
+    <item>
+      <title>공익광고에 담긴 장애인 배제와 휠체어 이용인의 재난대피권</title>
+      <link>https://www.ablenews.co.kr/news/articleView.html?idxno=235135</link>
+      <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=235135</guid>
+      <pubDate>2026-12-16T15:30:00.000Z</pubDate>
+      <content:encoded>【에이블뉴스 김경식 칼럼니스트】“지진 발생 시 피난은 계단으로.” 같은 건물 3층에서 같은 방송을 들은 두 사람이 있다. 한 사람은 계단 쪽을 바라보며 어느 문으로 나갈지 가늠한다. 휠체어를 이용하는 다른 한 사람에게는 질문이 남는다. 흔들림이 멎고 대피가 필요해지면 나는 어느 쪽으로 가야 하는가. 그곳까지 혼자 갈 수 있는가. 이는 재난 앞에서 누구나 느끼는 불안에 한 가지 부담이 더해지는 순간이다. 다른 사람은 안내에 따라 움직일 수 있지만, 자신은 그 안내에서 빠진 답부터 찾아야 한다.전 국민을 대상으로 하는 공익광고에서 장애</content:encoded>
+    </item>
+    <item>
+      <title>22대 국회 시설사회에서 예고된 죽음 더 이상 외면하지 말라</title>
+      <link>https://www.ablenews.co.kr/news/articleView.html?idxno=235347</link>
+      <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=235347</guid>
+      <pubDate>2026-12-16T16:17:26.000Z</pubDate>
+      <content:encoded>국회는 장애인 거주시설 구조적 학대에 관한 국정조사 요구서를 8개월째 외면하고 있다. 본회의 의결 없이 국회가 침묵하는 사이, 서울의 한 장애인 거주시설에서 살던 사람이 또 사망했다.2026년 4월 20일 장애인차별철폐의 날, 서미화 의원을 비롯한 여야 국회의원 114명이 「장애인 거주시설 구조적 학대 및 관리·감독체계 실패에 관한 국정조사 요구서」를 발의했다. 요구서에 따르면, “장애인 인권침해 사건은 단순한 개인의 일탈적 범죄행위가 아닌, 장애인 거주시설 운영·관리 체계 전반의 구조적 실패를 보여”준다. 본 국정조사는 거주시설에</content:encoded>
+    </item>
+    <item>
+      <title>돌봄로봇 어디까지 왔나-②</title>
+      <link>https://www.ablenews.co.kr/news/articleView.html?idxno=235265</link>
+      <guid>https://www.ablenews.co.kr/news/articleView.html?idxno=235265</guid>
+      <pubDate>2026-12-16T17:34:15.000Z</pubDate>
+      <content:encoded>【에이블뉴스 서인환 칼럼니스트】 휠라인에서는 기립과 자세 변경, 실내이동을 위한 간이 탑승형 로봇을 개발하고 있다. 이 로봇은 자율 실내이동을 최종 목표로 하고 있다. 4개의 휠이 각각 구동과 조향을 독립적으로 수행하는 이동 플랫폼을 개발하는 것으로 인지 시스템과 실내 항법을 이용하여 자율 운전이 가능하게 한다. 음성 상호작용 모델을 이용하여 자세변환을 요구하면 작동한다. 이동에서는 장애물을 감지하고 대처해야 하고 턱이나 경사를 인식한다.국립재활원에서는 장애인을 위한 돌봄로봇 서비스 실증 플랫폼을 연구하고 있다. 일상생활을 지원하는</content:encoded>
+    </item>
+    <item>
+      <title>[천지일보 사설] 대출 규제 풀고 시장경제에 맡겨야 한다</title>
+      <link>https://www.newscj.com/news/articleView.html?idxno=3458129</link>
+      <guid>https://www.newscj.com/news/articleView.html?idxno=3458129</guid>
+      <pubDate>2026-12-16T17:43:42.000Z</pubDate>
+      <content:encoded>
+        주택 대출 규제는 서민의 내 집 마련과 노후 안정을 위협한다. 우리나라 주택 대출 시장이 정부의 과도한 규제로 위축되고 있다. 정부는 부동산 가격을 안정시키겠다는 명분으로 대출 한도를 제한하고 있지만 수요 억제와 대출 규제만으로 집값을 잡을 수는 없다. 오히려 실수요자의 주택 구입을 어렵게 하고 서민과 중소기업, 자영업자의 경제적 부담을 가중시키고 있다.
+        
+        최근 주택 구입을 위해 퇴직연금을 중도 인출하는 국민이 크게 늘었다. 지난해 주택 구입을 목적으로 퇴직연금을 중도 인출한 사람은 약 6만 7000명이며 인출 금액도 3조원을 넘어섰다. 이는 정부의 강도 높은 주택 대출 규제로 금융기관에서 필요한 자금을 조달하기 어려워지자 국민들이 노후 생활을 위해 마련한 퇴직연금까지 주택 구입에 사용하고 있다는 의미다. 주택 가격과 대출 규제가 국민의 노후 안정까지 위협하고 있는 것이다.
+        
+        현재 정부는 주택 가격에 따라 대출 한도를 차등적으로 제한하고 있다. 15억원 이하 주택은 최대 6억원까지 대출할 수 있지만 15억원 초과 25억원 이하 주택은 4억원, 25억원 초과 주택은 2억원으로 대출 한도를 제한하고 있다. 이처럼 주택 가격을 기준으로 일률적인 대출 규제를 적용하면 소득과 상환 능력이 충분한 실수요자도 자금 조달에 어려움을 겪는다.
+        
+        특히 서울 아파트 평균 거래 가격이 약 16억원에 이르는 상황에서 대출 한도를 획일적으로 제한하는 것은 현실과 맞지 않는다.
+        
+        대출 규제의 가장 큰 문제는 금융시장의 자율적인 기능을 훼손한다는 점이다. 대출은 금융기관이 차주의 소득과 신용도, 담보 가치, 상환 능력을 종합적으로 평가해 결정해야 한다. 정부가 일률적으로 대출 규모를 제한하기보다는 금융기관의 책임 있는 심사와 시장 원리에 맡기는 것이 바람직하다. 과도한 규제는 정상적인 금융 수요를 위축시키고 오히려 제도권 금융 밖의 자금 조달을 늘리는 부작용을 초래할 수 있다.
+        
+        문재인 정부 시절에도 강력한 대출 규제와 수요 억제 정책이 시행됐지만 집값은 오히려 크게 상승했다. 이는 주택 가격 안정의 핵심이 수요 억제가 아니라 공급 확대에 있다는 사실을 보여준다.
+        
+        주택은 국민의 가장 중요한 자산이자 노후 생활의 기반이다. 국민이 집을 마련하기 위해 퇴직연금까지 인출하는 현실은 결코 바람직하지 않다. 주택 구입과 노후 대비가 서로 충돌하지 않도록 금융정책을 개선해야 한다.
+        
+        정부는 대출을 억제하고 수요를 차단하는 규제 중심 정책에서 벗어나야 한다. 금융기관의 자율적인 대출 심사를 존중하고 주택 공급을 지속적으로 확대해야 한다. 시장경제의 기본 원리인 수요와 공급을 존중하는 것이 주택시장을 안정시키고 국민의 주거권과 노후를 지키는 가장 합리적인 해법이다.
+      </content:encoded>
+    </item>
+    <item>
+      <title>[내몸 돌보기] 숨 편하게 달린 10㎞</title>
+      <link>https://www.newscj.com/news/articleView.html?idxno=3458133</link>
+      <guid>https://www.newscj.com/news/articleView.html?idxno=3458133</guid>
+      <pubDate>2026-12-16T17:55:12.000Z</pubDate>
+      <content:encoded>
+        김삼태 울트라마라토너 한의사
+        
+        &lt;img alt=&quot;&quot; src=&quot;https://www.newscj.com/news/photo/202612/3458133_3589278_5152.jpg&quot; /&gt;
+        
+        
+        
+        2026년 12월 6일, 서울 평화의공원에서 열린 청춘런 10㎞ 대회에 참가했다. 대회 이름처럼 참가자 대부분이 젊은 청춘이었다. 청춘의 기운이 가득한 사람들과 함께 달리는 것, 그게 이 대회의 즐거움이다. 예순다섯의 나이에 청춘들 사이에서 달리는 기분도 나쁘지 않았다. 그래도 대회는 대회니 좋은 기록을 내고 싶은 마음도 있었다. 기록은 도전이다. 무리하지 않는 선에서 하는 도전은 삶에 활력을 준다.
+        
+        나는 달릴 때도 코로만 숨 쉰다. 들숨도 날숨도 모두 코로 한다. 호흡과 달리는 박자를 맞추지도 않는다. 숨 따로, 동작 따로다. 30년 동안 지켜 온 방식, 말하자면 &amp;lsquo;코숨 지키며 운동하기&amp;rsquo;다. 방법은 쉽다. 코로 숨 쉴 수 있는 사람이면 누구나 할 수 있다.
+        
+        그러나 세상일이 그렇듯 누구나 할 수 있다고 아무나 할 수 있는 건 아니다. 한두 번이야 누구나 하지만 습관이 되려면 신경과 근육과 관절이 함께 자동으로 움직이는 체계가 몸에 자리 잡아야 한다. 거기엔 시간이 든다. 시간이 돈인 세상에서 호흡 방식 하나 바꾸자고 많은 시간을 바치려면 그럴 만한 이익이, 당장은 아니더라도 희망이라도 보여야 한다.
+        
+        이게 쉽지 않다. 아니, 솔직히 말하면 매우 어렵다. 코숨을 지키는 동안 경쟁자는 눈앞에서 나를 앞질러 간다. 등산이든 자전거든, 하다못해 빠르게 걷기라도 코숨을 지키려면 뒤처져야 한다. 코숨을 넘어 &amp;lsquo;편한 코숨&amp;rsquo;까지 지키려면 아예 기록과 순위를 내려놓아야 한다. &amp;ldquo;꼴찌라도 좋다&amp;rdquo;는 결심이 있어야 한다.
+        
+        나도 30년 전에는 그랬다. 건강을 되찾으려 지리산과 설악산, 계룡산 등을 주 5회 정도 올랐다. 무리하지 않는 운동의 기준을 찾다가 1995년 가을 코숨 지키기를 발견하고 확인했다. 하지만 사람들에게 알리고 싶은 마음은 잠깐이었고, 나 스스로도 계속할 자신이 없어졌다. 그래도 포기하고 싶은 마음을 꾹 누르고 &amp;lsquo;코숨 등산&amp;rsquo;을 끝까지 밀어붙였다. 그렇게 2년 넘게 실천하자 다른 사람들을 앞지르기 시작했다. 뒤에 출발해도 정상쯤에선 선두에 서서 올라가게 됐다. &amp;lsquo;코숨 우등 체력&amp;rsquo;이 된 것이다. &amp;ldquo;우등이면 경쟁력이 있다.&amp;rdquo; 이 확신으로 지금까지 모든 운동에서 코숨을 지킨다.
+        
+        이번 대회도 마찬가지였다. 목표는 55분 안에 완주하면서 편한 코숨의 경계를 지키는 것이었다. 코스는 하늘공원 둘레길로, 90도로 꺾이는 길이 많았고 밤새 내린 비로 미끄러웠다. 시계는 없었지만 앞뒤 주자들의 흐름을 보며 속도를 가늠했다. 숨이 거칠고 빨라지면 보폭을 줄여 숨을 길고 편하게 만들었다. 20m 남짓만 그렇게 달려도 바로 편하고 긴 코숨이 되곤 했다. 속도 조절은 거의 실시간이었다. 보폭을 살짝 바꾸는 건 뛸 때마다, 크게 줄이는 건 500m쯤마다 했다. 코스에 언덕이 대여섯 개 있었는데, 그때는 보폭을 바짝 줄여 편한 코숨을 지켰다. 그렇게 올라가도 고개를 넘어 평지가 되면 숨이 금세 길어졌다. 오르막에선 그만큼 에너지를 많이 쓰고, 내뱉어야 할 이산화탄소도 빠르게 늘어난다는 뜻이다.
+        
+        달리는 동안 약간 편하고 긴 코숨과 거칠고 빠른 코숨이 번갈아 왔다. 급수대에서는 걸으며 물을 마셨다. 이번 대회에서 걷는 사람은 나뿐이었다. 걸을 때는 숨이 완전히 편하고 길어질 때까지 빠르게 걸었다. 기록은 53분 06초였다. 목표 안에 들어왔고, 끝까지 입은 한 번도 벌리지 않았다.
+        
+        달리기나 등산, 계단 오르기를 할 때 코숨 지키기를 목표로 삼아 보기를 권한다. 지치거나 힘들어지기 전에 자신의 움직임을 미리미리 조절하는 훈련이 된다. 코숨 지키기가 되면 다음 단계로 편한 코숨 지키기에 도전해 보면 된다. 숨 편하게 언덕이나 계단을 오르는 경험은 내 몸을 아주 새롭게 느끼는 시간이 될 것이다. 숨은 몸이 보내는 가장 정직한 신호다. 그 신호를 기준으로 삼으면 남과 겨루지 않고도 내 몸과 겨루며 오래 달릴 수 있다.
+      </content:encoded>
+    </item>
+    <item>
+      <title>[특허칼럼] 브랜드는 언제부터 사용해야 할까… ‘더커피서울’로 본 상표 사용의 타이밍</title>
+      <link>https://www.newscj.com/news/articleView.html?idxno=3458136</link>
+      <guid>https://www.newscj.com/news/articleView.html?idxno=3458136</guid>
+      <pubDate>2026-12-16T18:03:04.000Z</pubDate>
+      <content:encoded>
+        정연용 변리사
+        
+        &lt;img alt=&quot;&quot; height=&quot;156&quot; src=&quot;https://www.newscj.com/news/photo/202612/3458136_3589288_5914.jpg&quot; width=&quot;156&quot; /&gt;
+        
+        
+        
+        커피빈코리아는 지난 8일 기존 상호를 &amp;lsquo;THE COFFEE SEOUL(더커피서울)&amp;rsquo;로 바꾸는 리브랜딩을 공식 발표했다. [보도 매체명 기재] 특허정보검색서비스(KIPRIS)를 보면 관계회사인 스타럭스가 그보다 석 달 앞선 지난 9월 8일 &amp;lsquo;더커피서울&amp;rsquo; 상표를 제30류(커피 등)와 제43류(카페&amp;middot;음식점업)에 출원해 뒀다(출원번호 40-2026-0188800, 40-2026-0188801). 순서를 정리하면 &amp;lsquo;출원 &amp;rarr; 발표&amp;middot;사용 &amp;rarr; 심사 중&amp;rsquo;이다. 새 간판은 이미 걸렸지만 상표는 아직 등록되지 않았다. 출원은 했지만 권리는 아직 없는 상태에서 브랜드를 쓰고 있는 셈이다. 여기서 브랜드를 준비하는 기업이라면 누구나 마주하는 질문이 생긴다.
+        
+        새 브랜드는 언제부터 쓰는 것이 바람직할까? 출원하기 전에 먼저 써도 될까? 출원만 해 두고 등록 전에 쓰는 것은 괜찮을까? 아니면 등록될 때까지 기다려야 할까? 세 질문에 차례로 답하기 전에 기억해 둘 원칙이 두 가지 있다. 첫째, 우리 상표법은 먼저 출원한 사람에게 등록을 허락하는 선출원주의를 따른다(상표법 제35조). 둘째, 상표권은 등록해야 생긴다(제82조). 먼저 사용한 사람이 아니라 먼저 출원한 사람이, 출원한 사람이 아니라 등록받은 사람이 권리를 갖는다. 출원 전에 쓰면, 시장은 얻어도 이름을 잃을 수 있다.
+        
+        출원보다 사용이 앞서는 경우는 생각보다 흔하다. 작은 매장이나 신제품은 일단 써 보고 반응이 좋으면 그때 출원하려는 경우가 많다. 문제는 선출원주의다. 브랜드가 알려지기 시작하면 그 이름을 먼저 출원하는 제3자가 나타날 수 있다. 이른바 상표 선점이다. 그렇게 되면 오래 써 온 쪽이 오히려 등록을 받지 못하거나, 최악의 경우 상표권 침해 분쟁에 말려들 수 있다. 물론 방어 수단이 없는 것은 아니다. 부정한 목적의 출원은 거절&amp;middot;무효를 다투어 볼 수 있고, 타인의 출원 전부터 선의로 사용해 수요자에게 어느 정도 알려졌다면 선사용권(제99조)을 주장할 여지도 있다. 하지만 이는 모두 분쟁을 거쳐야 얻는 방어적 권리다. 선사용권은 계속 쓸 수 있게 해 줄 뿐 남의 사용을 막는 독점권이 아니다.
+        
+        또 하나의 위험은 이미 등록된 타인의 상표다. 출원 과정에서 하는 선행상표 조사를 건너뛰고 사용부터 하면, 모르는 사이에 남의 상표권을 침해하고 있을 수 있다. 출원 전 사용의 장점은 시장 반응을 빨리 볼 수 있다는 점 정도다. 그런데 상표 출원은 비용이 크지 않고 당일에도 할 수 있다. 브랜드가 알려진 뒤 이름을 잃는 위험에 비하면 출원을 미뤄 얻는 것은 거의 없다.
+        
+        출원 후, 등록 전에 쓰면 가장 현실적이지만 숙제가 남는다. 더커피서울이 지금 있는 단계다. 대부분의 기업이 이 방식을 택한다. 장점은 분명하다. 출원한 순간 선출원의 지위를 확보한다. 뒤늦게 같은 이름을 출원한 제3자는 원칙적으로 밀려난다. 또 출원 후 누군가 같거나 비슷한 상표를 쓰면 서면으로 경고해 둘 수 있고, 등록 후에는 경고 이후의 손실에 대해 보상을 청구할 수 있다(제58조 손실보상청구권). 사용하는 동안 쌓인 매출&amp;middot;광고 실적은 나중에 식별력을 다투게 될 때 증거가 되기도 한다. 문제는 등록이 보장되지 않는다는 점이다. 심사에는 보통 1년 이상이 걸리고, 그사이 간판&amp;middot;포장&amp;middot;광고에 들인 비용은 등록 여부와 상관없이 지출된다. 거절되면 이 비용이 고스란히 위험이 된다.
+        
+        더커피서울은 이 위험이 작지 않은 경우다. &amp;lsquo;THE&amp;rsquo;는 관사, &amp;lsquo;COFFEE&amp;rsquo;는 커피의 보통명칭, &amp;lsquo;SEOUL&amp;rsquo;은 현저한 지리적 명칭이어서, 커피와 카페업에 쓰면 식별력(제33조)을 인정받기 쉽지 않다는 것이 필자의 견해다. 최종 판단은 심사에 달려 있다. 그래서 출원 후 사용을 택했다면 다음 세 가지를 함께 챙겨야 한다. 출원 전 검토 측면에서는 선행상표 조사와 식별력 검토를 끝낸 뒤 출원해, 타인 상표 침해와 거절 위험을 미리 줄인다. 우선심사 측면에서는 이미 사용 중이거나 사용을 준비 중인 상표는 우선심사(제53조)를 신청해 결과를 일찍 받을 수 있다. 다만 우선심사는 심사 순서를 앞당길 뿐 등록 가능성을 높이지는 않는다. 보험 성격의 추가 출원 측면에서는 식별력이 약한 문자상표라면 로고와 문자를 결합한 상표를 함께 출원해 두고, 사용 실적과 인지도 자료를 꼬박꼬박 모아 사용에 의한 식별력(제33조 제2항)에 대비한다.
+        
+        등록 후에 쓰면 가장 안전하지만 가장 느리다. 법적으로만 보면 등록을 받은 뒤에 쓰는 것이 가장 안전하다. 독점권이 생긴 상태에서 시장에 나가므로 모방 제품이 나오면 곧바로 금지와 손해배상을 청구할 수 있고, 거절로 간판을 다시 달 일도 없다. 하지만 경영 현실과는 거리가 있다. 일반 심사로는 1년 이상을 기다려야 하고, 거절 이유가 나오면 더 길어진다. 더커피서울처럼 글로벌 브랜드 계약이 끝나 간판을 바꿔야 하는 시점이 정해진 경우에는 등록을 기다릴 여유가 없다. 출시 시기를 놓치는 비용이 더 클 수 있다. 또 등록 후 사용이 끝이 아니라는 점도 기억해야 한다. 등록된 상표를 정당한 이유 없이 3년 이상 쓰지 않으면 불사용을 이유로 취소될 수 있다(제119조). 등록은 사용의 시작이지 대체가 아니다.
+      </content:encoded>
+    </item>
+    <item>
+      <title>[여적]EU의 ‘탈중국’ 선언</title>
+      <link>https://www.khan.co.kr/article/202612161810001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=opinion_news</link>
+      <guid>https://www.khan.co.kr/article/202612161810001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=opinion_news</guid>
+      <pubDate>2026-12-16T18:10:00.000Z</pubDate>
+      <content:encoded>지난 10월 12일 프랑스 파리에서 열린 ‘2026 파리 모터쇼’ 미디어 데이 행사장에 중국 전기차 기업 BYD의 로고가 붙어있다. 로이터·연합뉴스영국과 청나라 간 아편전쟁이 한창이던 1841년 1월7일. 중국 광둥성 주강 하구에서 양국 해군의 일전이 벌어졌다. 강력한 중거리 포로 무장한 철갑증기선이 주력인 영국 해군에게 청나라의 목조 범선(정크선)은 적수···</content:encoded>
+    </item>
+    <item>
+      <title>[사설]버스는 끊기고 병원은 멀어지는 농어촌, 지방소멸 악순환 끊어야</title>
+      <link>https://www.khan.co.kr/article/202612161810011/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=opinion_news</link>
+      <guid>https://www.khan.co.kr/article/202612161810011/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=opinion_news</guid>
+      <pubDate>2026-12-16T18:10:01.000Z</pubDate>
+      <content:encoded>2023년 3월15일 충북 금왕읍 진재마을에서 버스를 기다리는 노인들. 이곳에서 ‘5일장’이 열리는 무극시장으로 가는 버스는 아침에 두 번 정차한다. 송윤경 기자전국 읍면 지역 마을 10곳 중 6곳은 종합병원을 이용하려면 자동차로 30분 이상 이동해야 한다. 걸어서 15분 이내에 이용 가능한 대중교통이 없는 마을은 5년 새 258곳 늘었다. 농어촌 지역의 ···</content:encoded>
+    </item>
+    <item>
+      <title>[사설]이재명 대통령 국정 지지율 20%대, 총체적 위기 직시하길</title>
+      <link>https://www.khan.co.kr/article/202612161832001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=opinion_news</link>
+      <guid>https://www.khan.co.kr/article/202612161832001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=opinion_news</guid>
+      <pubDate>2026-12-16T18:32:00.000Z</pubDate>
+      <content:encoded>이재명 대통령이 15일(현지시간) 미국 플로리다 마이애미에서 열린 주요 20개국(G20) 정상회의 2일차 회의에서 의장인 도널드 트럼프 미 대통령을 바라보고 있다. 연합뉴스이재명 대통령 국정 지지율이 20%대로 떨어졌다는 복수의 여론조사 결과가 나왔다. 16일 공개된 조원씨앤아이·스트레이트뉴스 조사에서 이 대통령 국정 수행에 대한 긍정 평가는 29.4%로 ···</content:encoded>
+    </item>
+    <item>
+      <title>[사설]다자주의 위기와 국제질서 균열 드러낸 G20 정상회의</title>
+      <link>https://www.khan.co.kr/article/202612161902001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=opinion_news</link>
+      <guid>https://www.khan.co.kr/article/202612161902001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=opinion_news</guid>
+      <pubDate>2026-12-16T19:02:00.000Z</pubDate>
+      <content:encoded>이재명 대통령과 각국 정상들이 15일(현지시간) 미국 플로리다 마이애미 트럼프 내셔널 도럴 리조트에서 열린 주요 20개국(G20) 정상회의 2일차 회의를 하고 있다. 연합뉴스미국 마이애미에서 열린 세계 주요 20개국(G20) 정상회의가 지난 15일(현지시간) 공동선언문을 채택하고 막을 내렸다. 강대국 우선주의와 각국 이해관계 충돌로 한때 공동선언문 없는 첫···</content:encoded>
     </item>
   </channel>
 </rss>

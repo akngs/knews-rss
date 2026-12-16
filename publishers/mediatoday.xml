@@ -1,9 +1,9 @@
 <rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>미디어오늘 - 오피니언</title>
-    <link>https://www.mediatoday.co.kr/rss/S1N8.xml</link>
-    <description>미디어오늘 - 오피니언</description>
-    <lastBuildDate>2026-12-15T17:48:26.090Z</lastBuildDate>
+    <title>미디어오늘 - 전체기사</title>
+    <link>https://www.mediatoday.co.kr/rss/allArticle.xml</link>
+    <description>미디어오늘 - 전체기사</description>
+    <lastBuildDate>2026-12-16T10:47:34.353Z</lastBuildDate>
     <item>
       <title>21세기 고려장? 과장과 거짓 섞인 부동산 ‘따옴표 저널리즘’</title>
       <link>https://www.mediatoday.co.kr/news/articleView.html?idxno=336450</link>
@@ -488,13 +488,6 @@
       <content:encoded>“챗GPT가 출시된 지 (오늘이) 4년 되는 날이다. 놀라운 수준으로 발전하는데 AI 개발을 위해 공급한 콘텐츠 보상 관련 내용은 다뤄지지 않고 있다. 국내에서 진행된 첫 소송으로 국내외 많은 언론이 지켜보고 있다. 국내 언론사의 경우 포털이라는 네이버의 특수 지위 때문에 소송을 제기하기 어려운 측면이 있다.” (지상파 3사 측)“관련 판례들이 전 세계적으로 나오는데, 저희 사건은 충분한 대가를 지급하고 사용 권한 있는 뉴스들에 대한 사건이라는 게 가장 큰 차이다. 뉴스에 대한 학습을 마치 복제로 해석하는 건 잘 모르는 사람이 들으</content:encoded>
     </item>
     <item>
-      <title>‘가능한 사랑’ 연이은 수상, 이창동 “‘죽은자’ 이름 붙여졌지만 살아남은 분들 감사”</title>
-      <link>https://www.mediatoday.co.kr/news/articleView.html?idxno=338876</link>
-      <guid>https://www.mediatoday.co.kr/news/articleView.html?idxno=338876</guid>
-      <pubDate>2026-12-02T19:05:00.000Z</pubDate>
-      <content:encoded>연말 이창동 감독의 ‘가능한 사랑’ 수상 소식이 연이어 발표되고 있다. 주요 시상식에서 ‘가능한 사랑’의 수상이 잇따르면서 내년 3월 아카데미 시상식의 수상 기대도 높아지고 있는 상황이다. 미국 뉴욕 맨해튼에서 열린 제36회 고담 어워즈에서 1일 한국 영화 최초로 최우수 국제장편영화상, 각본상 2관왕 수상의 쾌거를 이루고 2일에는 (현지 시간 1일 발표) 전도연 배우가 ‘가능한 사랑’으로 뉴욕영화비평가협회에서 여우주연상을 받고 이 감독과 오정미 작가가 각본상을 받았다.‘가능한 사랑은’은 해고 노동자와 그의 아내 그리고 다큐멘터리 감</content:encoded>
-    </item>
-    <item>
       <title>리센느 ‘안원잘부’ 올해 유튜브 한국 최고 크리에이터 선정</title>
       <link>https://www.mediatoday.co.kr/news/articleView.html?idxno=338864</link>
       <guid>https://www.mediatoday.co.kr/news/articleView.html?idxno=338864</guid>
@@ -670,118 +663,6 @@
       <content:encoded>KBS 대하사극 ‘문무’가 주필산 전투 회차를 기점으로 시청률이 연달아 올랐다. 문무가 공을 들인 3대 전투인 만큼 온라인 공간에서는 호평이 나왔다.‘문무’는 지난 5일 방영된 7화에서 당태종 이세민의 고구려 침공 이후 벌어진 주필산 전투를 담았다. 당나라 역사서엔 당나라의 압승이라는 결과 외에 과정이 그려지지 않았고 당대 고구려측 기록이 없이 의문으로 남았던 전투다. 이후 당나라라 안시성 공략에 실패하는 점 등을 고려하면 당나라의 압승은 아닐 수 있다는 의문도 있다. ‘문무’는 기록의 빈틈을 재해석해 고구려가 당나라의 전략을 역으</content:encoded>
     </item>
     <item>
-      <title>이 대통령 지지율 최저치에 언론 “한준호에 돌아선 민심” “민심에 귀 닫아”</title>
-      <link>https://www.mediatoday.co.kr/news/articleView.html?idxno=339094</link>
-      <guid>https://www.mediatoday.co.kr/news/articleView.html?idxno=339094</guid>
-      <pubDate>2026-12-12T13:59:21.000Z</pubDate>
-      <content:encoded>조희대 대법원장 탄핵소추안이 국회를 통과하면서 헌법재판소의 심리 속도와 탄핵 사유의 타당성이 사설의 중심에 올랐다. 이재명 대통령 지지율 하락을 두고는 한준호 행정안전부 장관 후보자 인사와 경제, 민생 문제를 함께 짚었다. 11일 주요신문 사설을 정리했다.1. 대법원장 탄핵, 파면 요건에 대한 판단과 심리 원칙 강조에 차이더불어민주당 주도로 발의된 조희대 대법원장 탄핵소추안이 10일 국회 본회의를 통과했다. 표결에 참여한 의원 180명 가운데 169명이 찬성했고, 조 대법원장의 직무는 즉시 정지됐다. 헌법재판소는 11일 탄핵심판 사</content:encoded>
-    </item>
-    <item>
-      <title>이번엔 풀무원 개인정보 유출, 현관 비밀번호까지</title>
-      <link>https://www.mediatoday.co.kr/news/articleView.html?idxno=339096</link>
-      <guid>https://www.mediatoday.co.kr/news/articleView.html?idxno=339096</guid>
-      <pubDate>2026-12-12T15:11:24.000Z</pubDate>
-      <content:encoded>풀무원에서 이용자 개인정보가 유풀되는 사고가 발생했다.풀무원은 12일 홈페이지 공지사항과 이용자 문자 메시지를 이용해 개인정보 유출 사실을 공개했다.풀무원에 따르면 지난 9일 오후 8시32분쯤 외부에서 시스템에 불법으로 접근해 개인정보를 무단 조회하기 위한 시도가 발생했다. 그 결과 이용자 이름, 전화번호, 주소, 공동현관 비밀번호가 유출됐다.풀무원은 관계기관 신고를 하는 한편 추가 유출과 피해 확산을 막기 위해 침해 경로를 차단하고, 신규 서버를 구성하는 등의 긴급 보안조치를 했다풀무원은 “배송 정보에 등록한 공동 현관 비밀번호를</content:encoded>
-    </item>
-    <item>
-      <title>언론이 담은 민주당 분위기, “탄핵 인용될 리 없어, 기각되면 지도부 책임”</title>
-      <link>https://www.mediatoday.co.kr/news/articleView.html?idxno=339095</link>
-      <guid>https://www.mediatoday.co.kr/news/articleView.html?idxno=339095</guid>
-      <pubDate>2026-12-12T16:30:00.000Z</pubDate>
-      <content:encoded>조희대 대법원장 탄핵소추 이튿날 국민의힘은 헌법재판소 앞에서 집회를 열었고, 더불어민주당 안에서는 탄핵 결과를 우려하는 발언이 나왔다. 강금실 국가정보원장 후보자 인사청문회에서는 한·미 정보협력 구상과 안보 분야 전문성이 함께 다뤄졌다. 청해부대 파견 연장안을 둘러싸고는 이재명 대통령이 여당 일부 의원의 ‘우회 파병’ 주장을 반박했다. 11일 주요신문 기사를 정리했다.1. 대법원장 탄핵 여론전과 민주당 내부 우려국회가 10일 조희대 대법원장 탄핵소추안을 의결한 뒤 국민의힘은 11일 헌법재판소 인근에서 규탄집회를 열었다. 더불어민주당</content:encoded>
-    </item>
-    <item>
-      <title>대학가 시국선언, 민주당 “무겁게 새기겠다” 장동혁 “학생 이긴 정권 없다”</title>
-      <link>https://www.mediatoday.co.kr/news/articleView.html?idxno=339097</link>
-      <guid>https://www.mediatoday.co.kr/news/articleView.html?idxno=339097</guid>
-      <pubDate>2026-12-12T20:42:40.000Z</pubDate>
-      <content:encoded>국회가 조희대 대법원장 탄핵소추에 나선 가운데 대학가 시국선언이 잇따르고 있다. 더불어민주당은 12일 “낮은 자세로 무겁게 새기겠다”며 사법부 독립 침해 주장에 반박했다.12일 기준 부산 동아대와 국립한국해양대, 국립부경대 등이 총학생회 명의의 시국선언문을 발표했다. 동아대 총학생회는 “범여권은 헌정사상 초유의 대법원장 탄핵을 통해 사법부마저 장악하려 하고 있다”며 “탄핵소추권의 무게를 가벼이 여기는 범여권의 행위를 규탄한다”고 했다. 국립부경대 총학생회와 중앙운영위원회 역시 ‘어떠한 권력도 헌법 위에 군림할 수 없다’는 제목의 시</content:encoded>
-    </item>
-    <item>
-      <title>조희대 탄핵에 조선일보 “민주주의 짓밟아” SBS “정치권 돌아봐야”</title>
-      <link>https://www.mediatoday.co.kr/news/articleView.html?idxno=339098</link>
-      <guid>https://www.mediatoday.co.kr/news/articleView.html?idxno=339098</guid>
-      <pubDate>2026-12-12T21:14:19.000Z</pubDate>
-      <content:encoded>국회가 지난 10일 조희대 대법원장 탄핵소추안을 통과시킨 가운데 언론의 비판이 잇따르고 있다. 보수언론을 중심으로 ‘민주주의의 위기’를 강조하는 반면 진보성향 언론에선 탄핵을 문제로 보면서도 조희대 대법원장 역시 문제가 심각하다고 보도해 차이를 보였다.조선일보는 지난 11일 1면 머리기사는 &lt;민주당이 민주주의를 짓밟았다&gt;였다. 통상 사실을 전달하는 스트레이트 기사에서는 잘 쓰지 않는 강한 어조의 표현으로 제목을 냈다. 동아일보와 중앙일보가 각각 1면 관련 기사 제목을 &lt;헌정 첫 대법원장 탄핵... 조희대 직무정지&gt;, &lt;사법수장을 탄</content:encoded>
-    </item>
-    <item>
-      <title>‘100일의 거짓말’ 속 조선총독부, 1층 빼고 CG였다</title>
-      <link>https://www.mediatoday.co.kr/news/articleView.html?idxno=339099</link>
-      <guid>https://www.mediatoday.co.kr/news/articleView.html?idxno=339099</guid>
-      <pubDate>2026-12-12T22:45:33.000Z</pubDate>
-      <content:encoded>인기리에 종영한 드라마 ‘100일의 거짓말’은 내용뿐 아니라 일제강점기 당시 현장감을 준 세트와 CG도 큰 주목을 받았다.‘100일의 거짓말’ 제작사인 스튜디오드래곤이 지난 5일 유튜브를 통해 공개한 시각효과 후일담 영상에 따르면 극의 주된 배경이 된 조선총독부는 1층만 짓고 나머지는 CG(컴퓨터 그래픽)로 처리했다.시각효과를 담당한 덱스터스튜디오 제작진은 ”조선총독부는 아무 것도 없는 허허벌판에서 사람들이 지나다니는 1층만 만들어놓고 나머지는 다 CG로 만든 샷이기 떄문에 보시다가 큰 건물, 총독부건물이 나오면 1층 빼고 나머지는</content:encoded>
-    </item>
-    <item>
-      <title>‘100일의 거짓말’ 속 조선총독부, 1층 빼고 CG였다</title>
-      <link>https://www.mediatoday.co.kr/news/articleView.html?idxno=339099</link>
-      <guid>https://www.mediatoday.co.kr/news/articleView.html?idxno=339099</guid>
-      <pubDate>2026-12-12T22:45:33.000Z</pubDate>
-      <content:encoded>인기리에 종영한 드라마 ‘100일의 거짓말’은 내용뿐 아니라 일제강점기 당시 현장감을 준 세트와 CG도 큰 주목을 받았다.‘100일의 거짓말’ 제작사인 스튜디오드래곤이 지난 5일 유튜브를 통해 공개한 시각효과 후일담 영상에 따르면 극의 주된 배경이 된 조선총독부는 1층만 짓고 나머지는 CG(컴퓨터 그래픽)로 처리했다.시각효과를 담당한 덱스터스튜디오 제작진은 ”조선총독부는 아무 것도 없는 허허벌판에서 사람들이 지나다니는 1층만 만들어놓고 나머지는 다 CG로 만든 샷이기 떄문에 보시다가 큰 건물, 총독부건물이 나오면 1층 빼고 나머지는</content:encoded>
-    </item>
-    <item>
-      <title>조희대 탄핵, 지역언론의 시선 “각하하면 헌재  참담한 지경에 빠져”</title>
-      <link>https://www.mediatoday.co.kr/news/articleView.html?idxno=339073</link>
-      <guid>https://www.mediatoday.co.kr/news/articleView.html?idxno=339073</guid>
-      <pubDate>2026-12-12T23:00:22.000Z</pubDate>
-      <content:encoded>조희대 대법원장 탄핵소추안이 10일 국회에서 찬성 169표로 가결됐다. 대법원장 직무가 정지되면서 헌법재판소의 심판과 법원 운영에 관심이 쏠린다. 11일 주요신문과 지역신문 사설을 정리했다.1. 경인일보와 부산일보가 물은 심판의 내용과 직무정지의 책임더불어민주당 등 범여권 5개 정당이 발의한 탄핵소추안이 10일 가결되면서 조희대 대법원장은 직무를 멈췄다. 헌법재판소는 탄핵 사유를 심리해야 하고, 대법원은 천대엽 선임 대법관의 권한대행 체제로 운영된다. 지역 신문들은 심판의 결론과 함께 그 과정에서 남길 판단, 직무정지에 따른 피해를</content:encoded>
-    </item>
-    <item>
-      <title>조희대 탄핵, 지역언론의 시선 “각하하면 헌재  참담한 지경에 빠져”</title>
-      <link>https://www.mediatoday.co.kr/news/articleView.html?idxno=339073</link>
-      <guid>https://www.mediatoday.co.kr/news/articleView.html?idxno=339073</guid>
-      <pubDate>2026-12-12T23:00:22.000Z</pubDate>
-      <content:encoded>조희대 대법원장 탄핵소추안이 10일 국회에서 찬성 169표로 가결됐다. 대법원장 직무가 정지되면서 헌법재판소의 심판과 법원 운영에 관심이 쏠린다. 11일 주요신문과 지역신문 사설을 정리했다.1. 경인일보와 부산일보가 물은 심판의 내용과 직무정지의 책임더불어민주당 등 범여권 5개 정당이 발의한 탄핵소추안이 10일 가결되면서 조희대 대법원장은 직무를 멈췄다. 헌법재판소는 탄핵 사유를 심리해야 하고, 대법원은 천대엽 선임 대법관의 권한대행 체제로 운영된다. 지역 신문들은 심판의 결론과 함께 그 과정에서 남길 판단, 직무정지에 따른 피해를</content:encoded>
-    </item>
-    <item>
-      <title>한준호 뉴스타파 ‘보도무마 청탁’에 쏟아진 언론의 비판</title>
-      <link>https://www.mediatoday.co.kr/news/articleView.html?idxno=339101</link>
-      <guid>https://www.mediatoday.co.kr/news/articleView.html?idxno=339101</guid>
-      <pubDate>2026-12-12T23:31:56.000Z</pubDate>
-      <content:encoded>한준호 행정안전부 장관 후보자가 뉴스타파에 보도무마 청탁을 한 사실이 알려지면서 언론에서도 날 선 비판이 잇따랐다.경향신문은 지난 11일 &lt;김병기 의혹보도 무마 청탁까지, 한준호 행안장관 부적격하다&gt; 사설에서 한준호 후보자를 ‘부적격’으로 판단하며 주된 사유로 보도 외압 의혹을 꼽았다.경향신문은 “여당 최고위원이 동료 정치인의 의혹 보도를 막으려 언론사에 전화한 자체 만으로도 공직관을 의심할 수밖에 없다”며 “이런 인사가 경찰과 중대범죄수사청을 관장하는 부처 수장이 된다면 수사기관의 독립성과 중립성을 제대로 보장할 수 있겠는가”라고</content:encoded>
-    </item>
-    <item>
-      <title>한준호 뉴스타파 ‘보도무마 청탁’에 쏟아진 언론의 비판</title>
-      <link>https://www.mediatoday.co.kr/news/articleView.html?idxno=339101</link>
-      <guid>https://www.mediatoday.co.kr/news/articleView.html?idxno=339101</guid>
-      <pubDate>2026-12-12T23:31:56.000Z</pubDate>
-      <content:encoded>한준호 행정안전부 장관 후보자가 뉴스타파에 보도무마 청탁을 한 사실이 알려지면서 언론에서도 날 선 비판이 잇따랐다.경향신문은 지난 11일 &lt;김병기 의혹보도 무마 청탁까지, 한준호 행안장관 부적격하다&gt; 사설에서 한준호 후보자를 ‘부적격’으로 판단하며 주된 사유로 보도 외압 의혹을 꼽았다.경향신문은 “여당 최고위원이 동료 정치인의 의혹 보도를 막으려 언론사에 전화한 자체 만으로도 공직관을 의심할 수밖에 없다”며 “이런 인사가 경찰과 중대범죄수사청을 관장하는 부처 수장이 된다면 수사기관의 독립성과 중립성을 제대로 보장할 수 있겠는가”라고</content:encoded>
-    </item>
-    <item>
-      <title>용혜인, 한준호에 “고생 많다” 강조한 TV조선·채널A... 다른 의원도 했는데?</title>
-      <link>https://www.mediatoday.co.kr/news/articleView.html?idxno=339103</link>
-      <guid>https://www.mediatoday.co.kr/news/articleView.html?idxno=339103</guid>
-      <pubDate>2026-12-12T23:42:09.000Z</pubDate>
-      <content:encoded>용혜인 기본소득당 의원이 지난 10일 한준호 행정안전부 장관 청문회 당시 ‘고생 많다’는 발언에 주목한 언론을 비판했다.용혜인 의원은 지난 11일 페이스북에 TV조선과 채널A의 기사를 공유하며 “국민의힘 서명옥 의원도, 김예지 의원도 ‘수고 많다’, ‘고생많다’는 인사로 질의를 시작했음에도 굳이 제가 질의를 시작할때 건넨 인사말 ‘고생 많으십니다’ 7글자를 꼭지로 한 제목을 달고 기사를 쓰는 채널A와 TV조선”이라고 지적했다.용혜인 의원은 “사실 기사를 읽어보면 기사 내용과도 상관이 없는 제목인데”라며 “질의 내용과 상관없이 인사로</content:encoded>
-    </item>
-    <item>
-      <title>용혜인, 한준호에 “고생 많다” 강조한 TV조선·채널A... 다른 의원도 했는데?</title>
-      <link>https://www.mediatoday.co.kr/news/articleView.html?idxno=339103</link>
-      <guid>https://www.mediatoday.co.kr/news/articleView.html?idxno=339103</guid>
-      <pubDate>2026-12-12T23:42:09.000Z</pubDate>
-      <content:encoded>용혜인 기본소득당 의원이 지난 10일 한준호 행정안전부 장관 청문회 당시 ‘고생 많다’는 발언에 주목한 언론을 비판했다.용혜인 의원은 지난 11일 페이스북에 TV조선과 채널A의 기사를 공유하며 “국민의힘 서명옥 의원도, 김예지 의원도 ‘수고 많다’, ‘고생많다’는 인사로 질의를 시작했음에도 굳이 제가 질의를 시작할때 건넨 인사말 ‘고생 많으십니다’ 7글자를 꼭지로 한 제목을 달고 기사를 쓰는 채널A와 TV조선”이라고 지적했다.용혜인 의원은 “사실 기사를 읽어보면 기사 내용과도 상관이 없는 제목인데”라며 “질의 내용과 상관없이 인사로</content:encoded>
-    </item>
-    <item>
-      <title>‘김만배 돈거래 언론인들’ 실형, 지면 보도한 언론사는</title>
-      <link>https://www.mediatoday.co.kr/news/articleView.html?idxno=339104</link>
-      <guid>https://www.mediatoday.co.kr/news/articleView.html?idxno=339104</guid>
-      <pubDate>2026-12-13T11:54:42.000Z</pubDate>
-      <content:encoded>대장동 개발사업 민간업자인 화천대유자산관리 대주주 김만배씨에게 묵시적 청탁 아래 금품을 받은 혐의로 기소된 한겨레·중앙일보 전 간부들이 지난 11일 실형을 선고받고 법정구속됐다. 12일 토요일에 발행한 전국단위 아침신문 9곳 가운데 조선일보와 한국일보가 해당 사건을 지면에 배치했다.서울중앙지방법원 형사합의35부(부장판사 백대현)는 이날 배임수재와 청탁금지법 위반 혐의로 재판에 넘겨진 전 한겨레 신문총괄 석아무개씨와 전 중앙일보 논설위원 조아무개씨에게 각각 징역 4년과 징역 3년을 선고했다. 재판부는 석씨에게 추징금 8억9000만 원</content:encoded>
-    </item>
-    <item>
-      <title>‘김만배 돈거래 언론인들’ 실형, 지면 보도한 언론사는</title>
-      <link>https://www.mediatoday.co.kr/news/articleView.html?idxno=339104</link>
-      <guid>https://www.mediatoday.co.kr/news/articleView.html?idxno=339104</guid>
-      <pubDate>2026-12-13T11:54:42.000Z</pubDate>
-      <content:encoded>대장동 개발사업 민간업자인 화천대유자산관리 대주주 김만배씨에게 묵시적 청탁 아래 금품을 받은 혐의로 기소된 한겨레·중앙일보 전 간부들이 지난 11일 실형을 선고받고 법정구속됐다. 12일 토요일에 발행한 전국단위 아침신문 9곳 가운데 조선일보와 한국일보가 해당 사건을 지면에 배치했다.서울중앙지방법원 형사합의35부(부장판사 백대현)는 이날 배임수재와 청탁금지법 위반 혐의로 재판에 넘겨진 전 한겨레 신문총괄 석아무개씨와 전 중앙일보 논설위원 조아무개씨에게 각각 징역 4년과 징역 3년을 선고했다. 재판부는 석씨에게 추징금 8억9000만 원</content:encoded>
-    </item>
-    <item>
-      <title>탄핵반대 곽상언 “주도한분 책임져야…대학생 규탄에 반성없이 ‘뭐라고?’ 해”</title>
-      <link>https://www.mediatoday.co.kr/news/articleView.html?idxno=339105</link>
-      <guid>https://www.mediatoday.co.kr/news/articleView.html?idxno=339105</guid>
-      <pubDate>2026-12-13T12:29:05.000Z</pubDate>
-      <content:encoded>노무현 전 대통령의 사위 곽상언 더불어민주당 의원이 국회 본회의 조희대 대법원장 탄핵 가결 당시 반대표(부)를 던졌다고 공개하면서 이번 탄핵을 주도한 사람들이 책임져야 한다고 비판했다. 곽 의원은 대학생들의 탄핵 규탄 시국성명을 두고도 반성하지 않고 민주당 소속 정치인들이 ‘뭐라고?’라고 되묻는 태도를 보이고 있다고 지적했다.곽 의원은 지난 12일 공개된 BBC코리아와 인터뷰에서 민주당의 이번 결정이 한국 정치에 어떤 의미를 갖는지, 훗날 역사에 어떻게 기록될지 생각해 보고 싶었다며 앞으로 자신이 어떤 방향으로 정치를 이어갈지도 고</content:encoded>
-    </item>
-    <item>
       <title>탄핵반대 곽상언 “주도한분 책임져야…대학생 규탄에 반성없이 ‘뭐라고?’ 해”</title>
       <link>https://www.mediatoday.co.kr/news/articleView.html?idxno=339105</link>
       <guid>https://www.mediatoday.co.kr/news/articleView.html?idxno=339105</guid>
@@ -801,13 +682,6 @@
       <guid>https://www.mediatoday.co.kr/news/articleView.html?idxno=339106</guid>
       <pubDate>2026-12-13T14:58:25.000Z</pubDate>
       <content:encoded>프랑스 내 우익·극우 스피커를 키운다는 평가를 받는 미디어재벌 뱅상 볼로레(Vincent Bolloré) 가 부패 혐의 재판에 출석하다 따귀를 맞은 사건이 화제가 되고 있다.로이터 보도 영상과 외신에 따르면 볼로레는 지난 7일 부패 혐의로 재판을 받기 위해 프랑스 파리 법정으로 들어가던 중 정장을 입은 노인에게 따귀를 맞았다. 공개된 영상에는 볼로레가 걸어가며 해당 남성에게 악수를 청하는 모습이 담겼다. 이에 해당 노인은 “당신은 도둑이야. 미셸 로카르(전 총리)에게서 훔쳤어”라고 말하면서 따귀를 때렸다.볼로레는 2009년부터 20</content:encoded>
-    </item>
-    <item>
-      <title>대학 시국선언·언론 ‘탄핵비판’ 질문 쏟아지자 양부남·범여권 답변은</title>
-      <link>https://www.mediatoday.co.kr/news/articleView.html?idxno=339107</link>
-      <guid>https://www.mediatoday.co.kr/news/articleView.html?idxno=339107</guid>
-      <pubDate>2026-12-13T16:14:05.000Z</pubDate>
-      <content:encoded>더불어민주당과 조국혁신당 등 5당은 많은 조희대 대법원장 탄핵소추안 가결에 반대하거나 우려하는 언론과 대학가 시국선언(성명)을 두고 국민들에게 더 설명드리겠다면서 언론이 잘 보도해달라고 요구했다. 자신들의 탄핵사유의 한계보다는 대학생이나 국민, 언론 등에 설명이 부족했다는 인식을 드러냈다.더불어민주당과 조국혁신당, 진보당, 기본소득당, 사회민주당 등 5당이 13일 기자간담회에서 재차 조 대법원장 탄핵사유가 명백했다고 밝힌 자리에서 ‘대학가 시국선언’, ‘파면할 만큼 중대한 것이냐’는 등의 탄핵 비판 여론에 대한 질문이 쏟아졌다.‘8</content:encoded>
     </item>
     <item>
       <title>대학 시국선언·언론 ‘탄핵비판’ 질문 쏟아지자 양부남·범여권 답변은</title>
@@ -880,13 +754,6 @@
       <content:encoded>조희대 대법원장 탄핵소추에 반대하는 대학가 시국선언이 이어진 가운데, 이에 반박하는 학생 대자보와 성명도 잇따르고 있다. 이들은 민주당에 대한 지지나 정쟁 차원이 아니라, 미완인 내란청산을 위해 조 대법원장 탄핵을 추진해야 한다고 주장했다.지난 12일 고려대 정치외교학과 24학번 박정훈씨와 사회학과 26학번 박규현씨는 각각 &lt;조희대를 끌어내리는 것이야말로 압제를 불사르는 것이다&gt;, &lt;민주주의를 먼저 저버린 것은 조희대 대법원장이다&gt;라는 제목의 대자보를 게시했다. 앞서 고려대 총학생회 중앙비상대책위원회가 낸 탄핵 추진 규탄 성명을 정</content:encoded>
     </item>
     <item>
-      <title>“조희대 탄핵반대만 청년 여론?” 대학가 찬성 대자보도 잇달아</title>
-      <link>https://www.mediatoday.co.kr/news/articleView.html?idxno=339113</link>
-      <guid>https://www.mediatoday.co.kr/news/articleView.html?idxno=339113</guid>
-      <pubDate>2026-12-13T20:21:47.000Z</pubDate>
-      <content:encoded>조희대 대법원장 탄핵소추에 반대하는 대학가 시국선언이 이어진 가운데, 이에 반박하는 학생 대자보와 성명도 잇따르고 있다. 이들은 민주당에 대한 지지나 정쟁 차원이 아니라, 미완인 내란청산을 위해 조 대법원장 탄핵을 추진해야 한다고 주장했다.지난 12일 고려대 정치외교학과 24학번 박정훈씨와 사회학과 26학번 박규현씨는 각각 &lt;조희대를 끌어내리는 것이야말로 압제를 불사르는 것이다&gt;, &lt;민주주의를 먼저 저버린 것은 조희대 대법원장이다&gt;라는 제목의 대자보를 게시했다. 앞서 고려대 총학생회 중앙비상대책위원회가 낸 탄핵 추진 규탄 성명을 정</content:encoded>
-    </item>
-    <item>
       <title>SBS 앵커 “탄핵카드 너무쉽게 꺼내 비판” MBC “與 내부 공감 불충분”</title>
       <link>https://www.mediatoday.co.kr/news/articleView.html?idxno=339114</link>
       <guid>https://www.mediatoday.co.kr/news/articleView.html?idxno=339114</guid>
@@ -899,13 +766,6 @@
       <guid>https://www.mediatoday.co.kr/news/articleView.html?idxno=339114</guid>
       <pubDate>2026-12-13T21:22:14.000Z</pubDate>
       <content:encoded>조희대 대법원장 탄핵소추안 가결을 두고 SBS 앵커가 최근 여야 가리지 않고 탄핵 카드들 너무 쉽게 꺼내는 것 아니냐는 비판이 나오고 있다고 지적했다. JTBC는 ‘작위’ 등 이번 탄핵안 쟁점과 관련해 과거 탄핵결정문의 사례를 제시했고, MBC는 탄핵안이 민주당 내부의 공감도 충분히 얻지 못한 것으로 보인다고 해석했다. YTN은 대학가에 이어진 탄핵 규탄 시국선언 뿐 아니라 탄핵 찬성 성명 움직임도 함께 보도했다.주시은 SBS 앵커는 지난 11일 ‘8뉴스’ &lt;‘직무 정지용’ 탄핵?…남용 막을 해법은&gt; 앵커멘트에서 “탄핵은 행정부와</content:encoded>
-    </item>
-    <item>
-      <title>조희대 탄핵에 경향신문 “역풍에 당혹” 한겨레 “냉랭한 여론”</title>
-      <link>https://www.mediatoday.co.kr/news/articleView.html?idxno=339116</link>
-      <guid>https://www.mediatoday.co.kr/news/articleView.html?idxno=339116</guid>
-      <pubDate>2026-12-14T07:34:10.000Z</pubDate>
-      <content:encoded>조희대 대법원장 탄핵소추안 가결 뒤 반대 시국선언이 105개 대학으로 번졌다. 14일 주요 일간지들은 관련 소식을 1면에 싣고 더불어민주당이 조희대 대법원장 탄핵소추안 가결 후 역풍을 받고 있다고 전했다.특히 대학가를 중심으로 한 시국선언들을 분석하면서 계엄을 규탄한 청년 세대들이 이번에는 조희대 탄핵을 규탄하고 있다면서 실용적인 정치적 판단을 하는 청년 세대를 부각시켰다. 진보 성향으로 분류되는 경향신문과 한겨레 역시 1면에 탄핵 역풍을 다뤘다. 다음은 14일 1면으로 관련 이슈를 다룬 기사 제목이다.경향신문 &lt;“이렇게 일어날 줄</content:encoded>
     </item>
     <item>
       <title>조희대 탄핵에 경향신문 “역풍에 당혹” 한겨레 “냉랭한 여론”</title>
@@ -1333,6 +1193,146 @@
       <guid>https://www.mediatoday.co.kr/news/articleView.html?idxno=339119</guid>
       <pubDate>2026-12-16T01:42:49.000Z</pubDate>
       <content:encoded>조희대 대법원장 탄핵소추안이 지난 10일 더불어민주당 주도로 국회를 통과한 뒤 대학가에서 반대 시국선언이 이어졌다. 지역 신문 사설은 각 지역 학생과 시민단체의 성명을 전하며 탄핵소추권의 행사 방식과 반대 의견을 대하는 정치권의 태도를 물었다. 14일 주요신문과 지역신문 사설을 정리했다.1. 부산일보가 전한 부산 대학가의 질문동아대학교 총학생회는 지난 11일 부산 대학가에서 처음으로 조희대 대법원장 탄핵소추를 비판하는 시국선언을 했다. 부산대학교와 국립부경대학교 학생들도 잇따라 성명을 냈다. 부산일보는 이들 선언에서 탄핵소추권의 목</content:encoded>
+    </item>
+    <item>
+      <title>한준호 임명 강행에 동아·조선·한겨레·경향 일제히 비판</title>
+      <link>https://www.mediatoday.co.kr/news/articleView.html?idxno=339141</link>
+      <guid>https://www.mediatoday.co.kr/news/articleView.html?idxno=339141</guid>
+      <pubDate>2026-12-16T06:40:00.000Z</pubDate>
+      <content:encoded>이재명 대통령의 한준호 행정안전부 장관 임명과 조희대 대법원장 탄핵소추에 사설의 관심이 집중됐다. 이상민 전 행정안전부 장관의 내란 혐의 확정판결, 한미 정상회담 의제, 재정 지출을 다룬 사설도 나왔다. 15일 주요신문 사설을 정리했다.1. 한준호 임명 비판 한목소리, 임명 이후 주문은 달라이재명 대통령은 14일 미국 순방 중 한준호 행정안전부 장관 임명안을 재가했다. 국회 행정안전위원회가 인사청문경과보고서를 채택한 지 약 4시간 만이다. 앞서 한국갤럽 조사에서는 한 장관이 직무에 부적합하다는 응답이 54%, 적합하다는 응답이 17</content:encoded>
+    </item>
+    <item>
+      <title>한준호 임명 강행에 동아·조선·한겨레·경향 일제히 비판</title>
+      <link>https://www.mediatoday.co.kr/news/articleView.html?idxno=339141</link>
+      <guid>https://www.mediatoday.co.kr/news/articleView.html?idxno=339141</guid>
+      <pubDate>2026-12-16T06:40:00.000Z</pubDate>
+      <content:encoded>이재명 대통령의 한준호 행정안전부 장관 임명과 조희대 대법원장 탄핵소추에 사설의 관심이 집중됐다. 이상민 전 행정안전부 장관의 내란 혐의 확정판결, 한미 정상회담 의제, 재정 지출을 다룬 사설도 나왔다. 15일 주요신문 사설을 정리했다.1. 한준호 임명 비판 한목소리, 임명 이후 주문은 달라이재명 대통령은 14일 미국 순방 중 한준호 행정안전부 장관 임명안을 재가했다. 국회 행정안전위원회가 인사청문경과보고서를 채택한 지 약 4시간 만이다. 앞서 한국갤럽 조사에서는 한 장관이 직무에 부적합하다는 응답이 54%, 적합하다는 응답이 17</content:encoded>
+    </item>
+    <item>
+      <title>한겨레, 1면에 한준호 임명 작심비판 “이혜훈·용혜인 철회 뒤 역주행”</title>
+      <link>https://www.mediatoday.co.kr/news/articleView.html?idxno=339156</link>
+      <guid>https://www.mediatoday.co.kr/news/articleView.html?idxno=339156</guid>
+      <pubDate>2026-12-16T07:36:49.000Z</pubDate>
+      <content:encoded>미국 플로리다주 마이애미에서 지난 14일(현지시간) 열린 주요 20개국(G20) 정상회의에서 러시아-우크라이나 전쟁, 인공지능(AI), 관세 등을 둘러싼 국제사회 분열상이 그대로 드러났다. 주최국인 미국은 ‘트럼프 내셔널 도럴 리조트’에서 열린 이날 전체회의를 이례적으로 생중계했다. 경향신문과 동아일보가 이날 이를 1면 머리기사로 보도했다.더불어민주당이 조희대 대법원장 탄핵소추와 관련한 부정적 여론에 뒤늦게 대국민 여론전에 나섰다. 여당은 탄핵소추 홍보가 부족했다며 국민소통위원회를 구성했으나 일각에서 부정 여론 원인을 책임을 외부로</content:encoded>
+    </item>
+    <item>
+      <title>한겨레, 1면에 한준호 임명 작심비판 “이혜훈·용혜인 철회 뒤 역주행”</title>
+      <link>https://www.mediatoday.co.kr/news/articleView.html?idxno=339156</link>
+      <guid>https://www.mediatoday.co.kr/news/articleView.html?idxno=339156</guid>
+      <pubDate>2026-12-16T07:36:49.000Z</pubDate>
+      <content:encoded>미국 플로리다주 마이애미에서 지난 14일(현지시간) 열린 주요 20개국(G20) 정상회의에서 러시아-우크라이나 전쟁, 인공지능(AI), 관세 등을 둘러싼 국제사회 분열상이 그대로 드러났다. 주최국인 미국은 ‘트럼프 내셔널 도럴 리조트’에서 열린 이날 전체회의를 이례적으로 생중계했다. 경향신문과 동아일보가 이날 이를 1면 머리기사로 보도했다.더불어민주당이 조희대 대법원장 탄핵소추와 관련한 부정적 여론에 뒤늦게 대국민 여론전에 나섰다. 여당은 탄핵소추 홍보가 부족했다며 국민소통위원회를 구성했으나 일각에서 부정 여론 원인을 책임을 외부로</content:encoded>
+    </item>
+    <item>
+      <title>서울고법, YTN 항소심 선고 연기… 이틀 앞두고 내년 2월 선고 발표</title>
+      <link>https://www.mediatoday.co.kr/news/articleView.html?idxno=339162</link>
+      <guid>https://www.mediatoday.co.kr/news/articleView.html?idxno=339162</guid>
+      <pubDate>2026-12-16T12:35:03.000Z</pubDate>
+      <content:encoded>YTN 우리사주조합이 방송미디어통신위원회(김종철 위원장)를 상대로 제기한 최다액출자자 변경 승인 처분 취소 항소심 선고가 이틀 앞두고 2027년 2월로 연기됐다.서울고등법원 제8-2행정부는 항소심 선고를 오는 18일 오후 진행할 예정이었으나, 16일 오전 항소심 선고를 2027년 2월12일로 연기하겠다고 공지했다.지난해 12월28일 서울행정법원은 YTN 최다액출자자를 유진그룹으로 변경 승인해 민영화한 방송통신위원회(현 방미통위) 처분을 취소해달라는 YTN 우리사주조합의 청구를 인용했다.서울행정법원 행정3부는 이날 언론노조 YTN지부</content:encoded>
+    </item>
+    <item>
+      <title>서울고법, YTN 항소심 선고 연기… 이틀 앞두고 내년 2월 선고 발표</title>
+      <link>https://www.mediatoday.co.kr/news/articleView.html?idxno=339162</link>
+      <guid>https://www.mediatoday.co.kr/news/articleView.html?idxno=339162</guid>
+      <pubDate>2026-12-16T12:35:03.000Z</pubDate>
+      <content:encoded>YTN 우리사주조합이 방송미디어통신위원회(김종철 위원장)를 상대로 제기한 최다액출자자 변경 승인 처분 취소 항소심 선고가 이틀 앞두고 2027년 2월로 연기됐다.서울고등법원 제8-2행정부는 항소심 선고를 오는 18일 오후 진행할 예정이었으나, 16일 오전 항소심 선고를 2027년 2월12일로 연기하겠다고 공지했다.지난해 12월28일 서울행정법원은 YTN 최다액출자자를 유진그룹으로 변경 승인해 민영화한 방송통신위원회(현 방미통위) 처분을 취소해달라는 YTN 우리사주조합의 청구를 인용했다.서울행정법원 행정3부는 이날 언론노조 YTN지부</content:encoded>
+    </item>
+    <item>
+      <title>‘AI 번역·유령 번역가’ 글항아리, 이은혜 공동대표 사임</title>
+      <link>https://www.mediatoday.co.kr/news/articleView.html?idxno=339164</link>
+      <guid>https://www.mediatoday.co.kr/news/articleView.html?idxno=339164</guid>
+      <pubDate>2026-12-16T14:22:22.000Z</pubDate>
+      <content:encoded>원작자 동의 없는 인공지능(AI) 번역과 ‘유령 번역가’ 허위 기재, 노동환경 관련 폭로 등이 이어진 출판사 글항아리에서 이은혜 공동대표가 사임했다.강성민 출판사 글항아리 대표는 지난 15일 사과문을 통해 이은혜 공동대표가 대표이사와 편집장 직에서 물러난다고 밝혔다.강 대표는 “한 사람의 사임으로 모든 문제가 해결될 수 없음을 알지만 앞서 제기된 인공지능 활용, ‘가짜 번역가’를 내세운 점 등 출판 윤리를 훼손한 점과 노동 환경에 관한 문제를 각각 별도의 문제로 보고 업무 관행과 조직 문화 역시 근본적으로 바꾸겠다”라며 “근무 환경</content:encoded>
+    </item>
+    <item>
+      <title>‘AI 번역·유령 번역가’ 글항아리, 이은혜 공동대표 사임</title>
+      <link>https://www.mediatoday.co.kr/news/articleView.html?idxno=339164</link>
+      <guid>https://www.mediatoday.co.kr/news/articleView.html?idxno=339164</guid>
+      <pubDate>2026-12-16T14:22:22.000Z</pubDate>
+      <content:encoded>원작자 동의 없는 인공지능(AI) 번역과 ‘유령 번역가’ 허위 기재, 노동환경 관련 폭로 등이 이어진 출판사 글항아리에서 이은혜 공동대표가 사임했다.강성민 출판사 글항아리 대표는 지난 15일 사과문을 통해 이은혜 공동대표가 대표이사와 편집장 직에서 물러난다고 밝혔다.강 대표는 “한 사람의 사임으로 모든 문제가 해결될 수 없음을 알지만 앞서 제기된 인공지능 활용, ‘가짜 번역가’를 내세운 점 등 출판 윤리를 훼손한 점과 노동 환경에 관한 문제를 각각 별도의 문제로 보고 업무 관행과 조직 문화 역시 근본적으로 바꾸겠다”라며 “근무 환경</content:encoded>
+    </item>
+    <item>
+      <title>李대통령, 3년 전 尹 국민반대 인사 강행 “폭력적 지배, 말로 어땠나” 성토하더니</title>
+      <link>https://www.mediatoday.co.kr/news/articleView.html?idxno=339165</link>
+      <guid>https://www.mediatoday.co.kr/news/articleView.html?idxno=339165</guid>
+      <pubDate>2026-12-16T15:33:53.000Z</pubDate>
+      <content:encoded>이재명 대통령이 국민들의 거센 반대에도 한준호 행정안전부장관 임명을 강행하면서 본인이 3년 전 당시 대통령 윤석열 피고인이 강행했던 인사에 “폭력적 지배”, “인사폭주”라고 비난했던 발언이 재소환됐다. 정치권에서는 “그 말로가 어땠는지 되돌라보라”라고 했던 이 대통령의 당시 발언을 이 대통령에게 돌려준다는 질타도 나왔다. 본인의 발언을 책임져야 하는 것 아니냐는 의문을 낳는다.이 대통령은 더불어민주당 대표 시절인 지난 2023년 7월28일 최고위원회의에서 윤 전 대통령이 당일 이동관이라는 분을 방송통신위원장에 임명한다 한다라며 “M</content:encoded>
+    </item>
+    <item>
+      <title>李대통령, 3년 전 尹 국민반대 인사 강행 “폭력적 지배, 말로 어땠나” 성토하더니</title>
+      <link>https://www.mediatoday.co.kr/news/articleView.html?idxno=339165</link>
+      <guid>https://www.mediatoday.co.kr/news/articleView.html?idxno=339165</guid>
+      <pubDate>2026-12-16T15:33:53.000Z</pubDate>
+      <content:encoded>이재명 대통령이 국민들의 거센 반대에도 한준호 행정안전부장관 임명을 강행하면서 본인이 3년 전 당시 대통령 윤석열 피고인이 강행했던 인사에 “폭력적 지배”, “인사폭주”라고 비난했던 발언이 재소환됐다. 정치권에서는 “그 말로가 어땠는지 되돌라보라”라고 했던 이 대통령의 당시 발언을 이 대통령에게 돌려준다는 질타도 나왔다. 본인의 발언을 책임져야 하는 것 아니냐는 의문을 낳는다.이 대통령은 더불어민주당 대표 시절인 지난 2023년 7월28일 최고위원회의에서 윤 전 대통령이 당일 이동관이라는 분을 방송통신위원장에 임명한다 한다라며 “M</content:encoded>
+    </item>
+    <item>
+      <title>조희대 탄핵 비판 여론에 ‘언론이 문제’ 주장한 민주당 의원들</title>
+      <link>https://www.mediatoday.co.kr/news/articleView.html?idxno=339167</link>
+      <guid>https://www.mediatoday.co.kr/news/articleView.html?idxno=339167</guid>
+      <pubDate>2026-12-16T16:29:09.000Z</pubDate>
+      <content:encoded>헌법재판소가 오는 17일 조희대 대법원장 탄핵 심판에 대한 첫 전원재판부 평의를 연다. 더불어민주당 일부 의원들은 조 대법원장 탄핵을 반대하는 대학가 목소리를 폄훼했다는 지적을 받고 언론 보도에 불만을 표했다. 여권에서 언론이 탄핵 반대 목소리를 부각하고 있다는 주장이 지속되는 모양새다.대학가 시국선언 폄훼 논란, 언론이 문제?김동아 민주당 의원은 지난 15일 유튜브 ‘민주당티비’의 ‘민티07’에 출연해 “어디 유튜브를 보니까 시국선언문이 사실상 거의 ‘복붙’으로 본인들이 새롭게 작성한 게 아니라 ‘복붙’ 형식으로 퍼지고 있는데,</content:encoded>
+    </item>
+    <item>
+      <title>조희대 탄핵 비판 여론에 ‘언론이 문제’ 주장한 민주당 의원들</title>
+      <link>https://www.mediatoday.co.kr/news/articleView.html?idxno=339167</link>
+      <guid>https://www.mediatoday.co.kr/news/articleView.html?idxno=339167</guid>
+      <pubDate>2026-12-16T16:29:09.000Z</pubDate>
+      <content:encoded>헌법재판소가 오는 17일 조희대 대법원장 탄핵 심판에 대한 첫 전원재판부 평의를 연다. 더불어민주당 일부 의원들은 조 대법원장 탄핵을 반대하는 대학가 목소리를 폄훼했다는 지적을 받고 언론 보도에 불만을 표했다. 여권에서 언론이 탄핵 반대 목소리를 부각하고 있다는 주장이 지속되는 모양새다.대학가 시국선언 폄훼 논란, 언론이 문제?김동아 민주당 의원은 지난 15일 유튜브 ‘민주당티비’의 ‘민티07’에 출연해 “어디 유튜브를 보니까 시국선언문이 사실상 거의 ‘복붙’으로 본인들이 새롭게 작성한 게 아니라 ‘복붙’ 형식으로 퍼지고 있는데,</content:encoded>
+    </item>
+    <item>
+      <title>EBS 사장에 추덕담 최종 내정</title>
+      <link>https://www.mediatoday.co.kr/news/articleView.html?idxno=339168</link>
+      <guid>https://www.mediatoday.co.kr/news/articleView.html?idxno=339168</guid>
+      <pubDate>2026-12-16T16:42:13.000Z</pubDate>
+      <content:encoded>EBS 사장 임명제청 대상자에 추덕담 EBS 협력제작부 수석이 최종 선정됐다.EBS 이사회, 16일 추덕담 후보를 방송미디어통신위원회(방미통위) 임명제청 대상자로 선정했다. EBS 사장은 이사회가 최종 후보를 정해 임명제청하면 방미통위가 임명하는 방식이다.이날 EBS 이사회는 결선 투표를 통해 추덕담 EBS 협력제작부 수석(전 EBS 방송제작본부장)을 선정했다. 추덕담 수석은 1994년 EBS에 입사해 학교교육기획부장, 교육다큐부장, 학교교육본부장, 방송제작본부장 등을 역임했다.추덕담 수석은 EBS이사회에 제출한 경영계획서를 통해</content:encoded>
+    </item>
+    <item>
+      <title>EBS 사장에 추덕담 최종 내정</title>
+      <link>https://www.mediatoday.co.kr/news/articleView.html?idxno=339168</link>
+      <guid>https://www.mediatoday.co.kr/news/articleView.html?idxno=339168</guid>
+      <pubDate>2026-12-16T16:42:13.000Z</pubDate>
+      <content:encoded>EBS 사장 임명제청 대상자에 추덕담 EBS 협력제작부 수석이 최종 선정됐다.EBS 이사회, 16일 추덕담 후보를 방송미디어통신위원회(방미통위) 임명제청 대상자로 선정했다. EBS 사장은 이사회가 최종 후보를 정해 임명제청하면 방미통위가 임명하는 방식이다.이날 EBS 이사회는 결선 투표를 통해 추덕담 EBS 협력제작부 수석(전 EBS 방송제작본부장)을 선정했다. 추덕담 수석은 1994년 EBS에 입사해 학교교육기획부장, 교육다큐부장, 학교교육본부장, 방송제작본부장 등을 역임했다.추덕담 수석은 EBS이사회에 제출한 경영계획서를 통해</content:encoded>
+    </item>
+    <item>
+      <title>‘어벤져스: 둠스데이’ 총출동한 히어로, 장점이자 단점</title>
+      <link>https://www.mediatoday.co.kr/news/articleView.html?idxno=339166</link>
+      <guid>https://www.mediatoday.co.kr/news/articleView.html?idxno=339166</guid>
+      <pubDate>2026-12-16T17:07:52.000Z</pubDate>
+      <content:encoded>“마블 역사상 최악의 영화”. 영국 인디펜던트지의 클라리스 러프리(Clarisse Loughrey)는 ‘어벤져스: 둠스데이’에 별 다섯 개 중 하나를 주며 이렇게 혹평했다. 넘쳐나는 캐릭터 속에서 각자 숨 쉴 틈을 얻지 못했다는 지적이다. 로튼토마토 평론가 지수는 공개 직후 49%를 기록하면서 사실상 어벤져스 시리즈 가운데 가장 좋지 못한 평가를 받고 있다.물론 한국에서 관객은 이미 줄을 섰다. 개봉 하루 전인 15일 오후 국내 사전 예매량은 150만 장을 넘었다. 전 세계 사전 판매액 역시 비공식적으로 알려진 영화 제작비를 거의</content:encoded>
+    </item>
+    <item>
+      <title>‘어벤져스: 둠스데이’ 총출동한 히어로, 장점이자 단점</title>
+      <link>https://www.mediatoday.co.kr/news/articleView.html?idxno=339166</link>
+      <guid>https://www.mediatoday.co.kr/news/articleView.html?idxno=339166</guid>
+      <pubDate>2026-12-16T17:07:52.000Z</pubDate>
+      <content:encoded>“마블 역사상 최악의 영화”. 영국 인디펜던트지의 클라리스 러프리(Clarisse Loughrey)는 ‘어벤져스: 둠스데이’에 별 다섯 개 중 하나를 주며 이렇게 혹평했다. 넘쳐나는 캐릭터 속에서 각자 숨 쉴 틈을 얻지 못했다는 지적이다. 로튼토마토 평론가 지수는 공개 직후 49%를 기록하면서 사실상 어벤져스 시리즈 가운데 가장 좋지 못한 평가를 받고 있다.물론 한국에서 관객은 이미 줄을 섰다. 개봉 하루 전인 15일 오후 국내 사전 예매량은 150만 장을 넘었다. 전 세계 사전 판매액 역시 비공식적으로 알려진 영화 제작비를 거의</content:encoded>
+    </item>
+    <item>
+      <title>인천지법 단독판사 “조희대 탄핵 우려, 재판독립 위협 용납 안 돼” 반발</title>
+      <link>https://www.mediatoday.co.kr/news/articleView.html?idxno=339169</link>
+      <guid>https://www.mediatoday.co.kr/news/articleView.html?idxno=339169</guid>
+      <pubDate>2026-12-16T17:08:49.000Z</pubDate>
+      <content:encoded>국회의 조희대 대법원장 탄핵소추안 가결을 두고 서울에 이어 전국의 판사들도 잇달아 깊은 우려를 표명한다는 입장문을 밝히고 나섰다. 다만 여러 지역 판사들도 입장문에 내란 침묵에 대한 비판과 사법부불신에 대한 우려 등에 관한 반성이나 자성을 담지 않았다.인천지법 공보판사가 16일 오후 미디어오늘에 전한 단독판사회의 논의결과를 보면, 인천지법 단독판사회의가 이날 낮 12시 개최되어 대법원장 탄핵소추 및 재판독립에 관하여 논의한 결과 의결한 입장문을 통해 “헌정사상 초유의 대법원장 탄핵소추와 직무정지라는 엄중한 사항에 대하여 깊은 우려와</content:encoded>
+    </item>
+    <item>
+      <title>인천지법 단독판사 “조희대 탄핵 우려, 재판독립 위협 용납 안 돼” 반발</title>
+      <link>https://www.mediatoday.co.kr/news/articleView.html?idxno=339169</link>
+      <guid>https://www.mediatoday.co.kr/news/articleView.html?idxno=339169</guid>
+      <pubDate>2026-12-16T17:08:49.000Z</pubDate>
+      <content:encoded>국회의 조희대 대법원장 탄핵소추안 가결을 두고 서울에 이어 전국의 판사들도 잇달아 깊은 우려를 표명한다는 입장문을 밝히고 나섰다. 다만 여러 지역 판사들도 입장문에 내란 침묵에 대한 비판과 사법부불신에 대한 우려 등에 관한 반성이나 자성을 담지 않았다.인천지법 공보판사가 16일 오후 미디어오늘에 전한 단독판사회의 논의결과를 보면, 인천지법 단독판사회의가 이날 낮 12시 개최되어 대법원장 탄핵소추 및 재판독립에 관하여 논의한 결과 의결한 입장문을 통해 “헌정사상 초유의 대법원장 탄핵소추와 직무정지라는 엄중한 사항에 대하여 깊은 우려와</content:encoded>
+    </item>
+    <item>
+      <title>MBN, 종편 역대 최고점으로 5년 재승인</title>
+      <link>https://www.mediatoday.co.kr/news/articleView.html?idxno=339170</link>
+      <guid>https://www.mediatoday.co.kr/news/articleView.html?idxno=339170</guid>
+      <pubDate>2026-12-16T17:36:55.000Z</pubDate>
+      <content:encoded>종합편성채널 중 MBN(매일방송)이 역대 최고점으로 5년 재승인을 받았다.방송미디어통신위원회(위원장 김종철)는 16일 오후 경기도 정부과천청사에서 ‘MBN 재승인 심사결과 심의 의결’에 관한 안건을 논의했다. 그 결과 MBN은 1000점 만점 중 786.50점을 획득해 5년 재승인을 받았다. 재승인 기간은 2026년 12월16일부터 2031년 12월 15일까지다.또 주요항목에 대한 과락도 없었다.반상권 대변인은 이날 회의가 끝난 뒤 브리핑에서 “방미통위는 심사위원회의 심사 의견을 바탕으로 팩트체크 전담기구의 구체적 운영계획 수립,</content:encoded>
+    </item>
+    <item>
+      <title>MBN, 종편 역대 최고점으로 5년 재승인</title>
+      <link>https://www.mediatoday.co.kr/news/articleView.html?idxno=339170</link>
+      <guid>https://www.mediatoday.co.kr/news/articleView.html?idxno=339170</guid>
+      <pubDate>2026-12-16T17:36:55.000Z</pubDate>
+      <content:encoded>종합편성채널 중 MBN(매일방송)이 역대 최고점으로 5년 재승인을 받았다.방송미디어통신위원회(위원장 김종철)는 16일 오후 경기도 정부과천청사에서 ‘MBN 재승인 심사결과 심의 의결’에 관한 안건을 논의했다. 그 결과 MBN은 1000점 만점 중 786.50점을 획득해 5년 재승인을 받았다. 재승인 기간은 2026년 12월16일부터 2031년 12월 15일까지다.또 주요항목에 대한 과락도 없었다.반상권 대변인은 이날 회의가 끝난 뒤 브리핑에서 “방미통위는 심사위원회의 심사 의견을 바탕으로 팩트체크 전담기구의 구체적 운영계획 수립,</content:encoded>
     </item>
   </channel>
 </rss>
