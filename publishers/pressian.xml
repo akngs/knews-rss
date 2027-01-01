@@ -1,9 +1,9 @@
 <rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>프레시안 - 최신 기사</title>
-    <link>https://www.pressian.com/api/v3/site/rss/news</link>
-    <description>프레시안 - 최신 기사</description>
-    <lastBuildDate>2026-12-31T04:30:50.904Z</lastBuildDate>
+    <title>프레시안 - 정치</title>
+    <link>https://www.pressian.com/api/v3/site/rss/section/66</link>
+    <description>프레시안 - 정치</description>
+    <lastBuildDate>2027-01-01T04:48:14.862Z</lastBuildDate>
     <item>
       <title>lt;슬램덩크gt; &apos;안경 선배&apos;가 한국 스포츠에 없는 까닭</title>
       <link>https://www.pressian.com/pages/articles/2024092023561846308&amp;amp;ref=rss</link>
@@ -271,32 +271,6 @@
       </content:encoded>
     </item>
     <item>
-      <title>&apos;일본판 CIA&apos; 출범 임박, 일본 정보 기관을 이해하기 위한 책</title>
-      <link>https://www.pressian.com/pages/articles/2026113010343228473&amp;amp;ref=rss</link>
-      <guid>https://www.pressian.com/pages/articles/2026113010343228473&amp;amp;ref=rss</guid>
-      <pubDate>2026-11-30T11:18:40.000Z</pubDate>
-      <content:encoded>
-        다카이치 사나에 일본 총리의 신정부 출범 이후 가장 중요한 이슈를 꼽으라면 단연코 일본국가정보국(NIB) 출범을 선택한다.
-        
-        지금까지 일본은 우리의 국정원과 같은 통합된 형태의 국가정보기관을 갖고 있지 못했다.
-        
-        역자 정지운의 설명이다. &quot;그 대신에 일본은 외사경찰이 다양한 분야에서 실질적으로 정보기관의 역할을 수행하고 있는데 이는 제2차 세계대전 패전 관
-      </content:encoded>
-    </item>
-    <item>
-      <title>외신도 주목하는 &apos;롤러코스피&apos;, 이날은 6% 넘게 급등hellip;이번엔 &apos;매수 사이드카&apos;</title>
-      <link>https://www.pressian.com/pages/articles/2026113015435711755&amp;amp;ref=rss</link>
-      <guid>https://www.pressian.com/pages/articles/2026113015435711755&amp;amp;ref=rss</guid>
-      <pubDate>2026-11-30T15:44:31.000Z</pubDate>
-      <content:encoded>
-        연일 급등락을 반복하는 코스피가 30일에는 6% 넘게 급등했다.
-        
-        이날 코스피는 전장 대비 305.49(6.21%) 상승해 5221.17로 장을 마감했다. 전장을 4900선으로 마무리한 코스피는 이날 반도체주를 중심으로 대반전을 연출하면서 5200선을 순식간에 돌파했다.
-        
-        외국인이 2조9000억 원에 가까운 순매수세를 보였다. 개인은 2조7000억 원 어치
-      </content:encoded>
-    </item>
-    <item>
       <title>한달 전 19% 증가한 반도체 생산, 10월엔 7% 하락hellip;1년 만 가장 큰 감소폭</title>
       <link>https://www.pressian.com/pages/articles/2026113013481393215&amp;amp;ref=rss</link>
       <guid>https://www.pressian.com/pages/articles/2026113013481393215&amp;amp;ref=rss</guid>
@@ -306,13 +280,6 @@
         
         30일 국가데이터처가 발표한 &apos;10월 산업활동동향&apos;을 보면 지난달 전산업생산지수는 120.3으로 전월 대비 2.1%
       </content:encoded>
-    </item>
-    <item>
-      <title>세계 게임판 휩쓰는 남성들의 약자 혐오: 남성 &apos;게이머&apos; 이야기</title>
-      <link>https://www.pressian.com/pages/articles/2026113011162263194&amp;amp;ref=rss</link>
-      <guid>https://www.pressian.com/pages/articles/2026113011162263194&amp;amp;ref=rss</guid>
-      <pubDate>2026-12-01T09:59:14.000Z</pubDate>
-      <content:encoded>최근 전 세계적으로 청년층과 이들이 주로 이용하는 인터넷 커뮤니티의 극우화 현상에 대한 우려가 깊어지고 있다. 게임 커뮤니티들 역시 이러한 논쟁의 중심에서 비켜나 있지 않다. 오히려 각종 비하와 혐오 발언이 가벼운 게임의 언어와 &apos;놀이&apos;의 가면을 쓴 채 전파되는 데 핵심 역할을 하곤 한다. 나아가 이러한 악성 행위는 &apos;게이머(gamer)&apos;라는 완고한 소비자</content:encoded>
     </item>
     <item>
       <title>수원월드컵재단, 유소년 축구팀 독일 도르트문트 전지훈련 성공적 마무리</title>
@@ -643,24 +610,6 @@
       </content:encoded>
     </item>
     <item>
-      <title>크리스틴 킬러, 장관을 쓰러뜨린 것은 &apos;거짓말&apos;이었다</title>
-      <link>https://www.pressian.com/pages/articles/2026121615454096195&amp;amp;ref=rss</link>
-      <guid>https://www.pressian.com/pages/articles/2026121615454096195&amp;amp;ref=rss</guid>
-      <pubDate>2026-12-20T10:31:41.000Z</pubDate>
-      <content:encoded>
-        철도객차에서 자란 소녀, 권력의 세계에 들어가다
-        
-        크리스틴 마거릿 킬러(Christine Margaret Keeler, 1942~2017)는 영국 버크셔주 래이스베리의 낡은 철도객차를 개조한 집에서 자랐다. 16살 무렵 집을 떠나 런던으로 갔고, 소호의 카바레 클럽에서 모델 겸 무대공연자로 일했다. 그곳에서 정골요법을 시술하던 화가 스티븐 워드(Stephe
-      </content:encoded>
-    </item>
-    <item>
-      <title>5만 모아도 묵묵부답인데 1000번 클릭이 의회 의제로? 전자정부 선구자 에스토니아!</title>
-      <link>https://www.pressian.com/pages/articles/2026121810340758076&amp;amp;ref=rss</link>
-      <guid>https://www.pressian.com/pages/articles/2026121810340758076&amp;amp;ref=rss</guid>
-      <pubDate>2026-12-20T11:53:37.000Z</pubDate>
-      <content:encoded>2026년 11월 국회입법조사처가 성인 6084명을 대상으로 실시한 면접조사 결과를 발표했는데, 국가기관에 대한 국민의 높은 불신을 확인할 수 있었다. 국회에 대한 불신은 51.3%로, 몇 달 전 투표용지 부족 사태로 논란을 빚은 선거관리위원회(59.2%) 다음으로 높았다. 정치 신뢰 하락은 사회적 갈등을 키우고, 민주주의 제도의 정당성을 약화할 수 있어</content:encoded>
-    </item>
-    <item>
       <title>트럼프의 &apos;주한미군 철수 협박&apos;hellip;동맹의 이름으로 주권을 흥정하지 말라</title>
       <link>https://www.pressian.com/pages/articles/2026121920331159836&amp;amp;ref=rss</link>
       <guid>https://www.pressian.com/pages/articles/2026121920331159836&amp;amp;ref=rss</guid>
@@ -911,57 +860,11 @@
       <content:encoded>ESG행복경제연구소와 한스경제 인사이트랩이 국내 시가총액 상위 250대 기업(2025년 말 기준)을 대상으로 실시한 &apos;2026년도 ESG 지속가능경영 평가등급&apos;을 발표했다. 이번 평가는 급변하는 국내외 ESG 제도 환경 속에서 기업의 지속가능경영 역량을 점검하고, 향후 지속가능성 공시 의무화에 대비한 기업의 준비 수준과 대응 역량을 진단하는 데 목적을 뒀다</content:encoded>
     </item>
     <item>
-      <title>[속보] 내부반발 커지는 유승민 딸 lsquo;부정 임용rsquo;, 인천대 학생들 부정청탁 책임 묻는다</title>
-      <link>https://www.pressian.com/pages/articles/2026122909465804999&amp;amp;ref=rss</link>
-      <guid>https://www.pressian.com/pages/articles/2026122909465804999&amp;amp;ref=rss</guid>
-      <pubDate>2026-12-29T09:46:58.000Z</pubDate>
-      <content:encoded>
-        인천대 학생들이 28일 전체학생총회를 열고 유승민 딸 유담 무역학부 교수 임용에 대한 규탄 결의안을 가결했다.
-        
-        인천대학교 공정 임용을 위한 학생들(인공학)는 29일 보도자료를 내고 전체학생총회에서 교수 채용 과정의 부정청탁과 심사 부실에 책임을 묻는 5대 요구안을 가결했다고 밝혔다. 표결에 참여한 1048명 중 923명(88.1%)이 이번에 찬성했다.
-      </content:encoded>
-    </item>
-    <item>
-      <title>정치의 독과점과 학생총회 그리고 시민의회</title>
-      <link>https://www.pressian.com/pages/articles/2026122910185324807&amp;amp;ref=rss</link>
-      <guid>https://www.pressian.com/pages/articles/2026122910185324807&amp;amp;ref=rss</guid>
-      <pubDate>2026-12-29T11:35:36.000Z</pubDate>
-      <content:encoded>
-        지금 한국 사회의 대학가가 다시 정치적 태풍의 한가운데에 섰다. 대법원장 탄핵을 둘러싸고 열리는 학생총회는 언론의 집중 조명을 받으며 여론을 흔드는 분수령이 되었다. 청년학생들이 사회적 문제에 대해 공론을 만들고, 겨울 추위에도 불구하고 공론장에 참여해 목소리를 높이는 것은 바람직해 보인다.
-        
-        청년들이 분노의 목소리를 내는 것은 민주당에 대한 누적된 불만이
-      </content:encoded>
-    </item>
-    <item>
-      <title>경북대, 12년만 학생총회에 5000명 참석hellip;하루에만 20여 곳 &apos;曺 탄핵규탄&apos; 가결</title>
-      <link>https://www.pressian.com/pages/articles/2026122909580213377&amp;amp;ref=rss</link>
-      <guid>https://www.pressian.com/pages/articles/2026122909580213377&amp;amp;ref=rss</guid>
-      <pubDate>2026-12-29T11:36:10.000Z</pubDate>
-      <content:encoded>
-        지난 28일에서 29일 새벽 사이 전국에서 23개 대학 학생총회에서 국회의 조희대 대법원장 탄핵소추를 규탄하는 안건이 가결됐다. 이에 따라 규탄 결의안을 통과시킨 대학은 총 49곳으로 늘었다.
-        
-        탄핵 규탄 안건이 가결된 대학 중에는 12년 만에 학생총회를 열어 5000명 넘는 인원이 참석한 경북대, 유승민 전 의원의 딸인 유담 교수 임용을 함께 규탄한 인천
-      </content:encoded>
-    </item>
-    <item>
       <title>트럼프, 기어이 쿠바까지! 세계 평화를 위협하는 것은 누구인가?</title>
       <link>https://www.pressian.com/pages/articles/2026122910172677258&amp;amp;ref=rss</link>
       <guid>https://www.pressian.com/pages/articles/2026122910172677258&amp;amp;ref=rss</guid>
       <pubDate>2026-12-29T12:58:06.000Z</pubDate>
       <content:encoded>베네수엘라와 이란에 이어 이번에는 쿠바다. 12월 28일 미국은 마침내 쿠바의 수도 아바나에 군사공격을 감행했다. 안토니우 구테흐스 유엔 사무총장은 이를 국제법 위반으로 규정했으며, 멕시코와 브라질, 남아프리카공화국은 물론 중국과 러시아, 미국의 전통적 동맹국인 프랑스까지 비판에 나섰다. 미국의 일방적 무력행사가 국제사회의 평화와 안전을 위협하는 중대한 문</content:encoded>
-    </item>
-    <item>
-      <title>[속보] 딸 내세워 3000만원 &apos;꿀꺽&apos; 장윤정 엄마, 징역 10개월 불복해 대법원 간다</title>
-      <link>https://www.pressian.com/pages/articles/2026122914092210498&amp;amp;ref=rss</link>
-      <guid>https://www.pressian.com/pages/articles/2026122914092210498&amp;amp;ref=rss</guid>
-      <pubDate>2026-12-29T14:09:22.000Z</pubDate>
-      <content:encoded>
-        자신의 딸인 가수 장윤정을 언급하며 3000여만 원을 빌린 뒤 갚지 않아 재판에 넘겨전 장 씨 모친이 2심에 불복해 상고했다.
-        
-        29일 법조계에 따르면 사기 혐의로 구속기소된 장 씨 어머니 육모(70)씨는 지난 23일 상고장을 제출했다. 육 씨는 1심에서 징역 10개월을 선고받았다.
-        
-        육 씨는 2024년 9월부터 이듬해 8월까지 딸 장씨를 언급하며 투자 명
-      </content:encoded>
     </item>
     <item>
       <title>경기신보, &apos;고객자문위&apos; 활동 결산hellip;현장 제안 반영 성과 공유</title>
@@ -976,41 +879,6 @@
         행정 매뉴얼에 갖히지 않고 외부의 목소리를 적극 청취해 운영 관련 개선점을 찾아낸다는 목적이다.
         
         현재까
-      </content:encoded>
-    </item>
-    <item>
-      <title>&apos;홈플러스 사태&apos; MBK파트너스 관계자들 기소hellip;김병주 회장만 빠졌다</title>
-      <link>https://www.pressian.com/pages/articles/2026122914531396614&amp;amp;ref=rss</link>
-      <guid>https://www.pressian.com/pages/articles/2026122914531396614&amp;amp;ref=rss</guid>
-      <pubDate>2026-12-29T15:01:37.000Z</pubDate>
-      <content:encoded>
-        홈플러스의 신용등급 하락을 인지하고도 820억 원 규모의 단기사채를 발행한 홈플러 MBK파트너스와 홈플러스 관계자 7명이 재판에 넘겨졌다. MBK파트너스 최고 의사결정권자인 김병주 회장은 기소 대상에서 제외됐다.
-        
-        서울중앙지방공소청 중대범죄기소2부(부장검사 이상혁)는 29일 특정경제범죄가중처벌법상 사기와 자본시장법 위반 등 혐의로 김광일 MBK파트너스 부회
-      </content:encoded>
-    </item>
-    <item>
-      <title>[속보] 曺 대리인단 quot;탄핵심 진행 전에 각하돼야hellip;소추권 남용quot;</title>
-      <link>https://www.pressian.com/pages/articles/2026122915080880003&amp;amp;ref=rss</link>
-      <guid>https://www.pressian.com/pages/articles/2026122915080880003&amp;amp;ref=rss</guid>
-      <pubDate>2026-12-29T15:09:09.000Z</pubDate>
-      <content:encoded>
-        조희대 대법원장의 법률대리인단이 헌법재판소 탄핵소추심판 1차 변론준비기일을 앞두고 &quot;변론을 진행하기에 앞서서 각하 결정이 돼야 한다&quot;고 주장했다.
-        
-        대리인단은 29일 오후 기자들에게 배포한 입장문을 통해 &quot;(조 대법원장 탄핵소추는) 사법부 독립과 삼권분립, 법치주의 라는 중대한 헌법 원리를 위반한 위헌적인 소추로서 소추 자체가 무효&quot;라며 이같이 밝혔다.
-      </content:encoded>
-    </item>
-    <item>
-      <title>[속보] &apos;세무냥이&apos; 40대 &apos;여친&apos; 자택 등 압수수색hellip;&apos;AI 커닝&apos; 조력자 수사 본격화</title>
-      <link>https://www.pressian.com/pages/articles/2026122915104700847&amp;amp;ref=rss</link>
-      <guid>https://www.pressian.com/pages/articles/2026122915104700847&amp;amp;ref=rss</guid>
-      <pubDate>2026-12-29T15:59:11.000Z</pubDate>
-      <content:encoded>
-        올해 세무사 시험에서 인공지능(AI)을 활용, 부정행위를 해 수석 합격했다가 자수한 이른바 &apos;세무냥이&apos; 한모 씨(34)의 여자친구인 40대 여성이 범행에 관여한 정황이 경찰에 의해 포착됐다.
-        
-        AI를 활용한 시험 &apos;치팅&apos; 범죄에서 &apos;조력자&apos;의 역할에 대한 수사에 본격 나선 셈이다.
-        
-        서울경찰청 광역수사단 공공범죄수사대는 29일 한 씨의 여자친구인 40대 여
       </content:encoded>
     </item>
     <item>
@@ -1044,19 +912,6 @@
         도널드 트럼프 미국 대통령의 쿠바 공습을 규탄하는 시위가 세계 곳곳에서 벌어졌다.
         
         lt;AFPgt; 통신에 따르면 28일(현지시간) 유럽 주요 도시에서 수천 명이 미국의 쿠바 공습 항의 시위를 벌였다. 프랑스 수도 파리 레퓌블리크 광장엔 이날 쿠바의 &quot;저항&quot;을 지지하는 수백 명이 모였다. 광장에서 연설한 강경 좌파 정당 굴복하지 않는 프랑스(LFI)
-      </content:encoded>
-    </item>
-    <item>
-      <title>&apos;계엄 위헌&apos; 선언 의무 있나, 어디까지 &apos;재판 사항&apos;인가hellip;曺 탄핵 법정의 첫 질문</title>
-      <link>https://www.pressian.com/pages/articles/2026122919550332400&amp;amp;ref=rss</link>
-      <guid>https://www.pressian.com/pages/articles/2026122919550332400&amp;amp;ref=rss</guid>
-      <pubDate>2026-12-29T22:30:16.000Z</pubDate>
-      <content:encoded>
-        대법원장에게 12.3 비상계엄이 위헌이라고 공표해야 할 의무가 있었을까. 재판 진행은 탄핵 사유가 될 수 있을까.
-        
-        조희대 대법원장 탄핵심판 쟁점 정리가 이뤄진 첫 변론준비기일, 국회 측과 조 대법원장 측은 이같은 질문을 두고 다퉜다.
-        
-        재판부는 국회 측에 6가지 탄핵소추 사유를 모두 보완하라고 요구했다. 조 대법원장 측 반론에 대한 입장을 묻거나 소추 사
       </content:encoded>
     </item>
     <item>
@@ -1164,17 +1019,6 @@
       </content:encoded>
     </item>
     <item>
-      <title>민주당 최고위서 또 &apos;신천지&apos; 공개충돌hellip;quot;이제 시작quot; vs quot;여기서 매듭quot;</title>
-      <link>https://www.pressian.com/pages/articles/2026123011414675846&amp;amp;ref=rss</link>
-      <guid>https://www.pressian.com/pages/articles/2026123011414675846&amp;amp;ref=rss</guid>
-      <pubDate>2026-12-30T12:45:24.000Z</pubDate>
-      <content:encoded>
-        더불어민주당이 해가 저물도록 지난 8.17 전당대회 후유증에서 벗어나지 못하고 있다. 친청(親정청래)계 최고위원들은 올해 마지막 공개회의에서도 &quot;끝이 아니라 이제 시작&quot;이라며 김민석 당대표를 정조준했다.
-        
-        친청계 이성윤 최고위원은 30일 오전 국회에서 열린 올해 마지막 최고위원회 공개회의에서 김 대표의 &apos;반명(反이재명)·분열주의·신천지 3자 비밀연합&apos;(반분
-      </content:encoded>
-    </item>
-    <item>
       <title>quot;베네수 때 &apos;피맛&apos; 보고 흥분quot;했다는 트럼프, 쿠바 공습에 quot;누구 허락도 필요 없어quot;</title>
       <link>https://www.pressian.com/pages/articles/2026123012003464466&amp;amp;ref=rss</link>
       <guid>https://www.pressian.com/pages/articles/2026123012003464466&amp;amp;ref=rss</guid>
@@ -1199,17 +1043,6 @@
       </content:encoded>
     </item>
     <item>
-      <title>김정은 &apos;핵역량 강화&apos; 연설에hellip;靑 quot;핵 없는 한반도 목표quot;</title>
-      <link>https://www.pressian.com/pages/articles/2026123013150392404&amp;amp;ref=rss</link>
-      <guid>https://www.pressian.com/pages/articles/2026123013150392404&amp;amp;ref=rss</guid>
-      <pubDate>2026-12-30T13:58:51.000Z</pubDate>
-      <content:encoded>
-        청와대는 30일 김정은 북한 국무위원장의 시정연설에 대해 &quot;북미대화가 가급적 조속히 이루어질 수 있도록 페이스메이커로서 필요한 외교적 노력을 지속해 나갈 것&quot;이라는 입장을 밝혔다.
-        
-        청와대는 이날 lt;조선중앙통신gt; 보도로 전해진 김 위원장 연설과 관련 &quot;우리 정부는 전쟁과 핵 없는 한반도를 목표로, 남북 간 긴장완화와 교류협력, 평화공존을 위한 노
-      </content:encoded>
-    </item>
-    <item>
       <title>홈플러스 피해자들, &apos;김병주 쏙 빼고 기소&apos; 공소청에 뿔 났다</title>
       <link>https://www.pressian.com/pages/articles/2026123011504411315&amp;amp;ref=rss</link>
       <guid>https://www.pressian.com/pages/articles/2026123011504411315&amp;amp;ref=rss</guid>
@@ -1218,98 +1051,6 @@
         홈플러스 단기사채 투자 피해자들이 홈플러스 사태 주요 책임자들 가운데 김병주 MBK파트너스 회장만 불기소 처분을 받은 데 반발해 공소청에 재수사를 요구하고 나섰다.
         
         &apos;홈플러스 물품구매전단채 피해자 비상대책위원회&apos;는 30일 오전 서울 서초구 서울중앙지방공소청 앞에서 &quot;조직적이고 구조적인 금융사기 의혹의 정점에 있는 김병주 회장만 책임에서 벗어났다&quot;며 항의
-      </content:encoded>
-    </item>
-    <item>
-      <title>민주당, &apos;최민희 자리&apos; 최고위 보선에 quot;청년만 출마quot; 검토</title>
-      <link>https://www.pressian.com/pages/articles/2026123012175867962&amp;amp;ref=rss</link>
-      <guid>https://www.pressian.com/pages/articles/2026123012175867962&amp;amp;ref=rss</guid>
-      <pubDate>2026-12-30T14:46:15.000Z</pubDate>
-      <content:encoded>
-        더불어민주당이 &apos;당원 자격정지 2년&apos; 징계로 최고위원직을 잃은 최민희 전 최고위원의 빈자리를 메울 보궐선거에서 출마 자격을 만 45세 이하 청년으로 제한하는 방안을 검토하고 있다. 지난 8.17 전당대회를 앞두고 친청(親정청래)계 최고위원들의 반대로 무산됐던 청년 최고위원제가, 공교롭게도 최 전 최고위원의 궐위를 계기로 다시 추진되는 모양새다.
-        
-        민주당 박
-      </content:encoded>
-    </item>
-    <item>
-      <title>국힘 quot;&apos;가짜 인생&apos;에 &apos;가짜뉴스 단속&apos;을?hellip;한준호 경질하라quot;</title>
-      <link>https://www.pressian.com/pages/articles/2026123015071261440&amp;amp;ref=rss</link>
-      <guid>https://www.pressian.com/pages/articles/2026123015071261440&amp;amp;ref=rss</guid>
-      <pubDate>2026-12-30T15:36:48.000Z</pubDate>
-      <content:encoded>
-        국민의힘은 30일 이재명 대통령이 한준호 행정안전부 장관에게 가짜뉴스 대응방안 마련을 주문한 것에 &quot;&apos;가짜 인생&apos;에게 &apos;가짜뉴스 단속&apos;을 맡기나&quot;라고 비꼬았다. 학력·경력 부풀리기 의혹 등으로 구설에 오른 한 장관이 해당 직무를 맡기에 적합한 인물이냐는 지적이다.
-        
-        국민의힘 정점식 원내대표는 이날 국회에서 기자간담회를 열고 &quot;어제 이 대통령이 국무회의에서
-      </content:encoded>
-    </item>
-    <item>
-      <title>[속보] &apos;친문&apos; 임종석의 &apos;작심&apos; 비판 quot;민주당, 조희대보다 더 지나치게 도를 넘었다quot;</title>
-      <link>https://www.pressian.com/pages/articles/2026123015084255678&amp;amp;ref=rss</link>
-      <guid>https://www.pressian.com/pages/articles/2026123015084255678&amp;amp;ref=rss</guid>
-      <pubDate>2026-12-30T15:59:00.000Z</pubDate>
-      <content:encoded>
-        문재인 정부에서 대통령 비서실장을 지냈던 임종석 전 실장이 30일 조희대 대법원장 탄핵과 관련한 더불어민주당의 행보에 대해 &quot;(조희대보다) 그러나 민주당이 더 지나치게 도를 넘었다&quot;고 비판했다.
-        
-        임 전 실장은 이날 자신의 페이스북에 글을 올리고 &quot;균형이 무너지면 넘어지는 것이다. 조희대 대법원장이 도를 넘은 것을 국민들도 잘 안다. 사법부의 수장이라해서
-      </content:encoded>
-    </item>
-    <item>
-      <title>김재섭 quot;장동혁 임기 천년만년 아냐hellip;민심 이기는 정당 없다quot;</title>
-      <link>https://www.pressian.com/pages/articles/2026123014334709101&amp;amp;ref=rss</link>
-      <guid>https://www.pressian.com/pages/articles/2026123014334709101&amp;amp;ref=rss</guid>
-      <pubDate>2026-12-30T15:59:34.000Z</pubDate>
-      <content:encoded>
-        국민의힘 김재섭 의원이 당 쇄신 및 보수 통합 논의와 관련, 사퇴를 거부하고 한동훈 의원 복당에도 반대하고 있는 장동혁 대표를 겨냥해 &quot;결국 민심을 이기는 정당은 없고 정당을 이기는 당대표가 없다&quot;고 일침을 가했다.
-        
-        당내 소장파에 속하는 김 의원은 30일 YTN 라디오 연말 특집 대담에 출연해 &quot;장동혁 대표 임기가 천년만년 있는 것도 아니고, 장 대표에
-      </content:encoded>
-    </item>
-    <item>
-      <title>&apos;쓴소리&apos; 예고 김부겸 부담?hellip;靑 quot;국민통합위원장, 비정치인 고민quot;</title>
-      <link>https://www.pressian.com/pages/articles/2026123016135522354&amp;amp;ref=rss</link>
-      <guid>https://www.pressian.com/pages/articles/2026123016135522354&amp;amp;ref=rss</guid>
-      <pubDate>2026-12-30T16:37:04.000Z</pubDate>
-      <content:encoded>
-        청와대는 30일 공석이 장기화되고 있는 국민통합위원장 인선과 관련해 &quot;비정치인 출신으로 1월 초중순에 임명할 것&quot;이라고 했다.
-        
-        김성완 대변인은 기자들과 만나 &quot;정치인 중심 위원회 구성은 일종의 진영 통합을 중심에 놓고 고민했던 부분인데 새롭게 임명되는 국민통합위원장은 비정치인 출신으로 고민하는 것으로 안다&quot;며 이같이 말했다.
-        
-        국민통합위는 이석연 전 위원
-      </content:encoded>
-    </item>
-    <item>
-      <title>李대통령, 검찰총장 후보에 이정현 現대행 지명</title>
-      <link>https://www.pressian.com/pages/articles/2026123015552910829&amp;amp;ref=rss</link>
-      <guid>https://www.pressian.com/pages/articles/2026123015552910829&amp;amp;ref=rss</guid>
-      <pubDate>2026-12-30T16:37:15.000Z</pubDate>
-      <content:encoded>
-        이재명 대통령이 공소청 배청 후 첫 검찰총장 후보자로 현 검찰총장 직무대행인 이정현 공소청 차장을 지명했다.
-        
-        김성완 청와대 대변인은 30일 오후 청와대에서 기자들과 만나, 이 대통령이 이날 이용철 법무부 장관의 임명 제청을 받고 이같이 결정했다고 밝혔다.
-        
-        김 대변인은 &quot;이정현 후보자는 그간 검찰총장 직무대행과 공소청 주요 보직을 거쳐온 경험과 리더십을
-      </content:encoded>
-    </item>
-    <item>
-      <title>李대통령 quot;2조6천억이 &apos;찔끔&apos;? 양극화 완화에 도움 될 것quot;</title>
-      <link>https://www.pressian.com/pages/articles/2026123015065576204&amp;amp;ref=rss</link>
-      <guid>https://www.pressian.com/pages/articles/2026123015065576204&amp;amp;ref=rss</guid>
-      <pubDate>2026-12-30T16:58:07.000Z</pubDate>
-      <content:encoded>
-        이재명 대통령은 30일 소득세 과세표준 구간 조정에 따른 세금 감면 효과가 &quot;양극화 완화에 조금은 도움이 될 것&quot;이라고 했다.
-        
-        이 대통령은 X(옛 트위터)에 &apos;과표 찔끔 올려놓고 누구 놀리나&apos;라는 비판적 게시글을 공유하고 &quot;노동자들 세금 2조6000억 원이 줄고 그만큼 실질소득이 증가한다&quot;며 &quot;찔끔이라구요? 하지만 그 찔끔으로 인한 세금 감면액이 2조 6
-      </content:encoded>
-    </item>
-    <item>
-      <title>최민희 quot;징계 효력정지 가처분 신청quot;</title>
-      <link>https://www.pressian.com/pages/articles/2026123017085825415&amp;amp;ref=rss</link>
-      <guid>https://www.pressian.com/pages/articles/2026123017085825415&amp;amp;ref=rss</guid>
-      <pubDate>2026-12-30T17:18:20.000Z</pubDate>
-      <content:encoded>
-        이재명 대통령이 과거 윤석열 전 대통령 탄핵에 반대했다는 취지의 주장을 해 당원 자격정지 2년의 중징계를 받은 더불어민주당 최민희 의원이 30일 법원에 징계 무효 소송 및 효력정지 가처분 신청을 냈다고 밝혔다.
-        
-        최 의원은 이날 오후 국회 기자회견에서 &quot;저는 오늘 중앙당 윤리심판원의 당원 자격정지 2년 결정에 대해, 법원에 징계 무효 소송과 함께 징계 효력
       </content:encoded>
     </item>
     <item>
@@ -1346,39 +1087,6 @@
       </content:encoded>
     </item>
     <item>
-      <title>국힘, 강원교육청 &apos;학생 사찰&apos; 공세hellip;quot;탄핵 반대 집회 못 가게quot;</title>
-      <link>https://www.pressian.com/pages/articles/2026123017275347598&amp;amp;ref=rss</link>
-      <guid>https://www.pressian.com/pages/articles/2026123017275347598&amp;amp;ref=rss</guid>
-      <pubDate>2026-12-30T18:20:14.000Z</pubDate>
-      <content:encoded>
-        국민의힘은 30일 강원도교육청 산하 일부 교육지원청이 조희대 대법원장 탄핵 반대 집회에 참여하는 중고등학생의 인적 사항을 사전에 파악해 사실상 &apos;불참&apos; 압력을 가했다는 의혹을 키우며 진상규명을 촉구했다.
-        
-        국민의힘 장동혁 대표는 이날 국회 의원회관에서 열린 &apos;시국선언 대학생들에게 법치 회복 해결책을 묻다&apos; 토론회에 참석해 &quot;어느 교육청에서 학생 안전을 핑계
-      </content:encoded>
-    </item>
-    <item>
-      <title>김민석, &apos;징계 기각&apos; 반발 친청계에 경고hellip;quot;웃고 넘기는 것, 올해까지다quot;</title>
-      <link>https://www.pressian.com/pages/articles/2026123017580621487&amp;amp;ref=rss</link>
-      <guid>https://www.pressian.com/pages/articles/2026123017580621487&amp;amp;ref=rss</guid>
-      <pubDate>2026-12-30T18:36:14.000Z</pubDate>
-      <content:encoded>
-        더불어민주당 김민석 대표가 자신에 대한 징계 청원 기각에 공개 반발한 친청(親정청래)계 최고위원들을 향해 &quot;웃고 넘기거나 못 들은 척하고 넘어가는 건 연말까지일 것&quot;이라고 경고했다.
-        
-        김 대표는 30일 오후 국회에서 열린 출입기자단 간담회에서 이날 오전 최고위원회 공개회의에서 나온 이성윤·한민수 최고위원의 발언과 관련해 &quot;여러 이견이 있다고 해도 (당 윤리
-      </content:encoded>
-    </item>
-    <item>
-      <title>시국선언에 &apos;올공&apos; 겹친 장동혁hellip;대학생 일침 quot;내란 판결 존중부터quot;</title>
-      <link>https://www.pressian.com/pages/articles/2026123018500621585&amp;amp;ref=rss</link>
-      <guid>https://www.pressian.com/pages/articles/2026123018500621585&amp;amp;ref=rss</guid>
-      <pubDate>2026-12-30T19:48:59.000Z</pubDate>
-      <content:encoded>
-        국민의힘 장동혁 대표는 30일 조희대 대법원장 탄핵을 규탄하는 대학생을 만나 &quot;투표용지 부족 사태에서 그랬고 지금까지 그래왔듯, 대학생들과 청년의 목소리에 귀를 기울이겠다&quot;고 말했다.
-        
-        그러나 장 대표와 만난 한 대학생은 조 대법원장 탄핵소추의 발단이 된 한덕수 전 국무총리에 대한 대법원 선고 내용을 언급하며 &quot;바로 그 판결이 12.3 비상계엄을 내란으로
-      </content:encoded>
-    </item>
-    <item>
       <title>트럼프, 쿠바 정권 교체 노렸나hellip;전문가 quot;쿠바는 베네수와 달라quot;</title>
       <link>https://www.pressian.com/pages/articles/2026123019195951665&amp;amp;ref=rss</link>
       <guid>https://www.pressian.com/pages/articles/2026123019195951665&amp;amp;ref=rss</guid>
@@ -1412,30 +1120,6 @@
       </content:encoded>
     </item>
     <item>
-      <title>與김의겸 quot;曺탄핵 인용 확신? 그렇게까지 자신은 없다quot;</title>
-      <link>https://www.pressian.com/pages/articles/2026123011281376885&amp;amp;ref=rss</link>
-      <guid>https://www.pressian.com/pages/articles/2026123011281376885&amp;amp;ref=rss</guid>
-      <pubDate>2026-12-31T05:01:45.000Z</pubDate>
-      <content:encoded>
-        국회 탄핵심판 소추위원인 더불어민주당 김의겸 의원은 30일 조희대 대법원장에 대한 헌법재판소의 탄핵 인용 가능성에 대해 &quot;그렇게까지 자신은 없다&quot;고 했다.
-        
-        김 의원은 CBS라디오 lt;박성태의 뉴스쇼gt;에 출연해 탄핵소추추진단장이었던 양부남 의원을 비롯해 소추단이 탄핵 인용을 확신한다고 했던 입장에 변화가 있느냐는 질문에 이같이 말했다.
-        
-        그는 &quot;굉
-      </content:encoded>
-    </item>
-    <item>
-      <title>靑 &apos;월급방위대&apos; 발표에hellip;시민사회 quot;고소득자 감세가 월급방위?quot;</title>
-      <link>https://www.pressian.com/pages/articles/2026123010545776367&amp;amp;ref=rss</link>
-      <guid>https://www.pressian.com/pages/articles/2026123010545776367&amp;amp;ref=rss</guid>
-      <pubDate>2026-12-31T05:01:47.000Z</pubDate>
-      <content:encoded>
-        청와대가 민생경제 회복을 위한 &apos;월급방위대 TF&apos; 1호 과제로 소득세 과표구간 물가연동제를 제시한 데 대해, 진보 성향 시민단체들이 &quot;월급방위대 1호 정책이 상위 소득자 감세인가&quot;라며 반발했다.
-        
-        참여연대는 29일자 논평에서, 당일 청와대가 소득세 물가연동제 추진을 밝힌 데 대해 &quot;겉으로는 직장인의 생활비 부담 완화를 내걸었지만, 물가 상승에 더 취약한 저
-      </content:encoded>
-    </item>
-    <item>
       <title>에필로그 / 감사의 말씀 / 역자 소감</title>
       <link>https://www.pressian.com/pages/articles/2026123105252819742&amp;amp;ref=rss</link>
       <guid>https://www.pressian.com/pages/articles/2026123105252819742&amp;amp;ref=rss</guid>
@@ -1454,17 +1138,6 @@
       <content:encoded>가족 없이 노년을 맞는 사람이 늘고 있다. 결혼하지 않거나 이혼한 채 나이 드는 사람이 많아졌고, 자녀를 두지 않는 사람도 늘었다. 아플 때 병원에 동행하고 일상을 돌보는 일이 여전히 가족의 몫으로 남아 있는 사회에서, 이런 변화는 곧 노년의 위기로 이야기된다. 그런데 이때 말하는 가족은 대개 배우자와 자녀다. 태어나 처음 만나고 가장 오래 관계를 이어온</content:encoded>
     </item>
     <item>
-      <title>김민석 quot;헌재 심리 진행될수록 조희대 탄핵 공감 국민 늘 것quot;</title>
-      <link>https://www.pressian.com/pages/articles/2026123013471414823&amp;amp;ref=rss</link>
-      <guid>https://www.pressian.com/pages/articles/2026123013471414823&amp;amp;ref=rss</guid>
-      <pubDate>2026-12-31T05:28:09.000Z</pubDate>
-      <content:encoded>
-        더불어민주당이 헌법재판소의 조희대 대법원장 탄핵심판 본격화를 계기로 여론 반전을 기대하고 있다. 헌재가 국회에서 제시한 6가지 탄핵소추 사유를 하나씩 따져보는 과정에서 탄핵의 필요성에 공감하는 국민도 늘어날 것이란 판단이다.
-        
-        민주당 김민석 대표는 30일 오전 국회에서 열린 최고위원회 공개회의에서 &quot;어제 헌법재판소의 첫 변론준비기일과 함께 본격적인 조희대
-      </content:encoded>
-    </item>
-    <item>
       <title>김영훈 장관 quot;임금피크제로 줄인 비용, 청년 취업에 활용quot;</title>
       <link>https://www.pressian.com/pages/articles/2026123012311265006&amp;amp;ref=rss</link>
       <guid>https://www.pressian.com/pages/articles/2026123012311265006&amp;amp;ref=rss</guid>
@@ -1473,17 +1146,6 @@
         정부·여당이 65세 정년 연장을 추진하는 가운데, 김영훈 고용노동부 장관이 호봉제를 손보고 임금피크제를 도입해 기업이 줄인 인건비를 청년 고용으로 연결하는 타협안을 만들겠다고 밝혔다. 임금피크제는 일정 연령에 도달한 근로자의 임금을 일정 부분 삭감하는 대신, 정년까지의 고용을 보장하는 제도를 말한다.
         
         김 장관은 30일 SBS 라디오 lt;김태현의 정치쇼
-      </content:encoded>
-    </item>
-    <item>
-      <title>김영배 quot;김민석 &apos;탄핵-거취 연계 없다&apos;? 책임회피로 보이면 안 돼quot;</title>
-      <link>https://www.pressian.com/pages/articles/2026123014022323772&amp;amp;ref=rss</link>
-      <guid>https://www.pressian.com/pages/articles/2026123014022323772&amp;amp;ref=rss</guid>
-      <pubDate>2026-12-31T06:28:04.000Z</pubDate>
-      <content:encoded>
-        더불어민주당 서울시당위원장인 김영배 의원(재선. 서울 성북갑)이 연일 김민석 당대표를 겨냥해 대법원장 탄핵 역풍 정국 관련 책임 있는 대응을 촉구했다.
-        
-        김 의원은 30일 YTN 라디오 대담에서, 김 대표에 대한 평가를 요청받고 &quot;높은 점수를 주기 어렵다&quot;며 &quot;결국 정치는 결과로 책임지는 것 아니겠나. 특히 집권 여당 대표이고 총리까지 지내셨으니까 지금은
       </content:encoded>
     </item>
     <item>
@@ -1497,18 +1159,6 @@
         서울동부지방공소청 형사1부(유효제 부장검사)는 30일 이같이 밝혔다. 사유는 증거불충분이다.
         
         서 씨는 군에 복무하던 중인 2017년 6월 병가 사유가 없는데도 추 지사의 보좌관을 통해 소속 부대에 병가 연장을 부탁한 혐의를 받았다. 병가
-      </content:encoded>
-    </item>
-    <item>
-      <title>[특별기고] 대학생들 꾸짖기 전에, 증거부터 내놓으시오</title>
-      <link>https://www.pressian.com/pages/articles/2026123014442407247&amp;amp;ref=rss</link>
-      <guid>https://www.pressian.com/pages/articles/2026123014442407247&amp;amp;ref=rss</guid>
-      <pubDate>2026-12-31T07:06:22.000Z</pubDate>
-      <content:encoded>
-        &quot;헌법과 법률로 말하라&quot;는 요구는 옳습니다
-        황치연 전 헌법연구관은 조희대 대법원장 탄핵소추에 반대하는 대학생과 법관들에게 묻습니다. 어느 조항에 따라, 무엇이, 어떻게 침해되었는지를 구호가 아닌 헌법과 법률로 말하라는 것입니다. 헌법적 논쟁은 선언이 아니라 논증으로 해야 한다는 뜻으로 읽히는 정당한 요구입니다.
-        
-        그 요구는 요구하는 사람부터 지켜야 합니다
       </content:encoded>
     </item>
     <item>
@@ -1600,58 +1250,6 @@
       </content:encoded>
     </item>
     <item>
-      <title>광양사랑상품권 구매에 지역 100개 기업middot;단체 동참hellip;누적 55억 3600만 원</title>
-      <link>https://www.pressian.com/pages/articles/2026123111250242953&amp;amp;ref=rss</link>
-      <guid>https://www.pressian.com/pages/articles/2026123111250242953&amp;amp;ref=rss</guid>
-      <pubDate>2026-12-31T11:40:55.000Z</pubDate>
-      <content:encoded>
-        전남광주 광양시가 지역 골목경제 선순환을 위해 역점적으로 펼치고 있는 &apos;광양사랑상품권 구매 릴레이&apos;에 올 한해 100기업과 단체 등이 동참한 것으로 나타났다.
-        
-        광양시는 31일 시청 창의실에서 박성현 시장과 기업 대표, 단체 등이 참석한 가운데 &apos;제32차 광양사랑상품권 구매 릴레이 동참식&apos;을 열었다.
-        
-        이날 행사는 올해 마지막 동참식 행사로, ㈜광양환경공사
-      </content:encoded>
-    </item>
-    <item>
-      <title>[인사] 전남광주 남구</title>
-      <link>https://www.pressian.com/pages/articles/2026123111401825709&amp;amp;ref=rss</link>
-      <guid>https://www.pressian.com/pages/articles/2026123111401825709&amp;amp;ref=rss</guid>
-      <pubDate>2026-12-31T11:41:48.000Z</pubDate>
-      <content:encoded>
-        lt;승진gt;
-        
-        ▷4급 △총무과 조란경
-        ▷5급 △주민자치과 김정숙 △민주평화인권과 박근숙
-      </content:encoded>
-    </item>
-    <item>
-      <title>이천시립도서관, 어린이들과 경마공원 유치 기원 lsquo;메리 홀스마스rsquo; 운영</title>
-      <link>https://www.pressian.com/pages/articles/2026123111440039397&amp;amp;ref=rss</link>
-      <guid>https://www.pressian.com/pages/articles/2026123111440039397&amp;amp;ref=rss</guid>
-      <pubDate>2026-12-31T11:44:09.000Z</pubDate>
-      <content:encoded>
-        경기 이천시가 어린이들과 함께 경마공원 유치를 기원하는 특별한 크리스마스 프로그램을 마련해 눈길을 끌었다.
-        
-        이천시는 지난 18일 이천시립도서관에서 초등학교 1~3학년 어린이들이 참여한 송년 프로그램 ‘메리 홀스마스(Merry Horse-mas)’를 운영했다고 31일 밝혔다.
-        
-        
-        이번 프로그램은 시립도서관 송년 행사 ‘책장 사이, 크리스마스’의 하나로, 이
-      </content:encoded>
-    </item>
-    <item>
-      <title>허상국 한전KPS 사장, 취임 이틀 만에 주요 인사 단행hellip;현장 중심 경영 본격화</title>
-      <link>https://www.pressian.com/pages/articles/2026123110530549827&amp;amp;ref=rss</link>
-      <guid>https://www.pressian.com/pages/articles/2026123110530549827&amp;amp;ref=rss</guid>
-      <pubDate>2026-12-31T11:55:35.000Z</pubDate>
-      <content:encoded>
-        발전설비 정비 전문기업 한전KPS가 허상국 신임 사장 취임 이틀 만에 현장 경험과 전문성을 중심으로 주요 보직 인사를 마무리하고 조직 안정화와 미래 성장동력 확보에 나섰다.
-        
-        31일 한전KPS에 따르면 전날 본사 18개 처실과 국내외 75개 사업소의 처실장·사업소장·단위부서장 및 2직급 이상 간부급 인사발령을 마무리했다.
-        
-        지난 28일 취임한 허 사장은 취
-      </content:encoded>
-    </item>
-    <item>
       <title>김민석, &apos;탄핵 가점&apos; 발언 거듭 해명hellip;ldquo;탄핵 했다고 가점 주는 것 아냐quot;</title>
       <link>https://www.pressian.com/pages/articles/2026123109593522104&amp;amp;ref=rss</link>
       <guid>https://www.pressian.com/pages/articles/2026123109593522104&amp;amp;ref=rss</guid>
@@ -1660,107 +1258,6 @@
         더불어민주당 김민석 대표가 조희대 대법원장 탄핵에 앞장선 의원들에게 &apos;총선 공천 때 가점을 주겠다&apos;는 취지의 발언을 두고 &quot;탄핵을 했다고 가점을 주는 것이 아니&quot;라고 거듭 해명했다.
         
         김 대표는 31일 당 공식 유튜브 방송 &apos;민티07&apos;에 출연해 국회의원의 의정활동과 지역활동을 두고 &quot;냉정하게 보자면 매우 소중한 지역구민에 대한 의무이긴 하지만 어떤 의미에서
-      </content:encoded>
-    </item>
-    <item>
-      <title>김민석, &apos;탄핵 가점&apos; 발언 거듭 해명hellip;ldquo;탄핵 했다고 가점 주는 것 아냐quot;</title>
-      <link>https://www.pressian.com/pages/articles/2026123109593522104&amp;amp;ref=rss</link>
-      <guid>https://www.pressian.com/pages/articles/2026123109593522104&amp;amp;ref=rss</guid>
-      <pubDate>2026-12-31T11:59:56.000Z</pubDate>
-      <content:encoded>
-        더불어민주당 김민석 대표가 조희대 대법원장 탄핵에 앞장선 의원들에게 &apos;총선 공천 때 가점을 주겠다&apos;는 취지의 발언을 두고 &quot;탄핵을 했다고 가점을 주는 것이 아니&quot;라고 거듭 해명했다.
-        
-        김 대표는 31일 당 공식 유튜브 방송 &apos;민티07&apos;에 출연해 국회의원의 의정활동과 지역활동을 두고 &quot;냉정하게 보자면 매우 소중한 지역구민에 대한 의무이긴 하지만 어떤 의미에서
-      </content:encoded>
-    </item>
-    <item>
-      <title>여주시, 가족친화인증 12년 연속 획득hellip;일middot;가정 양립 문화 정착</title>
-      <link>https://www.pressian.com/pages/articles/2026123112000438766&amp;amp;ref=rss</link>
-      <guid>https://www.pressian.com/pages/articles/2026123112000438766&amp;amp;ref=rss</guid>
-      <pubDate>2026-12-31T12:00:15.000Z</pubDate>
-      <content:encoded>
-        경기 여주시가 가족친화적인 근무환경 조성과 일·가정 양립 문화 확산에 힘쓴 결과, 가족친화인증을 12년 연속 이어갔다.
-        
-        여주시는 성평등가족부가 주관한 ‘2026년 가족친화인증’ 재인증 심사를 통과하고, 지난달 29일 시청사 정문에 인증 현판을 설치했다고 31일 밝혔다.
-        
-        
-        이번 현판 설치는 12년 연속 인증 성과를 시민과 직원이 함께 공유하고, 일과 가정
-      </content:encoded>
-    </item>
-    <item>
-      <title>추경으로 여비 급조해 국외출장 다녀온 순천시의회hellip;내부서도 quot;명분없다quot; 질타</title>
-      <link>https://www.pressian.com/pages/articles/2026123107491857975&amp;amp;ref=rss</link>
-      <guid>https://www.pressian.com/pages/articles/2026123107491857975&amp;amp;ref=rss</guid>
-      <pubDate>2026-12-31T12:07:00.000Z</pubDate>
-      <content:encoded>
-        전남광주 순천시의회가 본예산에 없던 국외출장비를 추경으로 급조해 해외 출장을 강행한 것을 놓고 명분없는 출장이란 비판이 나온다.
-        
-        31일 순천시의회 등에 따르면 유영철 의장을 비롯한 시의원 10명이 지난 27일부터 30일까지 3박 4일 일정으로 중국 상하이와 닝보시 출장길에 올랐다.
-        
-        이번 출장길에는 순천시장 등 집행부 공무원 15명과 시의회 직원 4명도
-      </content:encoded>
-    </item>
-    <item>
-      <title>가짜 증권사 사원증 만들어 1억5500만원 수거한 70대 구속hellip;항암 환자도 피해</title>
-      <link>https://www.pressian.com/pages/articles/2026123112140020209&amp;amp;ref=rss</link>
-      <guid>https://www.pressian.com/pages/articles/2026123112140020209&amp;amp;ref=rss</guid>
-      <pubDate>2026-12-31T12:15:54.000Z</pubDate>
-      <content:encoded>
-        유명 증권사 직원 행세를 하며 투자자들로부터 억대 금품을 받아 챙긴 70대 남성이 구속됐다.
-        
-        전북 전주완산경찰서는 사기 방조 혐의로 투자사기 조직 현금 수거책 A씨를 구속해 조사 중이라고 31일 밝혔다.
-        
-        A씨는 지난 11월부터 최근까지 전주, 대전, 천안, 구미 등에서 8차례에 걸쳐 1억5500만원 상당 금품을 수거해 조직에 전달한 혐의를 받고 있다.
-      </content:encoded>
-    </item>
-    <item>
-      <title>어항 유휴공간에 태양광 발전시설 설치 길 열린다hellip;관련 법안 4건 발의</title>
-      <link>https://www.pressian.com/pages/articles/2026123112224745072&amp;amp;ref=rss</link>
-      <guid>https://www.pressian.com/pages/articles/2026123112224745072&amp;amp;ref=rss</guid>
-      <pubDate>2026-12-31T12:22:57.000Z</pubDate>
-      <content:encoded>
-        어촌·어항 내 방파제와 배후부지, 주차장 등 유휴공간을 활용해 재생에너지 발전시설 설치를 확대하고, 발전수익을 지역 주민과 나누는 방안이 추진된다.
-        
-        더불어민주당 송옥주 의원(경기 화성갑)은 어항 내 재생에너지 발전시설 설치를 촉진하기 위한 &apos;어항 재생에너지 발전시설 설치 촉진 패키지 법률안&apos; 4건을 대표발의했다고 31일 밝혔다.
-        
-        
-        이번 법안은 &apos;어촌·어
-      </content:encoded>
-    </item>
-    <item>
-      <title>quot;동부권 소외론? 서부권은 자살론quot;hellip;강성휘 목포시장, 수협중앙회 여수 유치론 정면 반박</title>
-      <link>https://www.pressian.com/pages/articles/2026123111233268526&amp;amp;ref=rss</link>
-      <guid>https://www.pressian.com/pages/articles/2026123111233268526&amp;amp;ref=rss</guid>
-      <pubDate>2026-12-31T12:31:00.000Z</pubDate>
-      <content:encoded>
-        수협중앙회 유치를 놓고 목포와 여수가 경쟁을 벌이는 가운데 강성휘 목포시장이 여수 유치의 명분으로 제기된 &apos;동부권 소외론&apos;을 정면으로 반박했다.
-        
-        강 시장은 31일 KBS광주라디오 lt;출발 무등의 아침gt;과 전화 인터뷰에서 &quot;동부권 소외론은 그야말로 오랫동안 써먹은 논리 아니냐&quot;며 &quot;목포와 신안, 무안 등 서남권이 소외당한 것도 생각해 봐야 한다&quot;고
-      </content:encoded>
-    </item>
-    <item>
-      <title>오산시 숙원 lsquo;분당선 연장사업rsquo; 제5차 국가철도망 구축계획 반영</title>
-      <link>https://www.pressian.com/pages/articles/2026123112305643487&amp;amp;ref=rss</link>
-      <guid>https://www.pressian.com/pages/articles/2026123112305643487&amp;amp;ref=rss</guid>
-      <pubDate>2026-12-31T12:31:13.000Z</pubDate>
-      <content:encoded>
-        경기 오산시민들의 숙원사업인 분당선 연장사업이 제5차 국가철도망 구축계획에 반영되면서 사업 추진에 새로운 전기가 마련됐다.
-        
-        오산시는 분당선 연장사업이 국토교통부가 확정·고시한 ‘제5차 국가철도망 구축계획(2026~2035년)’에 최종 반영됐다고 31일 밝혔다.
-        
-        
-        이번 사업은 용인 기흥에서 화성 동탄을 거쳐 오산까지 연결하는 총연장 16.9㎞의 복선전철
-      </content:encoded>
-    </item>
-    <item>
-      <title>與 quot;국힘 필리버스터에 민생 볼모quot; vs 野 quot;법적 근거 아무것도 없다quot;</title>
-      <link>https://www.pressian.com/pages/articles/2026123111554900480&amp;amp;ref=rss</link>
-      <guid>https://www.pressian.com/pages/articles/2026123111554900480&amp;amp;ref=rss</guid>
-      <pubDate>2026-12-31T12:58:58.000Z</pubDate>
-      <content:encoded>
-        국민의힘의 필리버스터(무제한 토론)가 31일 현재 사흘째 이어지면서 여야가 만장일치로 국회 본회의에서 처리한 일몰법안 3건마저 연내 공포가 불투명해졌다. 더불어민주당은 국민의힘은 필리버스터로 이미 통과한 법안조차 정부에 넘기지 못하고 있다고 비판한 반면, 국민의힘은 조정식 국회의장이 법적 근거 없이 법안 이송을 거부하고 있다고 맞섰다.
-        
-        국회는 지난 29일
       </content:encoded>
     </item>
     <item>
@@ -1788,173 +1285,677 @@
       </content:encoded>
     </item>
     <item>
-      <title>[속보] 이화영 부인 quot; 왜 이재명 정권에서도 우리 남편은 차디찬 감옥에 있는가quot;</title>
-      <link>https://www.pressian.com/pages/articles/2026123113002359924&amp;amp;ref=rss</link>
-      <guid>https://www.pressian.com/pages/articles/2026123113002359924&amp;amp;ref=rss</guid>
-      <pubDate>2026-12-31T13:00:23.000Z</pubDate>
+      <title>[속보] &apos;盧 전 대통령 친척&apos; 대학생, 김민석middot;김어준 비판 quot;꽉 막힌 꼴통들quot;</title>
+      <link>https://www.pressian.com/pages/articles/2026123113305168363&amp;amp;ref=rss</link>
+      <guid>https://www.pressian.com/pages/articles/2026123113305168363&amp;amp;ref=rss</guid>
+      <pubDate>2026-12-31T13:59:06.000Z</pubDate>
       <content:encoded>
-        쌍방울 불법 대북 송금 사건으로 복역 중인 이화영 전 경기도 평화부지사의 아내 백정화씨가 &quot;올 봄에 남편 석방을 위해 1인시위를 할 때만 해도 올 해는 꼭 나올 줄 알았는데 가는 세월이 안타깝다&quot;라고 밝혔다.
+        자신을 노무현 전 대통령의 친척이라고 밝힌 충북대 학생이 조희대 대법원장 탄핵소추와 관련해 더불어민주당 김민석 대표와 방송인 김어준 씨 등을 비판했다.
         
-        백 씨는 30일 이화영 전 부지사의 페이스북에 &quot;오늘 올해 마지막으로 남편 면회를 다녀왔다&quot;라며 이 같이 말했다.
+        지난 29일 충북 청주시 충북대 개신캠퍼스 대운동장에서 열린 학생총회 자유발언대에 오른 이 학교 경영학부 23학번 노모 씨는 자신의 친척 할아버지가 노 전 대통령이라고 했다.
         
-        백 씨는 &quot;날씨가 추워 약간 언
+        그러면서 노 씨는 김 대표를
       </content:encoded>
     </item>
     <item>
-      <title>quot;잘렸는데 다시 응모하겠냐quot;hellip;광주FC 감독middot;디렉터 해임에 팬들 반발 격화</title>
-      <link>https://www.pressian.com/pages/articles/2026123110392293307&amp;amp;ref=rss</link>
-      <guid>https://www.pressian.com/pages/articles/2026123110392293307&amp;amp;ref=rss</guid>
-      <pubDate>2026-12-31T13:01:00.000Z</pubDate>
+      <title>내년도 최저시급 1만700원, 혼인신고하면 100만 원 지원받아</title>
+      <link>https://www.pressian.com/pages/articles/2026123111332230203&amp;amp;ref=rss</link>
+      <guid>https://www.pressian.com/pages/articles/2026123111332230203&amp;amp;ref=rss</guid>
+      <pubDate>2026-12-31T14:28:45.000Z</pubDate>
       <content:encoded>
-        전남광주통합특별시가 광주FC의 재정난과 운영 전반을 문제 삼아 이정규 감독과 장기봉 테크니컬 디렉터 해임을 통보하자, 구단 공식 서포터즈가 긴급 규탄집회를 열고 &quot;명백한 책임 회피이자 꼬리 자르기&quot;라며 거세게 반발하고 나섰다.
+        내년부터 최저임금이 시간당 1만700원으로 오르고, 혼인신고를 하는 부부에게는 소득과 관계없이 100만 원의 혼인지원금이 지급된다.
         
-        구단주인 민형배 전남광주통합특별시장이 해임 통보 배경과 &apos;시민 참여형&apos; 공모 등 정상화 방안을 제시했으나 반발은 쉽게 가라앉지 않
+        재정경제부는 44개 중앙행정기관의 내년도 제도 변경 사항 350건을 묶은 &apos;2027년부터 이렇게 달라집니다&apos; 책자를 발간했다고 31일 밝혔다.
+        
+        
+        내년도 최저임금은 기존 시간당 1만320원에서 3.7% 인상된 1만700원이다
       </content:encoded>
     </item>
     <item>
-      <title>강원랜드 신입직 채용 4043명 지원hellip;80.9대 1 역대 최대</title>
-      <link>https://www.pressian.com/pages/articles/2026123112530034574&amp;amp;ref=rss</link>
-      <guid>https://www.pressian.com/pages/articles/2026123112530034574&amp;amp;ref=rss</guid>
-      <pubDate>2026-12-31T13:01:04.000Z</pubDate>
+      <title>범여권 &apos;조희대 탄핵소추단&apos;, 대학생과 비공개 시국대화</title>
+      <link>https://www.pressian.com/pages/articles/2026123114200601776&amp;amp;ref=rss</link>
+      <guid>https://www.pressian.com/pages/articles/2026123114200601776&amp;amp;ref=rss</guid>
+      <pubDate>2026-12-31T14:38:46.000Z</pubDate>
       <content:encoded>
-        지원자 중심의 채용제도 혁신 성과
+        국회 조희대 대법원장 탄핵소추위원단은 31일 조 대법원장이 대법관들에게 격려금을 지급한 사실을 확인했다는 내용의 감사원 답변서를 공개하며 조 대법원장 측을 압박했다.
         
-        강원랜드(대표이사 김도균)가 지난 23일 접수를 마감한 2026년 2차 신입직 채용에 4043명이 지원하며 역대 최대 지원자 수를 기록했다.
+        탄핵소추단장인 더불어민주당 서영교 의원은 이날 국회에서 정례회의를 마친 뒤 브리핑을 열고 국회 법제사법위원장실이 지난 10월 감사원에서 받은 자료라며 이 같은 답변 내용을 소개했다.
         
-        카지노딜러, 식음, 조리 등 7개 직무에서 모두 50명을 모집하는 이번 채용은 평균 경쟁률 또한 80.9대 1을 기록해 역대 최고 수치를 넘어섰다.
-        
-        
-        종전 최고 평균 경쟁률은 직
+        감사원
       </content:encoded>
     </item>
     <item>
-      <title>원주시, 육군본부 선정 2026년 예비군 육성middot;지원 우수 지자체 영예</title>
-      <link>https://www.pressian.com/pages/articles/2026123111282489533&amp;amp;ref=rss</link>
-      <guid>https://www.pressian.com/pages/articles/2026123111282489533&amp;amp;ref=rss</guid>
-      <pubDate>2026-12-31T13:01:30.000Z</pubDate>
+      <title>부산 시민사회단체, 내란청산 촉구 quot;어떠한 권력도 국민과 헌법 위에 설 수 없다quot;</title>
+      <link>https://www.pressian.com/pages/articles/2026123111115590572&amp;amp;ref=rss</link>
+      <guid>https://www.pressian.com/pages/articles/2026123111115590572&amp;amp;ref=rss</guid>
+      <pubDate>2026-12-31T14:58:25.000Z</pubDate>
       <content:encoded>
-        원주시가 육군본부 주관 2026년 예비군 육성·지원 우수 지자체에 선정됐다.
+        부산 지역 시민사회 단체로 구성된 민주부산시민연대포럼이 &quot;어떠한 권력도 국민과 헌법 위에 설 수 없다&quot;며 내란 청산과 사법부의 헌법적 책임, 시민이 주체가 되는 민주주의 실현을 촉구하는 &apos;12·30 부산시민선언&apos;을 발표했다.
         
-        원주시는 31일 제36사단 소속 차태경 여단장(대령)이 원주시청을 방문해 구자열 원주시장에게 감사패를 전달했다고 밝혔다.
-        
-        
-        이번 감사패는 원주시가 예비군 육성·지원에 보인 관심·협력과 지역방위 역량 강화에 이바지한 공로를 기리기 위해 마련했다.
-        
-        원주시는 예비군 부대의 원활한
+        민주부산시민연대포럼은 30일 부산 동구 부산YMCA 17층 대강당에서 시민 100여 명이 참석한 가운데 &apos;다시 민주주의! 민주주의와
       </content:encoded>
     </item>
     <item>
-      <title>강릉정보공업고 조리제빵과, 공모전 출품 5명 전원 수상</title>
-      <link>https://www.pressian.com/pages/articles/2026123112222596802&amp;amp;ref=rss</link>
-      <guid>https://www.pressian.com/pages/articles/2026123112222596802&amp;amp;ref=rss</guid>
-      <pubDate>2026-12-31T13:01:52.000Z</pubDate>
+      <title>드론 없애려 쿠바 때렸다던 트럼프, 주방용품 공장 공격?hellip;CIA quot;드론, 美 본토 못온다quot; 평가도</title>
+      <link>https://www.pressian.com/pages/articles/2026123111595640875&amp;amp;ref=rss</link>
+      <guid>https://www.pressian.com/pages/articles/2026123111595640875&amp;amp;ref=rss</guid>
+      <pubDate>2026-12-31T14:58:48.000Z</pubDate>
       <content:encoded>
-        강릉정보공업고등학교 조리제빵과 재학생 5명이 2026년 강원 직업계고 교육활동 공모전에 출품해 전원 수상하고 상금 일부를 지역사회에 기부했다.
+        도널드 트럼프 미국 대통령이 쿠바에 대한 공습 이유로 드론(무인기) 위협을 꼽았지만, 미 중앙정보국인 CIA는 쿠바의 드론이 미 본토에 도달할 수 없다는 결론을 내린 것으로 전해졌다. 또 쿠바 측은 미국이 공습한 시설이 주방 및 가전 제품을 만들던 곳도 포함됐다면서 트럼프 정부가 거짓과 중상모략을 일삼고 있다고 비난했다.
         
-        강릉정보공업고등학교(교장 김성진)는 31일 강원특별자치도교육청이 주최하고 강원도민일보사가 주관한 이번 공모전에서 조리제빵과 학생들이 최우수상 1명, 장려상 2명, 입선 2명을 차지했다고 밝혔다.
-        
-        
-        학생들은 31일
+        30일(이하 현지시간) 미국 방송
       </content:encoded>
     </item>
     <item>
-      <title>기장군, 평생학습middot;자원봉사 활성화 quot;배움에서 나눔으로quot;</title>
-      <link>https://www.pressian.com/pages/articles/2026123111545731472&amp;amp;ref=rss</link>
-      <guid>https://www.pressian.com/pages/articles/2026123111545731472&amp;amp;ref=rss</guid>
-      <pubDate>2026-12-31T13:02:02.000Z</pubDate>
+      <title>李대통령 quot;국힘 필리버스터, 정쟁으로 국민 삶 망치는 것quot;</title>
+      <link>https://www.pressian.com/pages/articles/2026123115103191013&amp;amp;ref=rss</link>
+      <guid>https://www.pressian.com/pages/articles/2026123115103191013&amp;amp;ref=rss</guid>
+      <pubDate>2026-12-31T15:28:16.000Z</pubDate>
       <content:encoded>
-        부산 기장군이 군민의 배움이 지역사회 나눔으로 이어질 수 있도록 평생학습과 자원봉사를 연계한 지역사회 협력체계 구축에 나선다.
+        이재명 대통령이 국회 본회의에서 일몰법안 연장안에 대해 무제한 토론(필리버스터)을 실시하고 있는 국민의힘을 겨냥해 &quot;아무리 치열한 정치적 갈등이 있다고 해도 국민의 삶과 국가의 미래를 망치는 결과를 빚어서야 되겠나&quot;라고 비판했다.
         
-        31일 기장군은 지난 24일 사단법인 기장군자원봉사센터와 평생학습 및 자원봉사 활성화를 위한 업무협약을 체결하고 지역사회 협력사업을 추진한다고 밝혔다.
-        
-        
-        이번 협약은 평생학습과 자원봉사를 연계해 군민에게 다양한 학습 기회를 제공
+        이 대통령은 31일 청와대 수석보좌관 회의 모두발언에서 &quot;현재 국회에서 야당의 필리버스터 때문에 올해 말 일몰될 수 있는 법안
       </content:encoded>
     </item>
     <item>
-      <title>김의겸, &apos;조희대 탄핵 인용 자신 없다&apos; 발언 적극 해명hellip;quot;제 취지와 다르게 인용quot;</title>
-      <link>https://www.pressian.com/pages/articles/2026123112371993462&amp;amp;ref=rss</link>
-      <guid>https://www.pressian.com/pages/articles/2026123112371993462&amp;amp;ref=rss</guid>
-      <pubDate>2026-12-31T13:02:48.000Z</pubDate>
+      <title>&apos;상식&apos;에 &apos;이념&apos;을 들이대는 오만과 위선, 청년들은 틀리지 않았다!</title>
+      <link>https://www.pressian.com/pages/articles/2026123114541916723&amp;amp;ref=rss</link>
+      <guid>https://www.pressian.com/pages/articles/2026123114541916723&amp;amp;ref=rss</guid>
+      <pubDate>2026-12-31T15:59:40.000Z</pubDate>
+      <content:encoded>들불처럼 번지는 대학가 시국선언을 가리켜 김민웅 촛불행동 상임대표는 &quot;반지성의 극치&quot;, &quot;파시즘의 등장&quot;이라 했다. &quot;인식의 도착&quot;이라고도 했으니 이 청년들을 성적 치료의 대상으로 보는 듯하다. 어안이 벙벙하던 차, 더 한 자가 나타났다. 류근 시인은 이들을 &quot;역사상 가장 무식한 20대&quot;라 칭했다. 무례를 넘어 모욕을 서슴지 않는다. 이들 청년들에 대한 진</content:encoded>
+    </item>
+    <item>
+      <title>국민의힘 quot;배현진 징계무효 1심 판결에 항소quot;</title>
+      <link>https://www.pressian.com/pages/articles/2026123116115043142&amp;amp;ref=rss</link>
+      <guid>https://www.pressian.com/pages/articles/2026123116115043142&amp;amp;ref=rss</guid>
+      <pubDate>2026-12-31T16:30:43.000Z</pubDate>
       <content:encoded>
-        조희대 대법원장 탄핵심판과 관련해 &apos;탄핵 인용을 확신할 수 없다&apos;는 취지의 발언으로 논란을 빚은 더불어민주당 김의겸 의원이 자신의 발언 배경을 구체적으로 설명하며 적극 해명에 나섰다.
+        국민의힘이 배현진 의원에 대해 내린 &apos;당원권 정지 1년&apos; 징계가 부당하다는 1심 판결에 대해 항소하겠다고 밝혔다. 당 내에서 계파를 불문하고 &apos;항소의 실익이 없다&apos;는 말이 나오고 있는 가운데, 장동혁 지도부의 &apos;징계 정치&apos;가 올해 세밑까지 이어진 모양새가 됐다.
         
-        김 의원은 30일 자신의 페이스북에 &quot;오늘 아침 방송 발언으로 인해 걱정을 끼쳐 드려 사과드립니다&quot;라며 당시 방송에서 오간 질문과 답변 내용을 공개했다.
-        
-        김 의원은 &quot;방송
+        국민의힘은 31일 오후 보도자료를 내고 &quot;배 의원이 제기한 징계무효확인의 소 1심 판결에 대해
       </content:encoded>
     </item>
     <item>
-      <title>익산시 첫아이 출생 1000만원 현금 지급hellip;&apos;산모 건강관리&apos; 지원 20만rarr;30만원</title>
-      <link>https://www.pressian.com/pages/articles/2026123112453441934&amp;amp;ref=rss</link>
-      <guid>https://www.pressian.com/pages/articles/2026123112453441934&amp;amp;ref=rss</guid>
-      <pubDate>2026-12-31T13:03:40.000Z</pubDate>
+      <title>네팔 홍수에 실종됐던 한국인 9명 중 2명 신원 확인hellip;사고 넉 달 만에 가족 품으로</title>
+      <link>https://www.pressian.com/pages/articles/2026123116183006879&amp;amp;ref=rss</link>
+      <guid>https://www.pressian.com/pages/articles/2026123116183006879&amp;amp;ref=rss</guid>
+      <pubDate>2026-12-31T16:30:58.000Z</pubDate>
       <content:encoded>
-        전북자치도 익산시는 2027년 7월부터 기존 첫만남이용권(이용권)과 부모급여(현금)를 하나로 합친 &apos;아이맞이지원금&apos;을 새로 도입한다.
+        지난 8월 네팔 홍수에 이은 산사태로 연락이 두절됐던 한국 국적자 9명 중 2명의 시신이 사고 발생 넉 달만에 발견됐다. 정부는 네팔 측에 제공한 DNA를 통해 일치 여부를 확인했다면서 이후 필요한 후속 절차를 진행하겠다고 밝혔다.
         
-        출생 순서에 따라 첫째 1000만 원, 둘째 1200만 원, 셋째 1500만 원을 출생 후 1년간 분기별로 4회 나눠 현금으로 지급한다. 2027년 1월부터 6월 사이 태어난 아기도 소급해서 지원받는다.
-        
-        아동수당과 아동기
+        31일 외교부는 공지를 통해 &quot;네팔 정부는 지난 8월 26일 발생한 네팔 홍수 이후 수습된 시신에 대한 신원 확인 과정에서
       </content:encoded>
     </item>
     <item>
-      <title>익산 청소년의 가장 큰 고민은 &apos;미래 불안감&apos;hellip;&apos;진로 탐색&apos; 상담 가장 선호</title>
-      <link>https://www.pressian.com/pages/articles/2026123113003441245&amp;amp;ref=rss</link>
-      <guid>https://www.pressian.com/pages/articles/2026123113003441245&amp;amp;ref=rss</guid>
-      <pubDate>2026-12-31T13:05:14.000Z</pubDate>
+      <title>[속보] &apos;일방통행&apos; 이진숙, 또 5.18 논란 자초? quot;민주당, 왜 검증 금기시 하나quot;</title>
+      <link>https://www.pressian.com/pages/articles/2026123116561919050&amp;amp;ref=rss</link>
+      <guid>https://www.pressian.com/pages/articles/2026123116561919050&amp;amp;ref=rss</guid>
+      <pubDate>2026-12-31T16:56:19.000Z</pubDate>
       <content:encoded>
-        전북자치도 익산시 청소년들은 가장 큰 고민으로 &apos;미래에 대한 불안감&apos;을 꼽았으며 집단상담 프로그램 중에서는 진로 탐색을 가장 선호했다.
+        이진숙 국민의힘 의원이 5·18 광주민주화운동 유공자 명단과 공적 공개를 촉구했다.
         
-        청소년들이 자신의 진로를 탐색하고 미래를 구체적으로 설계할 수 있도록 다각적인 지원이 필요함을 보여준다.
+        이 의원은 31일 국회 소통관에서 기자회견을 하고 &quot;5·18은 성역이 돼서는 안 된다&quot;며 &quot;5·18민주유공자 명단과 공적 공개를 촉구한다&quot;고 밝혔다.
         
-        이는 익산시가 익산시청소년상담복지센터를 통해 지역 내 초등학교 6곳, 중학교 7곳, 고등학교 3곳 등 총 16개
+        이 의원은 그러면서 5·18 민주유공자 명단 공개를 요구하는 청원을 다시 국회에 접수할 것이라고 밝혔다. 지난해 같은 취
       </content:encoded>
     </item>
     <item>
-      <title>부산시, 지역 일자리 86만개 목표로 &apos;민선 9기 종합계획&apos; 수립</title>
-      <link>https://www.pressian.com/pages/articles/2026123111403162244&amp;amp;ref=rss</link>
-      <guid>https://www.pressian.com/pages/articles/2026123111403162244&amp;amp;ref=rss</guid>
-      <pubDate>2026-12-31T13:13:18.000Z</pubDate>
+      <title>李대통령 quot;대구시, &apos;철도 지하화&apos; 사업 신청 안 해quot; rarr; quot;추경호는 무관quot;</title>
+      <link>https://www.pressian.com/pages/articles/2026123116592950925&amp;amp;ref=rss</link>
+      <guid>https://www.pressian.com/pages/articles/2026123116592950925&amp;amp;ref=rss</guid>
+      <pubDate>2026-12-31T17:28:31.000Z</pubDate>
       <content:encoded>
-        일자리를 찾아 부산을 떠나는 청년들의 발길을 돌리기 위해 부산시가 첫 경력부터 장기근속과 주거까지 아우르는 일자리 대책을 내놨다.
+        이재명 대통령은 31일 소셜미디어에 대구시가 철도 지하화 사업 신청을 하지 않았다며, 이 정부가 대구를 차별한 것은 아니라고 강조했다.
         
-        부산시는 경제계와 노동계, 전문가 등의 의견과 일자리위원회 심의를 거쳐 &apos;민선 9기 일자리대책 종합계획&apos;을 수립했다고 31일 밝혔다. 해양수산부와 주요 해운기업의 부산 이전을 지역 청년들의 취업과 정착으로 연결하겠다는 구상으로
+        이 대통령은 이날 오전 X(옛 트위터) 계정에 쓴 글에서, 한 이용자가 올린 &quot;대구시는 (예산)심사에서 탈락한 게 아니라 아예 신청조차 하지 않았다&quot;는 보도를 인용한 글을 재인용했다.
+        
+        그러면서 &quot;(이재명 정부가) &apos;대구
       </content:encoded>
     </item>
     <item>
-      <title>이상휘 의원, 2026년 마지막 날 새벽 포항 형산교서 피켓시위hellip;ldquo;사법부 독립 지켜야rdquo;</title>
-      <link>https://www.pressian.com/pages/articles/2026123113165501412&amp;amp;ref=rss</link>
-      <guid>https://www.pressian.com/pages/articles/2026123113165501412&amp;amp;ref=rss</guid>
-      <pubDate>2026-12-31T13:17:36.000Z</pubDate>
+      <title>국힘 quot;강원교육청, 학생 불법사찰quot; 맹공hellip;한준호까지 불똥?</title>
+      <link>https://www.pressian.com/pages/articles/2026123115594639004&amp;amp;ref=rss</link>
+      <guid>https://www.pressian.com/pages/articles/2026123115594639004&amp;amp;ref=rss</guid>
+      <pubDate>2026-12-31T17:58:32.000Z</pubDate>
       <content:encoded>
-        국민의힘이 조희대 대법원장 탄핵소추에 반대하는 규탄 투쟁을 이어가는 가운데 이상휘 국회의원(포항남·울릉)이 2026년 마지막 날인 31일 새벽 출근길 지역 시·도의원 및 당원들과 함께 포항 형산교 일원에서 출근길 피켓시위를 벌였다.
+        국민의힘은 31일 강원도교육청에서 발생한 &apos;조희대 대법원장 탄핵 반대 집회&apos; 참석 학생 파악 논란과 관련해 당 차원의 대응에 나섰다. 앞서 강원교육청은 지난 29일 낸 입장에서 집회 참여 학생의 안전을 살피기 위한 취지 외에 다른 목적은 없었다고 일축했지만, 국민의힘은 &quot;불법사찰이 이뤄졌다&quot;며 집중 공세를 벌였다.
         
-        이날 시위는 조 대법원장에 대한 탄핵 추진에 반대하고, 사법부의 독립성과 헌법상 삼권분립 원칙을 수호해야 한다는 입장을 지역
+        국민의힘 정점식 원내대표는 이날 국회에서
       </content:encoded>
     </item>
     <item>
-      <title>전원 필요 없는 자동소화 시스템 적용, 안산에 전국 첫 lsquo;PM 안심충전소rsquo;</title>
-      <link>https://www.pressian.com/pages/articles/2026123113110111322&amp;amp;ref=rss</link>
-      <guid>https://www.pressian.com/pages/articles/2026123113110111322&amp;amp;ref=rss</guid>
-      <pubDate>2026-12-31T13:19:57.000Z</pubDate>
+      <title>조국 quot;민주진보, 내란극우세력보다 지지 못받는 참담한 상황quot;</title>
+      <link>https://www.pressian.com/pages/articles/2026123110581199176&amp;amp;ref=rss</link>
+      <guid>https://www.pressian.com/pages/articles/2026123110581199176&amp;amp;ref=rss</guid>
+      <pubDate>2026-12-31T18:28:12.000Z</pubDate>
       <content:encoded>
-        전동휠체어 등 배터리 이동수단 충전 중 발생하는 화재 위험을 최소화하기 위한 혁신적 안전 대책이 경기 안산에서 처음 시작됐다.
+        조국 조국혁신당 혁신정책연구원장이 현 시국상황과 관련 &quot;민주진보진영은 지금 거센 시련 앞에 서 있다. 내란 극우 세력보다도 국민의 지지를 받지 못하는 참담한 상황에 이르렀다&quot;고 평가해 눈길을 끌었다.
         
-        전원이 필요 없는 자동소화 시스템을 적용한 ‘PM 안심충전소’가 상록장애인복지관에 설치되어 화재 초기 대응 능력이 크게 향상됐다.
-        
-        
-        안산시는 지난 30일 안산소방서와 협력해 해당 시설에서 제막식을 열고, 전동휠체어 이용자들의 안
+        조 원장은 31일 소셜미디어에 연말연시를 맞아 쓴 글에서 이같은 소회를 밝히며 &quot;저부터 성찰하겠다. 저와 조국혁신당이 여러분의 기대에 온전히 부응하지 못했던
       </content:encoded>
     </item>
     <item>
-      <title>경기도, 연말연시 대설middot;한파 예보에 비상 1단계 선제 발령</title>
-      <link>https://www.pressian.com/pages/articles/2026123113181837824&amp;amp;ref=rss</link>
-      <guid>https://www.pressian.com/pages/articles/2026123113181837824&amp;amp;ref=rss</guid>
-      <pubDate>2026-12-31T13:21:39.000Z</pubDate>
+      <title>[속보] 대학생 공동행동 quot;새해 초까지 민주당 입장 개선 없으면 1월 8일 2차 총궐기quot;</title>
+      <link>https://www.pressian.com/pages/articles/2026123116561406011&amp;amp;ref=rss</link>
+      <guid>https://www.pressian.com/pages/articles/2026123116561406011&amp;amp;ref=rss</guid>
+      <pubDate>2026-12-31T18:29:07.000Z</pubDate>
       <content:encoded>
-        경기도가 연말연시 강설과 한파에 대비해 재난안전대책본부 비상근무 체계를 ‘비상 1단계’로 격상하고 도민 안전 확보에 나섰다.
+        국회의 조희대 대법원장 탄핵소추를 규탄하는 대학생들이 더불어민주당의 소통 방식을 &quot;기만적&quot;이라고 평가했다. 이들은 민주당이 자신들의 요구에 구체적 답변과 실효적 조치로 응답하지 않으면 2차 총궐기를 열겠다고 했다.
         
-        도는 31일 오후 1시부터 재난안전대책본부 비상 1단계를 선제적으로 가동한다고 밝혔다. 기상청이 이날 오후부터 늦은 밤까지 수도권에 5㎜ 안팎의 비 또는 눈이 내리고, 예상 적설량은 1~7㎝에 이를 것으로 전망한 데 따른 조치다.
+        전국 30여 개 대학 총학생회가 모인 &apos;민주헌정질서 수호를 위한 전국 대학 총학생회 공동행동&apos;(이하 공동행동)은 31일 서울 동대문구 한국외국
+      </content:encoded>
+    </item>
+    <item>
+      <title>전쟁광 트럼프? 쿠바 공습 이어 이란 공격 가능성 제기hellip;외신 quot;수일 내 이란 대규모 공격 검토 중quot;</title>
+      <link>https://www.pressian.com/pages/articles/2026123116302122297&amp;amp;ref=rss</link>
+      <guid>https://www.pressian.com/pages/articles/2026123116302122297&amp;amp;ref=rss</guid>
+      <pubDate>2026-12-31T19:00:14.000Z</pubDate>
+      <content:encoded>
+        최근 쿠바 공습으로 국제사회의 비판을 받은 도널드 트럼프 미국 대통령이 며칠 내 대규모 이란 공습 재개를 검토 중이라는 보도가 나왔다.
+        
+        30일(이하 현지시간) 미 매체 lt;악시오스gt;는 트럼프 대통령이 며칠 내 이란에 대한 대규모 전투 작전 재개를 고려하고 있다고 복수의 소식통을 인용해 전했다. 트럼프 대통령은 이날 저녁 국가안보팀과 만나 이란에
+      </content:encoded>
+    </item>
+    <item>
+      <title>quot;우리 같은 지잡대는 학생총회 해봐야hellip;quot; 명문대에 쏟아진 스포트라이트에 소외된 청년들</title>
+      <link>https://www.pressian.com/pages/articles/2026123112475579724&amp;amp;ref=rss</link>
+      <guid>https://www.pressian.com/pages/articles/2026123112475579724&amp;amp;ref=rss</guid>
+      <pubDate>2026-12-31T19:04:32.000Z</pubDate>
+      <content:encoded>
+        학생 사회가 근래 들어 가장 큰 주목을 끌고 있다. 시국선언, 총학생회를 통한 규탄 결의안 통과 등을 통해 대학 사회가 조희대 대법원장 탄핵 규탄 국면을 이끌어 간 덕분이다.
+        
+        모든 대학이 동등하게 스포트라이트를 받고 있는 것은 아니다. 처음 학생총회를 소집한 고려대학교를 비롯한 이른바 &apos;명문대&apos;에 관심이 특히 집중되고 있다. 지난 28일 열린 국회 토론회
+      </content:encoded>
+    </item>
+    <item>
+      <title>천대엽, 曺 탄핵 사태에 quot;초유의 비상상황hellip;하루 빨리 해소되길quot;</title>
+      <link>https://www.pressian.com/pages/articles/2026123116344139327&amp;amp;ref=rss</link>
+      <guid>https://www.pressian.com/pages/articles/2026123116344139327&amp;amp;ref=rss</guid>
+      <pubDate>2026-12-31T19:45:21.000Z</pubDate>
+      <content:encoded>
+        천대엽 대법원장 권한대행이 &quot;현재 사법부는 대법원장의 직무가 정지된 초유의 비상 상황에 놓여 있다&quot;며 &quot;한 걸음 한 걸음 국민의 신뢰를 회복하고 이를 더욱 두텁게 다져가는 데 모든 노력을 기울이겠다&quot;고 밝혔다.
+        
+        조희대 대법원장이 자리에서 물러나면서 역할을 물려받은 천 권한대행은 31일 2027년 신년사를 통해 이같이 말했다.
+        
+        천 권한대행은 올해 내내 사
+      </content:encoded>
+    </item>
+    <item>
+      <title>여야 막판 타협, 지방세법 등 일몰 4시간 남기고 연장</title>
+      <link>https://www.pressian.com/pages/articles/2026123121542266262&amp;amp;ref=rss</link>
+      <guid>https://www.pressian.com/pages/articles/2026123121542266262&amp;amp;ref=rss</guid>
+      <pubDate>2026-12-31T21:54:39.000Z</pubDate>
+      <content:encoded>
+        조희대 대법원장 탄핵소추 사태 여파로 대치하던 여야가 막판 협상을 극적 타결하면서, 연말 일몰 예정이던 담배세 재원 확보 법령 등이 효력종료 4시간을 남기고 가까스로 연장됐다.
+        
+        국회는 31일 저녁 본회의를 열어 지방세기본법과 지방세법 개정안을 의결했다. 본회의는 오후 8시 4분께 산회됐다. 이에 따라 이날 의결된 법안 2건과 앞서 지난 29일 통과된 청년
+      </content:encoded>
+    </item>
+    <item>
+      <title>quot;아니, 미국은 왜 중국을 막지 못하는가?quot;</title>
+      <link>https://www.pressian.com/pages/articles/2026123118422219022&amp;amp;ref=rss</link>
+      <guid>https://www.pressian.com/pages/articles/2026123118422219022&amp;amp;ref=rss</guid>
+      <pubDate>2027-01-01T05:12:38.000Z</pubDate>
+      <content:encoded>
+        &quot;미국이 독보적으로 도덕적이라는 생각은 미국 사람들에게 위안이 될지 모른다. 하지만 안타깝게도 그건 사실이 아니다.&quot;(하버드대 현실주의 정치학자 스티븐 월트)
+        
+        미중간의 패권전쟁, 지정학적 전쟁은 현실이자 미래다. 여러갈래로 두 나라 사이에 위치한 우리로서는 냉철한 현실인식과 대응이 필요하다. 그런데 우리가 자칫 균형감각을 잃고 있는 건 아닌지 걱정될 때가
+      </content:encoded>
+    </item>
+    <item>
+      <title>민교협 40주년을 맞이하며</title>
+      <link>https://www.pressian.com/pages/articles/2026123014514044416&amp;amp;ref=rss</link>
+      <guid>https://www.pressian.com/pages/articles/2026123014514044416&amp;amp;ref=rss</guid>
+      <pubDate>2027-01-01T05:12:55.000Z</pubDate>
+      <content:encoded>올해는 민교협(민주화를 위한 전국교수협의회) 40주년이 되는 해이다. 2019년에 민교협은 민교협 2.0(민주평등사회를 위한 전국교수연구자협의회)으로 전환하여 교수․연구자(강사․대학원생)단체로 외연을 넓혔다. 40년의 역사는 회원의 세대가 누적된 것인데, 전반기의 1세대와 후반기의 2세대를 거쳐, 민교협 2.0 이후에는 3세대가 주축을 이루어가고 있다. 필</content:encoded>
+    </item>
+    <item>
+      <title>배현진 quot;대학가 청년들, &apos;정치&apos;엔 금줄둘러 배제hellip;이게 현실quot;</title>
+      <link>https://www.pressian.com/pages/articles/2026123111421225799&amp;amp;ref=rss</link>
+      <guid>https://www.pressian.com/pages/articles/2026123111421225799&amp;amp;ref=rss</guid>
+      <pubDate>2027-01-01T05:13:18.000Z</pubDate>
+      <content:encoded>
+        국민의힘 친한계 배현진 의원이 장동혁 당 대표가 이끄는 현 지도부를 향해 &quot;당 지도부가 만약 국민의 분노를 담을 수 있는 그릇이 되는 상황이었다면…&quot;이라고 아쉬움을 표했다. 대학가를 중심으로 일고 있는 조희대 대법원장 탄핵사태 역풍이 국민의힘 지지로 이어지지 않고 있는 데 대해, 당이 반사이익조차 챙기지 못하고 있다는 것.
+        
+        배 의원은 31일 채널A 방송
+      </content:encoded>
+    </item>
+    <item>
+      <title>윤석열 무기징역부터 조희대 탄핵까지hellip;2026년 뒤흔든 &apos;10대 사건&apos;</title>
+      <link>https://www.pressian.com/pages/articles/2026123116591832628&amp;amp;ref=rss</link>
+      <guid>https://www.pressian.com/pages/articles/2026123116591832628&amp;amp;ref=rss</guid>
+      <pubDate>2027-01-01T06:00:30.000Z</pubDate>
+      <content:encoded>
+        2026년에도 한국사회에는 굵직한 사건이 이어졌다. 지난 2월 윤석열 전 대통령의 1심 무기징역 선고로 12.3 비상계엄에 대한 사법적 단죄가 본격화됐고, 지난 12월 국회가 사상 처음으로 대법원장 탄핵소추안을 가결하며 사회 전반이 크게 요동쳤다.
+        
+        그 사이 일터에서는 노란봉투법이 시행됐고, 안전공업 중대재해 참사로 14명이 숨졌다. 반도체 호황은 역대급
+      </content:encoded>
+    </item>
+    <item>
+      <title>박용진 quot;대학 학생총회 보고 &apos;우리보다 낫구나&apos; 했다quot;</title>
+      <link>https://www.pressian.com/pages/articles/2026123115405070495&amp;amp;ref=rss</link>
+      <guid>https://www.pressian.com/pages/articles/2026123115405070495&amp;amp;ref=rss</guid>
+      <pubDate>2027-01-01T08:27:40.000Z</pubDate>
+      <content:encoded>
+        대통령 직속 규제합리화위원회의 박용진 부위원장(국무총리급)이 조희대 대법원장 탄핵소추 사태를 계기로 불거진 대학가 학생총회·시국선언 바람에 대해 &quot;성숙한 민주주의&quot;라며 &quot;우리보다 낫구나. 우리가 못했던 걸 하고 있구나&quot;라고 긍정 평가했다.
+        
+        앞서 권오을 국가보훈부 장관이 모교인 고려대 학생총회에 대해 &quot;학생들이 특정 정파나 정당에서 모임을 활용하지 말라는
+      </content:encoded>
+    </item>
+    <item>
+      <title>헌재까지 끌어들인 &apos;물귀신 변론&apos;</title>
+      <link>https://www.pressian.com/pages/articles/2027010109265969190&amp;amp;ref=rss</link>
+      <guid>https://www.pressian.com/pages/articles/2027010109265969190&amp;amp;ref=rss</guid>
+      <pubDate>2027-01-01T09:31:56.000Z</pubDate>
+      <content:encoded>
+        교차로에서 신호를 어겨 경찰에 걸린 운전자가 따진다. &quot;저 앞차도 위반했는데 왜 나만 잡느냐.&quot; 이 말은 통하지 않는다. 앞차의 위반은 앞차의 문제이고, 내 위반은 내 문제다.
+        
+        대한민국 사법부의 수장을 변호하는 말에서 이 운전자의 항변을 듣는다. 12월 29일 조희대 대법원장 탄핵심판 제1차 변론준비기일에서 정계선 헌법재판관이 소개한 조 대법원장 쪽의 반
+      </content:encoded>
+    </item>
+    <item>
+      <title>새해, &apos;정치 뉴스&apos;가 역겨워진 이유</title>
+      <link>https://www.pressian.com/pages/articles/2026123017225233011&amp;amp;ref=rss</link>
+      <guid>https://www.pressian.com/pages/articles/2026123017225233011&amp;amp;ref=rss</guid>
+      <pubDate>2027-01-01T09:57:59.000Z</pubDate>
+      <content:encoded>
+        이념 없는 적대, 지분만 남은 정치
+        
+        한국사회에서 정치 이야기란 거대 양당으로 결집된 정치 몰입층 독자들을 중심으로 소비된다. 그렇기에 한쪽 편에 서서 다른 한쪽을 강하게 비난하는 글이 가장 많이 읽히고, 주목받는다. 그렇기에 오늘도, 도착하지 않는 편지를 쓰는 기분으로 이 글을 쓴다.
+        
+        자본주의 시스템에서 제도 정치의 위기가 심화될수록 기존의 기득권 정당
+      </content:encoded>
+    </item>
+    <item>
+      <title>새해, &apos;정치 뉴스&apos;가 역겨워진 이유</title>
+      <link>https://www.pressian.com/pages/articles/2026123017225233011&amp;amp;ref=rss</link>
+      <guid>https://www.pressian.com/pages/articles/2026123017225233011&amp;amp;ref=rss</guid>
+      <pubDate>2027-01-01T09:57:59.000Z</pubDate>
+      <content:encoded>
+        이념 없는 적대, 지분만 남은 정치
+        
+        한국사회에서 정치 이야기란 거대 양당으로 결집된 정치 몰입층 독자들을 중심으로 소비된다. 그렇기에 한쪽 편에 서서 다른 한쪽을 강하게 비난하는 글이 가장 많이 읽히고, 주목받는다. 그렇기에 오늘도, 도착하지 않는 편지를 쓰는 기분으로 이 글을 쓴다.
+        
+        자본주의 시스템에서 제도 정치의 위기가 심화될수록 기존의 기득권 정당
+      </content:encoded>
+    </item>
+    <item>
+      <title>김영진 quot;조희대 탄핵, 민주당 누구도 책임 빠져나갈 방법 없다quot;</title>
+      <link>https://www.pressian.com/pages/articles/2026123114533159032&amp;amp;ref=rss</link>
+      <guid>https://www.pressian.com/pages/articles/2026123114533159032&amp;amp;ref=rss</guid>
+      <pubDate>2027-01-01T09:58:13.000Z</pubDate>
+      <content:encoded>
+        더불어민주당 김민석 대표가 &quot;(대법원장 탄핵심판) 결과와 대표의 개인적 거취를 연결시킬 사안은 아니다&quot;라고 한 데 대해 당 안팎에서 비판적 반응이 이어지고 있다.
+        
+        친명 7인회 출신 김영진 의원은 31일 문화방송(MBC) 라디오 lt;김종배의 시선집중gt; 인터뷰에서 &quot;그건 대표의 생각이라 첨언할 사항은 없다&quot;고 하면서도 &quot;김 대표를 포함해 모든 민주당
+      </content:encoded>
+    </item>
+    <item>
+      <title>김영진 quot;조희대 탄핵, 민주당 누구도 책임 빠져나갈 방법 없다quot;</title>
+      <link>https://www.pressian.com/pages/articles/2026123114533159032&amp;amp;ref=rss</link>
+      <guid>https://www.pressian.com/pages/articles/2026123114533159032&amp;amp;ref=rss</guid>
+      <pubDate>2027-01-01T09:58:13.000Z</pubDate>
+      <content:encoded>
+        더불어민주당 김민석 대표가 &quot;(대법원장 탄핵심판) 결과와 대표의 개인적 거취를 연결시킬 사안은 아니다&quot;라고 한 데 대해 당 안팎에서 비판적 반응이 이어지고 있다.
+        
+        친명 7인회 출신 김영진 의원은 31일 문화방송(MBC) 라디오 lt;김종배의 시선집중gt; 인터뷰에서 &quot;그건 대표의 생각이라 첨언할 사항은 없다&quot;고 하면서도 &quot;김 대표를 포함해 모든 민주당
+      </content:encoded>
+    </item>
+    <item>
+      <title>[신년사] 윤병태 나주시장 quot;전남광주 통합의 중심에서 더 큰 나주의 미래를 열겠다quot;</title>
+      <link>https://www.pressian.com/pages/articles/2026122509503408968&amp;amp;ref=rss</link>
+      <guid>https://www.pressian.com/pages/articles/2026122509503408968&amp;amp;ref=rss</guid>
+      <pubDate>2027-01-01T10:01:00.000Z</pubDate>
+      <content:encoded>
+        존경하고 사랑하는 12만 나주시민 여러분!
+        
+        2027년 정미년(丁未年) 희망찬 새해가 밝았습니다.
+        
+        2027년은 전남광주 대통합을 새로운 성장의 기회로 삼아 글로벌 에너지 특화도시로 도약하고 빛가람혁신도시를 완성하는 역사적인 전환점이 될 것입니다.
+        
+        민선 9기 나주는 시민이 체감하는 실질적인 성과 창출을 위해 7대 핵심 전략에 시정 역량을 집중하겠습니다.
+      </content:encoded>
+    </item>
+    <item>
+      <title>[신년사] 김인중 농어촌공사 사장 quot;변화와 혁신의 결실을 국민의 일상에 더하겠다quot;</title>
+      <link>https://www.pressian.com/pages/articles/2026122509591431099&amp;amp;ref=rss</link>
+      <guid>https://www.pressian.com/pages/articles/2026122509591431099&amp;amp;ref=rss</guid>
+      <pubDate>2027-01-01T10:03:00.000Z</pubDate>
+      <content:encoded>
+        2027년 정미년(丁未年) 새해가 밝았습니다.
+        
+        풍요와 번영을 상징하는 붉은 양의 해를 맞아 국민 여러분의 가정에 건강과 행복이 가득하기를 기원합니다.
+        
+        지난해는 농어업과 농어촌의 지속 가능한 미래를 위한 성장 기반을 다진 한 해였습니다. 역대 최대 규모인 5조 7455억 원의 정부예산을 확보하고 농어촌정비법 개정과 공사법 개정 추진을 통해 사업영역 확대의
+      </content:encoded>
+    </item>
+    <item>
+      <title>[신년사] 안병구 밀양시장 quot;더 빛나는 밀양 만들겠다quot;</title>
+      <link>https://www.pressian.com/pages/articles/2027010108311925837&amp;amp;ref=rss</link>
+      <guid>https://www.pressian.com/pages/articles/2027010108311925837&amp;amp;ref=rss</guid>
+      <pubDate>2027-01-01T10:08:42.000Z</pubDate>
+      <content:encoded>
+        안병구 밀양시장이 2027년 신년사를 통해 &quot;도전과 실행으로 더 빛나는 밀양을 만들겠다&quot;며 새해 시정 운영 방향을 밝혔다. 아울러 &quot;밀양시민 여러분, 새해 복 많이 받으시고 가정마다 건강과 행복이 가득하시길 기원한다&quot;고 새해 인사를 했다.
+        
+        안 시장은 &quot;지난해 나노융합국가산업단지 준공인가와 스마트농산업 특구 지정·동아시아 문화도시 선정 등 미래 성장 기반을
+      </content:encoded>
+    </item>
+    <item>
+      <title>[대구시 인사(2027.1.1일자)]</title>
+      <link>https://www.pressian.com/pages/articles/2027010110110965896&amp;amp;ref=rss</link>
+      <guid>https://www.pressian.com/pages/articles/2027010110110965896&amp;amp;ref=rss</guid>
+      <pubDate>2027-01-01T10:11:44.000Z</pubDate>
+      <content:encoded>
+        [대구광역시 인사(2027.1.1일자)]
+        
+        ◆ 2급 승진
+        ▲재난안전실 김태운 ▲행정국 인사혁신과(국가공무원인재개발원 파견) 서경현
+        
+        ◆ 2급 전보
+        ▲인공지능혁신성장실장 박희준
+        
+        ◆ 3급 승진
+        ▲행정국 인사혁신과(지방자치인재개발원 파견) 최미경, 노태수 ▲인공지능혁신성장실 인공지능정책관 정민규 ▲도시건설국장 황선필 ▲도시철도건설본부장 현병철
+        
+        ◆ 3급 전보
+      </content:encoded>
+    </item>
+    <item>
+      <title>李대통령 quot;어떤 저항 있어도 국민이 준 권한으로 &apos;비정상의 정상화&apos; 강력 추진quot;</title>
+      <link>https://www.pressian.com/pages/articles/2026123116380486527&amp;amp;ref=rss</link>
+      <guid>https://www.pressian.com/pages/articles/2026123116380486527&amp;amp;ref=rss</guid>
+      <pubDate>2027-01-01T10:34:34.000Z</pubDate>
+      <content:encoded>
+        임기 3년차에 접어든 이재명 대통령이 1일 신년사를 내고 부동산과 자본시장 정상화 등을 통한 양극화 해소 의지를 강조했다. 전시작전통제권 환수와 핵잠수함 도입 등 외교안보 분야에서도 성과를 다짐했다.
+        
+        다만 국정운영 방식과 관련해서는 &quot;생각이 다른 국민의 목소리에 더욱 겸허하게 귀기울이겠다. 더 많은 국민을 더 가까이에서 만나고, 주권자의 의견이 국정에 반
+      </content:encoded>
+    </item>
+    <item>
+      <title>李대통령 quot;어떤 저항 있어도 국민이 준 권한으로 &apos;비정상의 정상화&apos; 강력 추진quot;</title>
+      <link>https://www.pressian.com/pages/articles/2026123116380486527&amp;amp;ref=rss</link>
+      <guid>https://www.pressian.com/pages/articles/2026123116380486527&amp;amp;ref=rss</guid>
+      <pubDate>2027-01-01T10:34:34.000Z</pubDate>
+      <content:encoded>
+        임기 3년차에 접어든 이재명 대통령이 1일 신년사를 내고 부동산과 자본시장 정상화 등을 통한 양극화 해소 의지를 강조했다. 전시작전통제권 환수와 핵잠수함 도입 등 외교안보 분야에서도 성과를 다짐했다.
+        
+        다만 국정운영 방식과 관련해서는 &quot;생각이 다른 국민의 목소리에 더욱 겸허하게 귀기울이겠다. 더 많은 국민을 더 가까이에서 만나고, 주권자의 의견이 국정에 반
+      </content:encoded>
+    </item>
+    <item>
+      <title>김산 무안군수 quot;2027년 무안 미래 결정할 중요한 해quot;hellip;대전환 시동</title>
+      <link>https://www.pressian.com/pages/articles/2026123117314312726&amp;amp;ref=rss</link>
+      <guid>https://www.pressian.com/pages/articles/2026123117314312726&amp;amp;ref=rss</guid>
+      <pubDate>2027-01-01T11:03:00.000Z</pubDate>
+      <content:encoded>
+        김산 무안군수가 2027년 신년사를 통해 올해를 무안의 미래를 결정짓는 중요한 해로 규정하고, 군민 생활 안정과 지역경제 회복, 미래 성장동력 확보에 군정 역량을 집중하겠다고 밝혔다.
+        
+        김 군수는 광주 군 공항 이전 공동합의문의 후속 조치를 차질 없이 추진하고, 광주공항 국내선의 연내 조건 없는 이전과 무안국제공항의 안전한 운항 재개 및 활성화에 힘쓰겠다고
+      </content:encoded>
+    </item>
+    <item>
+      <title>[배지완의 문화 횡단]1월의 끝나지 않은 크리스마스</title>
+      <link>https://www.pressian.com/pages/articles/2027010111043330556&amp;amp;ref=rss</link>
+      <guid>https://www.pressian.com/pages/articles/2027010111043330556&amp;amp;ref=rss</guid>
+      <pubDate>2027-01-01T11:04:56.000Z</pubDate>
+      <content:encoded>
+        지난해 정치적 갈등과 경제적 어려움 속에 성탄의 기쁨을 누릴 마음의 여유도 없이 어느덧 2027년 새해를 맞았다. 그러나 스페인의 크리스마스는 아직 끝나지 않았다.
+        
+        12월 25일이 지나면 트리를 치울 채비를 하는 우리와 달리, 스페인의 성탄 축제는 1월 6일 동방박사의 날까지 이어진다. 거리 곳곳에 ‘펠리스 나비다드(¡Feliz Navidad!, 즐거운
+      </content:encoded>
+    </item>
+    <item>
+      <title>일본의 핵추진 잠수함 추진, 한국에도 불똥 튄다</title>
+      <link>https://www.pressian.com/pages/articles/2026123113443811200&amp;amp;ref=rss</link>
+      <guid>https://www.pressian.com/pages/articles/2026123113443811200&amp;amp;ref=rss</guid>
+      <pubDate>2027-01-01T12:33:01.000Z</pubDate>
+      <content:encoded>
+        일본 정부가 핵추진 잠수함 도입 검토를 공식화하면서 실제 추진 여부 및 성공 가능성, 그리고 그 파장에 초미의 관심이 모아지고 있다. 일단 다카이치 정권이 안보 3문서를 개정하면서 밝힌 입장은 &quot;동력으로 원자력을 사용하는 잠수함 도입에 대해 검토한 뒤 내년도(2027년회계년도) 중을 목표로 결론을 낸다&quot;는 것이다.
+        
+        만약 일본이 핵잠 도입을 공식화하면, 그
+      </content:encoded>
+    </item>
+    <item>
+      <title>일본의 핵추진 잠수함 추진, 한국에도 불똥 튄다</title>
+      <link>https://www.pressian.com/pages/articles/2026123113443811200&amp;amp;ref=rss</link>
+      <guid>https://www.pressian.com/pages/articles/2026123113443811200&amp;amp;ref=rss</guid>
+      <pubDate>2027-01-01T12:33:01.000Z</pubDate>
+      <content:encoded>
+        일본 정부가 핵추진 잠수함 도입 검토를 공식화하면서 실제 추진 여부 및 성공 가능성, 그리고 그 파장에 초미의 관심이 모아지고 있다. 일단 다카이치 정권이 안보 3문서를 개정하면서 밝힌 입장은 &quot;동력으로 원자력을 사용하는 잠수함 도입에 대해 검토한 뒤 내년도(2027년회계년도) 중을 목표로 결론을 낸다&quot;는 것이다.
+        
+        만약 일본이 핵잠 도입을 공식화하면, 그
+      </content:encoded>
+    </item>
+    <item>
+      <title>비, 아웅산 수치 아들 호소에도 미얀마 공연hellip;quot;확인되지 않은 의혹quot;</title>
+      <link>https://www.pressian.com/pages/articles/2027010110535441745&amp;amp;ref=rss</link>
+      <guid>https://www.pressian.com/pages/articles/2027010110535441745&amp;amp;ref=rss</guid>
+      <pubDate>2027-01-01T12:33:14.000Z</pubDate>
+      <content:encoded>
+        가수 비(정지훈)가 미얀마(버마) 시민사회의 재고 요청에도 결국 미얀마 양곤에서 새해맞이 공연을 강행했다. 이번 행사를 주최하는 현지 엔터테인먼트 기업은 군부 정권과 유착 의혹을 받고 있다.
+        
+        비의 소속사 레인컴퍼니는 지난해 12월 31일 공연이 마무리된 뒤인 1일 입장문을 통해 해당 행사가 정치적 의도와 무관한 민간 문화 행사였다는 점을 강조했다.
+        
+        레인
+      </content:encoded>
+    </item>
+    <item>
+      <title>비, 아웅산 수치 아들 호소에도 미얀마 공연hellip;quot;확인되지 않은 의혹quot;</title>
+      <link>https://www.pressian.com/pages/articles/2027010110535441745&amp;amp;ref=rss</link>
+      <guid>https://www.pressian.com/pages/articles/2027010110535441745&amp;amp;ref=rss</guid>
+      <pubDate>2027-01-01T12:33:14.000Z</pubDate>
+      <content:encoded>
+        가수 비(정지훈)가 미얀마(버마) 시민사회의 재고 요청에도 결국 미얀마 양곤에서 새해맞이 공연을 강행했다. 이번 행사를 주최하는 현지 엔터테인먼트 기업은 군부 정권과 유착 의혹을 받고 있다.
+        
+        비의 소속사 레인컴퍼니는 지난해 12월 31일 공연이 마무리된 뒤인 1일 입장문을 통해 해당 행사가 정치적 의도와 무관한 민간 문화 행사였다는 점을 강조했다.
+        
+        레인
+      </content:encoded>
+    </item>
+    <item>
+      <title>[속보] 김민석 새해 일성 quot;조희대 탄핵으로 민주주의 회복quot;hellip;친청계 불참 &apos;눈길&apos;</title>
+      <link>https://www.pressian.com/pages/articles/2027010112460137764&amp;amp;ref=rss</link>
+      <guid>https://www.pressian.com/pages/articles/2027010112460137764&amp;amp;ref=rss</guid>
+      <pubDate>2027-01-01T12:46:24.000Z</pubDate>
+      <content:encoded>
+        김민석 더불어민주당 대표가 1일 신년사에서 조희대 대법원장 탄핵 의지를 재확인했다. 이날 행사에는 친청계 의원들이 불참했다.
+        
+        이날 김 대표는 여의도 중앙당사에서 열린 신년 인사회에서 &quot;탄핵 심리에 성실하게 임하고, 헌재의 신속하고 공정한 판단을 구하는 동시에 더 많은 국민이 탄핵에 뜻을 함께하도록 청년을 비롯한 국민과 적극적으로 소통하겠다&quot;고 밝혔다.
+      </content:encoded>
+    </item>
+    <item>
+      <title>[속보] 김민석 새해 일성 quot;조희대 탄핵으로 민주주의 회복quot;hellip;친청계 불참 &apos;눈길&apos;</title>
+      <link>https://www.pressian.com/pages/articles/2027010112460137764&amp;amp;ref=rss</link>
+      <guid>https://www.pressian.com/pages/articles/2027010112460137764&amp;amp;ref=rss</guid>
+      <pubDate>2027-01-01T12:46:24.000Z</pubDate>
+      <content:encoded>
+        김민석 더불어민주당 대표가 1일 신년사에서 조희대 대법원장 탄핵 의지를 재확인했다. 이날 행사에는 친청계 의원들이 불참했다.
+        
+        이날 김 대표는 여의도 중앙당사에서 열린 신년 인사회에서 &quot;탄핵 심리에 성실하게 임하고, 헌재의 신속하고 공정한 판단을 구하는 동시에 더 많은 국민이 탄핵에 뜻을 함께하도록 청년을 비롯한 국민과 적극적으로 소통하겠다&quot;고 밝혔다.
+      </content:encoded>
+    </item>
+    <item>
+      <title>北 지뢰에 우리 군인 다쳤지만hellip;그럼에도 &apos;DMZ 평화&apos;를 꺼내 든 이유는</title>
+      <link>https://www.pressian.com/pages/articles/2026123122432964179&amp;amp;ref=rss</link>
+      <guid>https://www.pressian.com/pages/articles/2026123122432964179&amp;amp;ref=rss</guid>
+      <pubDate>2027-01-01T13:28:34.000Z</pubDate>
+      <content:encoded>
+        2026년 9월 21일 오전 서부전선 비무장지대(DMZ) 내 MDL(군사분계선) 이남 지점에서 작전을 수행하던 한국군 3명이 북한이 설치해 둔 지뢰로 인해 부상을 입었다. 무장을 하지 않는다는 &apos;비무장지대&apos;를 설정한 배경이 무색하게도, 북한은 국경화 작업을 위해 지뢰를 포함해 이 일대에 대한 요새화 작업에 박차를 가하고 있다.
+        
+        이런 가운데 통일부는 지난
+      </content:encoded>
+    </item>
+    <item>
+      <title>北 지뢰에 우리 군인 다쳤지만hellip;그럼에도 &apos;DMZ 평화&apos;를 꺼내 든 이유는</title>
+      <link>https://www.pressian.com/pages/articles/2026123122432964179&amp;amp;ref=rss</link>
+      <guid>https://www.pressian.com/pages/articles/2026123122432964179&amp;amp;ref=rss</guid>
+      <pubDate>2027-01-01T13:28:34.000Z</pubDate>
+      <content:encoded>
+        2026년 9월 21일 오전 서부전선 비무장지대(DMZ) 내 MDL(군사분계선) 이남 지점에서 작전을 수행하던 한국군 3명이 북한이 설치해 둔 지뢰로 인해 부상을 입었다. 무장을 하지 않는다는 &apos;비무장지대&apos;를 설정한 배경이 무색하게도, 북한은 국경화 작업을 위해 지뢰를 포함해 이 일대에 대한 요새화 작업에 박차를 가하고 있다.
+        
+        이런 가운데 통일부는 지난
+      </content:encoded>
+    </item>
+    <item>
+      <title>전춘성 진안군수 quot;체감되는 변화 만들겠다quot;hellip; 기본사회middot;미래성장 양대 축 가동</title>
+      <link>https://www.pressian.com/pages/articles/2027010110382149069&amp;amp;ref=rss</link>
+      <guid>https://www.pressian.com/pages/articles/2027010110382149069&amp;amp;ref=rss</guid>
+      <pubDate>2027-01-01T13:31:13.000Z</pubDate>
+      <content:encoded>
+        전춘성 전북특자도 진안군수가 2027년 정미년(丁未年) 새해를 맞아 &apos;붕정만리(鵬程萬里)&apos;를 신년화두로 선정하고, 군민이 일상에서 체감하는 새로운 성장 시대 개막을 선언했다.
+        
+        전 군수는 1일 발표한 신년사를 통해 &quot;장자의 소요유에 나오는 붕새가 큰 바람을 타고 만 리를 나아가듯, 민선 7·8기 동안 다져온 성과와 성장 기반을 바탕으로 주요 정책과 핵심사업
+      </content:encoded>
+    </item>
+    <item>
+      <title>quot;집행부 합리적 견제middot;협력quot;hellip; 김명갑 진안군의장, 2027년 책임 의정 선포</title>
+      <link>https://www.pressian.com/pages/articles/2027010110301594007&amp;amp;ref=rss</link>
+      <guid>https://www.pressian.com/pages/articles/2027010110301594007&amp;amp;ref=rss</guid>
+      <pubDate>2027-01-01T13:31:16.000Z</pubDate>
+      <content:encoded>
+        김명갑 전북 진안군의회 의장이 2027년 정미년(丁未年) 새해를 맞아 지속가능한 지역 발전과 군민 행복을 위한 책임 의정 실현을 다짐했다.
+        
+        김 의장은 1일 신년사를 통해 &quot;군민의 가정에 건강과 행복이 가득하고 뜻하시는 모든 일이 이루어지는 보람찬 한 해가 되기를 기원한다&quot;며 새해 인사를 전했다.
+        
+        김 의장은 올해 중점 의정 과제로 인구감소와 고령화, 농촌
+      </content:encoded>
+    </item>
+    <item>
+      <title>전북도, 대설 특보에 따른 &apos;재난안전대책본부 비상1단계&apos; 가동...많은 곳 25cm 이상 예보</title>
+      <link>https://www.pressian.com/pages/articles/2027010108415065872&amp;amp;ref=rss</link>
+      <guid>https://www.pressian.com/pages/articles/2027010108415065872&amp;amp;ref=rss</guid>
+      <pubDate>2027-01-01T13:31:18.000Z</pubDate>
+      <content:encoded>
+        정읍·순창·고창·부안 등 전북 도내 4개 시군에 대설주의보가 발효됨에 따라 전북도는 재난안전대책본부 비상 1단계를 가동하고 대설 피해 예방을 위한 총력 대응에 나섰다.
+        
+        기상청에 따르면 1일 부터 전북 서해안에는 5~15cm(많은 곳 25cm 이상), 남부 내륙에는 5~10cm(정읍·순창 등 많은 곳 20cm 이상), 북부 내륙에는 3~8cm의 눈이 내릴
+      </content:encoded>
+    </item>
+    <item>
+      <title>김재준 군산시장 ldquo;군산의 성장hellip;대한민국의 첨단산업의 중심으로rdquo;</title>
+      <link>https://www.pressian.com/pages/articles/2027010113082394064&amp;amp;ref=rss</link>
+      <guid>https://www.pressian.com/pages/articles/2027010113082394064&amp;amp;ref=rss</guid>
+      <pubDate>2027-01-01T13:31:53.000Z</pubDate>
+      <content:encoded>
+        김재준 전북자치도 군산시장이 정미년(丁未年) 새해를 맞아 다시 살아나는 군산이 대한민국 첨단산업의 중심으로 성장하는 원년이 될 것이라고 강조했다.
+        
+        김재준 시장은 2027년 신년사를 통해 역대 최대 국가 예산 1조4225억 원을 확보하고 현대차그룹과 세부 투자협약을 체결해 도약의 토대를 놓았다고 밝혔다.
+        
+        김 시장은 조선소와 자동차 공장이 멈춘 지 10년
+      </content:encoded>
+    </item>
+    <item>
+      <title>최혁진 의원 quot;오늘보다 내일이 더 기대되는 대한민국, 함께 만들자quot;</title>
+      <link>https://www.pressian.com/pages/articles/2027010111513510625&amp;amp;ref=rss</link>
+      <guid>https://www.pressian.com/pages/articles/2027010111513510625&amp;amp;ref=rss</guid>
+      <pubDate>2027-01-01T13:36:25.000Z</pubDate>
+      <content:encoded>
+        최혁진 국회의원이 1일 원주시 치악종각에서 2027년 정미년 새해를 맞아 타종행사에 참여하고 민생 중심 의정활동 의지를 밝혔다.
+        
+        최혁진 의원은 이날 자신의 SNS에 중산층과 서민의 삶에 실질적인 변화를 만들겠다고 밝혔다.
+        
+        
+        최 의원은 &quot;타종을 하며 간절히 소망하고 다짐했다&quot;며 &quot;내란의 완전한 척결로 우리 민주주의를 더 강하게 뿌리내리게 하겠다&quot;고 말했다
+      </content:encoded>
+    </item>
+    <item>
+      <title>백두대간 능선 너머 솟은 2027년 첫 해hellip;태백시 quot;밝은 내일 열리길quot;</title>
+      <link>https://www.pressian.com/pages/articles/2027010111433979441&amp;amp;ref=rss</link>
+      <guid>https://www.pressian.com/pages/articles/2027010111433979441&amp;amp;ref=rss</guid>
+      <pubDate>2027-01-01T13:36:48.000Z</pubDate>
+      <content:encoded>
+        태백시가 1일 2027년 정미년 새해를 맞아 공식 SNS에 새해 첫 일출 사진과 인사를 올렸다.
+        
+        공개된 사진에는 눈이 쌓인 첩첩산중 능선 너머로 붉은 태양이 힘차게 떠오르는 모습이 담겼다.
+        
+        
+        태백시는 이날 게시글에서 &quot;희망찬 2027년의 첫 태양이 떠올랐다&quot;고 밝혔다.
+        
+        이어 &quot;힘차게 솟아오르는 새해 첫 해처럼 태백의 새로운 내일도 밝고 힘차게 열리길
+      </content:encoded>
+    </item>
+    <item>
+      <title>민주당 강원도당 quot;교통망middot;AI 산업 성과, 도민 삶에 잇겠다quot;</title>
+      <link>https://www.pressian.com/pages/articles/2027010110585055328&amp;amp;ref=rss</link>
+      <guid>https://www.pressian.com/pages/articles/2027010110585055328&amp;amp;ref=rss</guid>
+      <pubDate>2027-01-01T13:37:00.000Z</pubDate>
+      <content:encoded>
+        더불어민주당 강원특별자치도당이 1일 2027년 정미년 새해를 맞아 도민 삶에 힘이 되는 민생 중심 활동을 펴기로 했다.
+        
+        더불어민주당 강원특별자치도당은 이날 발표한 신년사에서 지난해 도민과 지역 정치권이 힘을 모아 역대 최대 규모인 국비 11조 3730억 원을 확보했다고 밝혔다.
+        
+        
+        정부의 국가철도망 구축계획과 고속도로 건설계획에 강원의 숙원 사업이 반영되
+      </content:encoded>
+    </item>
+    <item>
+      <title>정선 4개 기관 손잡았다hellip;9개 학교에 학교사회복지사 7명 배치</title>
+      <link>https://www.pressian.com/pages/articles/2027010111371724975&amp;amp;ref=rss</link>
+      <guid>https://www.pressian.com/pages/articles/2027010111371724975&amp;amp;ref=rss</guid>
+      <pubDate>2027-01-01T13:37:25.000Z</pubDate>
+      <content:encoded>
+        강원특별자치도정선교육지원청이 정선군, 강원랜드 사회공헌재단, 한국학교사회복지사협회와 손잡고 지역 학생을 위한 교육·복지 통합지원 안전망을 구축하기로 했다.
+        
+        정선교육지원청은 지난해 12월 30일 4개 기관 관계자가 참석한 가운데 학교사회복지 및 학생맞춤통합지원 활성화를 위한 업무협약을 체결했다.
+        
+        
+        이날 협약식에는 이하준 정선교육지원청 교육장, 유정배 강원
+      </content:encoded>
+    </item>
+    <item>
+      <title>GTX-D 원주 연결에 춘천철도까지hellip;원주시, 중부내륙 철도 거점 새 판 짠다</title>
+      <link>https://www.pressian.com/pages/articles/2027010111310461911&amp;amp;ref=rss</link>
+      <guid>https://www.pressian.com/pages/articles/2027010111310461911&amp;amp;ref=rss</guid>
+      <pubDate>2027-01-01T13:37:59.000Z</pubDate>
+      <content:encoded>
+        원주시가 제5차 국가철도망 구축계획에 GTX-D 원주 연결과 원주~춘천 단선전철 사업을 모두 반영하는 성과를 거뒀다.
+        
+        원주시는 국토교통부가 지난달 30일 확정해 고시한 제5차 국가철도망 구축계획(2026~2035)에 두 사업이 최종 포함됐다고 밝혔다.
+        
+        
+        ◇ 국가철도망 동시 반영…원주시 숙원 사업 결실
+        
+        지난달 4일 공청회에서 공개된 계획안이 그대로 확정
+      </content:encoded>
+    </item>
+    <item>
+      <title>태백 추전역, 18년 만에 다시 울린 기적hellip;산업철도에서 관광거점으로</title>
+      <link>https://www.pressian.com/pages/articles/2027010111135931888&amp;amp;ref=rss</link>
+      <guid>https://www.pressian.com/pages/articles/2027010111135931888&amp;amp;ref=rss</guid>
+      <pubDate>2027-01-01T13:38:06.000Z</pubDate>
+      <content:encoded>
+        강원특별자치도 태백시에 있는 대한민국에서 가장 높은 철도역인 추전역이 18년 만에 다시 승객을 맞았다.
+        
+        태백시는 지난해 12월 31일 추전역에서 한국철도공사 강원본부 주최로 열린 무궁화호 여객열차 정차 재개 환영행사에 참석했다.
+        
+        
+        ◇ 하늘 아래 가장 높은 역, 석탄을 실어 나르던 산업의 기억
+        
+        이날 행사에는 이상호 태백시장과 김용래 한국철도공사 강원본부
+      </content:encoded>
+    </item>
+    <item>
+      <title>전북교육청, 학교예술교육 &apos;대폭 확대&apos;hellip;학생예술동아리 438팀 지원</title>
+      <link>https://www.pressian.com/pages/articles/2027010113411376677&amp;amp;ref=rss</link>
+      <guid>https://www.pressian.com/pages/articles/2027010113411376677&amp;amp;ref=rss</guid>
+      <pubDate>2027-01-01T13:41:47.000Z</pubDate>
+      <content:encoded>
+        전북특별자치도교육청이 학생들의 예술적 재능과 소질을 발굴하고 누구나 일상에서 예술을 즐길 수 있는 교육환경 조성을 위해 2027년 학교예술교육 지원을 대폭 확대한다.
+        
+        단순한 예술 체험을 넘어 학생들의 진로와 연계한 전문교육 기회를 제공하고 교육소외계층의 예술교육 참여 기회도 넓히겠다는 취지다.
+        
+        전북특별자치도교육청미래교육연구원이 발간한 &apos;전북교육정책 오늘
+      </content:encoded>
+    </item>
+    <item>
+      <title>서동수 군산시의회 의장 ldquo;시민의 부름과 마음을 담아 새로운 군산 원년으로rdquo;</title>
+      <link>https://www.pressian.com/pages/articles/2027010113334728544&amp;amp;ref=rss</link>
+      <guid>https://www.pressian.com/pages/articles/2027010113334728544&amp;amp;ref=rss</guid>
+      <pubDate>2027-01-01T13:42:32.000Z</pubDate>
+      <content:encoded>
+        서동수 전북자치도 군산시의회 의장이 정미년(丁未年) 새해를 맞아 뿌리가 튼튼해야 가지가 무성하다는 말처럼 지금 찾아온 소중한 기회를 발판 삼아 단단한 기반을 다져 새로운 군산의 원년으로 만들어 나가겠다고 약속했다.
+        
+        서동수 의장은 2027년 신년사를 통해 “지난해 7월 출범한 제10대 군산시의회가 ‘시민의 마음을 담아 신뢰받는 열린 의회’를 표방하고 시민의
       </content:encoded>
     </item>
   </channel>
